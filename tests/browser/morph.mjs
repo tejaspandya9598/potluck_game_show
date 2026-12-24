@@ -1,0 +1,14 @@
+import http from 'node:http'; import fs from 'node:fs'; import assert from 'node:assert/strict'; import { launch } from './drive.mjs';
+const js = fs.readFileSync(new URL('../../public/js/morph.js', import.meta.url)); const srv = http.createServer((q, r) => { r.setHeader('Content-Type', q.url === '/m.js' ? 'text/javascript' : 'text/html'); r.end(q.url === '/m.js' ? js : '<!doctype html><link rel=icon href="data:,"><div id=a></div><script src=/m.js></script>'); }); await new Promise((r) => srv.listen(0, r));
+const b = await launch(); let failed = 0; const check = (n, ok) => { console.log((ok ? 'ok   ' : 'FAIL ') + n); if (!ok) failed += 1; };
+try {
+  const p = await b.page({ url: 'http://127.0.0.1:' + srv.address().port }); const R = (h) => p.eval(`morph(a,${JSON.stringify(h)})`);
+  await R('<p>1</p><input data-k="t" data-draft="q1"><b>x</b>'); await p.type('input', 'half an ans'); await p.eval('a.querySelector("input").setSelectionRange(4,4)'); await R('<p>2</p><em>new</em><input data-k="t" data-draft="q1"><b>y</b>');
+  check('typing, focus and cursor survive an update', await p.eval('document.activeElement.value==="half an ans"&&document.activeElement.selectionStart===4&&a.innerText.includes("2")'));
+  await p.goto('http://127.0.0.1:' + srv.address().port); await R('<input data-k="t" data-draft="q1">'); check('a draft survives a reload', await p.eval('a.querySelector("input").value==="half an ans"'));
+  await R('<input data-k="t" data-draft="q2">'); check('the next question starts empty', await p.eval('a.querySelector("input").value===""'));
+  await R('<i data-k="1">1</i><i data-k="2">2</i><i data-k="3">3</i>'); await p.eval('window.two=a.querySelector("[data-k=\\"2\\"]")'); await R('<i data-k="3">3</i><i data-k="2">two</i>'); check('keyed items move without being rebuilt, and old ones go', await p.eval('a.children.length===2&&a.children[1]===two&&two.textContent==="two"'));
+  await R('<div data-keep data-k="c"></div>'); await p.eval('a.firstChild.innerHTML="<u>mine</u>"'); await R('<div data-keep data-k="c" class="z"></div>'); check('kept areas are left alone', await p.eval('a.firstChild.innerHTML==="<u>mine</u>"&&a.firstChild.className==="z"'));
+  await R('<svg data-k="s" viewBox="0 0 9 9"><path d="M0 0"/></svg>'); await R('<svg data-k="s" viewBox="0 0 9 9"><path d="M1 1"/><circle r="1"/></svg>'); check('drawings update as drawings', await p.eval('a.querySelector("circle") instanceof SVGCircleElement&&a.querySelector("path").getAttribute("d")==="M1 1"'));
+  check('names can’t inject HTML', await p.eval('esc(`<img src=x onerror="1">&\'`)==="&lt;img src=x onerror=&quot;1&quot;&gt;&amp;&#39;"')); check('no page errors', p.errors.length === 0); if (p.errors.length) console.log(p.errors);
+} finally { await b.close(); srv.close(); } assert.equal(failed, 0);
