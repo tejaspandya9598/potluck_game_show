@@ -273,6 +273,8 @@ function makeCore({ games, order, finale, content }) {
   const slide = (show) => { const G = show.game; return [show.phase, show.podium && show.podium.shown, G && G.id, G && G.stage, G && G.g && G.g.step, G && G.g && G.g.i].join('|'); };
   return { create, host, tick, nextTick, views, slide, scores, games, order, finale, content,
     player: (before, id, type, payload, now) => player(clone(before), id, type, payload, now),
+    contextFor: (show, now) => context(show, now, false),
+    hostBot: (show, now) => { const s = clone(show); return inPlay(s) && modOf(s.game.id).hostBot ? modOf(s.game.id).hostBot(context(s, now, true), s.game.g) : null; },
     bot: (show, id, now) => (inPlay(show) && show.game.roster.includes(id) ? modOf(show.game.id).bot(context(clone(show), now, true), clone(show.game.g), id) : null) };
 }
 

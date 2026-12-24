@@ -1,0 +1,25 @@
+{
+  "categories": [
+    { "name": "Christmas movies", "questions": [
+      { "q": "In Home Alone, which city is the family flying to when they forget Kevin?", "a": "Paris" },
+      { "q": "In Elf, what does Buddy pour all over his spaghetti?", "a": "Maple syrup" },
+      { "q": "Die Hard takes place in which fictional Los Angeles skyscraper?", "a": "Nakatomi Plaza" },
+      { "q": "In It’s a Wonderful Life, what is the name of the angel trying to earn his wings?", "a": "Clarence" } ] },
+    { "name": "Food and booze", "questions": [
+      { "q": "Which spirit goes into a mojito?", "a": "Rum" },
+      { "q": "Which country gave us panettone?", "a": "Italy" },
+      { "q": "Which berry gives gin its flavor?", "a": "Juniper" },
+      { "q": "Which spice, one of the most expensive in the world, comes from a crocus flower?", "a": "Saffron" } ] },
+    { "name": "Christmas abroad", "questions": [
+      { "q": "Which country sends London a giant Christmas tree every year?", "a": "Norway" },
+      { "q": "In Japan, Christmas dinner often comes from which American fast food chain?", "a": "KFC" },
+      { "q": "The poinsettia is native to which country?", "a": "Mexico" },
+      { "q": "What do people in Iceland traditionally give each other on Christmas Eve?", "a": "Books" } ] },
+    { "name": "Bodies and beasts", "questions": [
+      { "q": "What is the largest organ of the human body?", "a": "Skin" },
+      { "q": "What is the only mammal that can truly fly?", "a": "The bat" },
+      { "q": "What is a group of flamingos called?", "a": "A flamboyance" },
+      { "q": "Which animal does cube-shaped poops?", "a": "The wombat" } ] }
+  ],
+  "demo": { "categories": [ { "name": "Easy ones", "questions": [ { "q": "What color is Santa’s suit?", "a": "Red" }, { "q": "What do you hang by the fireplace for Santa to fill?", "a": "Stockings" } ] } ] }
+}

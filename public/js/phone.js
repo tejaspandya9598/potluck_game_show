@@ -31,7 +31,7 @@
   function key(id, k, max) { let v = num(id); if (k === '⌫') v = v.slice(0, -1); else if (k === '−') v = v.startsWith('-') ? v.slice(1) : '-' + v; else if (k === '.') { if (!v.includes('.')) v = (v || '0') + '.'; } else if (v.replace(/\D/g, '').length < max && !/\.\d\d$/.test(v)) v = (v === '0' ? '' : v) + k; setNum(id, v); readouts(); }
 
   async function send(type, payload, el) {
-    if (busy) return; busy = true; if (el) el.classList.add('busy'); if (navigator.vibrate) navigator.vibrate(35);
+    if (busy) return; busy = true; if (el) el.classList.add('busy'); if (navigator.vibrate && navigator.userActivation?.hasBeenActive) navigator.vibrate(35);
     const r = await window.Net.post('/api/play', { token: token(), key: S.key, type, payload }); busy = false; if (el) el.classList.remove('busy'); if (r.status === 401) { setToken(''); window.Net.reconnect(); } if (!r.ok) toast(r.error || 'Try that again.'); return r;
   }
   async function join(id) { if (busy) return; busy = true; const r = await window.Net.post('/api/join', { player: id, token: token() }); busy = false; if (!r.ok) return toast(r.error); setToken(r.token); awake(); window.Net.reconnect(); }
