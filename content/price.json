@@ -1,0 +1,130 @@
+{
+  "closest": [
+    {
+      "name": "A five-pound gummy bear",
+      "detail": "The Huge Gummy Bear, cherry flavor. That is one bear, not a bag. Sold on Amazon.",
+      "price": 38.95,
+      "source": "https://www.amazon.com/dp/B08NH7DCJP",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "A 15-foot inflatable Rudolph",
+      "detail": "Tall enough to walk under, for the yard your neighbors already hate. From Hammacher Schlemmer.",
+      "price": 299.95,
+      "source": "https://hammacher.com/deals/the-walk-under-inflatable-rudolph",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "50 pounds of rainbow sprinkles",
+      "detail": "Adourne Expressions, one 50 lb case. From WebstaurantStore, a restaurant supplier.",
+      "price": 96.49,
+      "source": "https://www.webstaurantstore.com/adourne-expressions-rainbow-sprinkles-50-lb/711SPRN50.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "A 6.6-pound tub of Nutella",
+      "detail": "The 3 kg food service tub. Spoon not included. Sold on Amazon.",
+      "price": 41.99,
+      "source": "https://www.amazon.com/dp/B00CA68U1I",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "A six-foot plush Santa Claus",
+      "detail": "Vickerman life-size Santa. He sits, he stands, he stares. Sold on Amazon.",
+      "price": 189.05,
+      "source": "https://www.amazon.com/dp/B002TR9IO6",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "An Eames lounge chair and ottoman",
+      "detail": "The famous molded wood armchair with its footstool, brand new, from the Herman Miller store.",
+      "price": 9395,
+      "source": "https://store.hermanmiller.com/living-room-furniture-lounge-chairs-and-ottomans/eames-lounge-chair-and-ottoman/5667.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "A box of garam masala",
+      "detail": "MDH brand, one 3.5-ounce box. Sold on Amazon.",
+      "price": 7.17,
+      "source": "https://www.amazon.com/dp/B002XH1BXI",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "One gram of edible gold",
+      "detail": "24-karat gold flakes for food. One gram weighs about as much as a paper clip. From WebstaurantStore.",
+      "price": 312.49,
+      "source": "https://www.webstaurantstore.com/24k-edible-gold-flakes-1-g/725GLDFLK1G.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "The big IKEA shark",
+      "detail": "BLÅHAJ, the 39-inch soft toy. He is a good listener. From IKEA.",
+      "price": 29.99,
+      "source": "https://www.ikea.com/us/en/p/blahaj-soft-toy-shark-90373590/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Five pounds of fruitcake",
+      "detail": "Claxton Fruit Cake, five one-pound cakes, straight from the bakery in Georgia.",
+      "price": 36.95,
+      "source": "https://www.claxtonfruitcake.com",
+      "checked": "2026-12-24"
+    }
+  ],
+  "under": [
+    {
+      "name": "Five gallons of real maple syrup",
+      "detail": "Butternut Mountain Farm, pure Vermont, grade A amber. Enough for Buddy the Elf. From WebstaurantStore.",
+      "price": 318.49,
+      "source": "https://www.webstaurantstore.com/butternut-mountain-farm-5-gallon-amber-rich-pure-grade-a-vermont-maple-syrup/104AMBER5G.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "The official Apple polishing cloth",
+      "detail": "One small gray cloth for wiping screens. From Apple.",
+      "price": 9,
+      "source": "https://www.apple.com/us/search/Polishing-Cloth",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "A singing fish for your tree",
+      "detail": "Big Mouth Billy Bass Christmas ornament. Sings “Jingle Bells” and “I Will Survive”. Sold on Amazon.",
+      "price": 21,
+      "source": "https://www.amazon.com/dp/B077WKR8XQ",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "The Elf on the Shelf",
+      "detail": "Box set with a bendable elf, a storybook and an adoption certificate. Sold on Amazon.",
+      "price": 34.95,
+      "source": "https://www.amazon.com/dp/B0GLVBWT92",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "One postage stamp",
+      "detail": "A single US stamp for a regular letter, from the post office.",
+      "price": 0.82,
+      "source": "https://www.usps.com/business/prices.htm",
+      "checked": "2026-12-24"
+    }
+  ],
+  "demo": {
+    "closest": [
+      {
+        "name": "A yodeling pickle",
+        "detail": "Archie McPhee. It is a plastic pickle. It yodels. Sold on Amazon.",
+        "price": 13.99,
+        "source": "https://www.amazon.com/dp/B0010VS078",
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "A small box of chocolate truffles",
+        "detail": "See’s Candies Black Forest Truffles, four ounces.",
+        "price": 12.5,
+        "source": "https://www.sees.com/christmas-gifts/black-forest-truffles/201005.html",
+        "checked": "2026-12-24"
+      }
+    ],
+    "under": []
+  }
+}

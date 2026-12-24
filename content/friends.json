@@ -1,0 +1,105 @@
+{
+  "questions": [
+    {
+      "q": "What is the capital of India?",
+      "a": "Delhi",
+      "accept": [
+        "New Delhi"
+      ]
+    },
+    {
+      "q": "What is the capital of France?",
+      "a": "Paris"
+    },
+    {
+      "q": "Which planet do we live on?",
+      "a": "Earth"
+    },
+    {
+      "q": "What do bees make?",
+      "a": "Honey"
+    },
+    {
+      "q": "Which yellow fruit do you peel before you eat it?",
+      "a": "Banana"
+    },
+    {
+      "q": "What do you call a baby dog?",
+      "a": "Puppy",
+      "accept": [
+        "Pup"
+      ]
+    },
+    {
+      "q": "Which month comes after March?",
+      "a": "April"
+    },
+    {
+      "q": "Which day comes after Thursday?",
+      "a": "Friday"
+    },
+    {
+      "q": "Which season comes after winter?",
+      "a": "Spring"
+    },
+    {
+      "q": "Which orange vegetable does a snowman have for a nose?",
+      "a": "Carrot"
+    },
+    {
+      "q": "Which bird do Americans eat at Thanksgiving?",
+      "a": "Turkey"
+    },
+    {
+      "q": "Which animal looks like a horse in striped pajamas?",
+      "a": "Zebra"
+    },
+    {
+      "q": "What soft thing do you rest your head on in bed?",
+      "a": "Pillow"
+    },
+    {
+      "q": "What do giant pandas eat all day?",
+      "a": "Bamboo"
+    },
+    {
+      "q": "What do you wear on your feet inside your shoes?",
+      "a": "Socks"
+    },
+    {
+      "q": "In which country are the pyramids of Giza?",
+      "a": "Egypt"
+    },
+    {
+      "q": "What is Harry the boy wizard’s last name?",
+      "a": "Potter"
+    },
+    {
+      "q": "What do people carve for Halloween?",
+      "a": "Pumpkin"
+    },
+    {
+      "q": "Which country is home to sushi and Mount Fuji?",
+      "a": "Japan"
+    },
+    {
+      "q": "Which big cat is called the king of the jungle?",
+      "a": "Lion"
+    }
+  ],
+  "demo": {
+    "questions": [
+      {
+        "q": "What does Santa ride in?",
+        "a": "Sleigh",
+        "accept": [
+          "Sled"
+        ]
+      },
+      {
+        "q": "What are Santa’s little helpers called?",
+        "a": "Elves"
+      }
+    ]
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "facts": [
+    {
+      "topic": "Pigs in love",
+      "q": "The average pig’s orgasm, according to Guinness World Records: higher or lower than 12 minutes?",
+      "line": 12,
+      "value": 30,
+      "unit": "minutes",
+      "reveal": "Guinness says 30 minutes on average, and sometimes 90. Next time around, be a pig.",
+      "level": 1,
+      "source": "https://www.guinnessworldrecords.com/world-records/100659-longest-orgasm-in-mammals",
+      "checked": "2026-12-24"
+    },
+    {
+      "topic": "Kissing",
+      "q": "The longest kiss on record: higher or lower than 24 hours?",
+      "line": 24,
+      "value": 58.6,
+      "unit": "hours",
+      "reveal": "58 hours and 35 minutes, by a couple in Thailand in 2013. Guinness has since retired the record.",
+      "level": 1,
+      "source": "https://www.guinnessworldrecords.com/news/2023/7/why-did-we-deactivate-the-longest-kiss-world-record-754853",
+      "checked": "2026-12-24"
+    },
+    {
+      "topic": "Litter on the Moon",
+      "q": "Bags of human waste the Apollo astronauts left on the Moon: higher or lower than 40 bags?",
+      "line": 40,
+      "value": 96,
+      "unit": "bags",
+      "reveal": "96 bags of pee, poop and vomit. They’re still up there.",
+      "level": 2,
+      "source": "https://www.rmg.co.uk/stories/space-astronomy/strange-things-humans-have-left-on-moon",
+      "checked": "2026-12-24"
+    },
+    {
+      "topic": "Ducks",
+      "q": "The longest bird penis ever measured, on an Argentine lake duck: higher or lower than 8 inches?",
+      "line": 8,
+      "value": 16.7,
+      "unit": "inches",
+      "reveal": "It’s shaped like a corkscrew and about as long as the duck.",
+      "level": 3,
+      "source": "https://www.guinnessworldrecords.com/world-records/largest-reproductive-organ-for-a-bird",
+      "checked": "2026-12-24"
+    },
+    {
+      "topic": "Your spice rack",
+      "q": "Insect bits in 50 grams of ground cinnamon before the FDA objects: higher or lower than 100 bits?",
+      "line": 100,
+      "value": 400,
+      "unit": "bits",
+      "reveal": "An average of 400 insect bits, or 11 rodent hairs. Enjoy your dessert.",
+      "level": 2,
+      "source": "https://www.fda.gov/food/current-good-manufacturing-practices-cgmps-food-and-dietary-supplements/food-defect-levels-handbook",
+      "checked": "2026-12-24"
+    },
+    {
+      "topic": "Hiccups",
+      "q": "The longest attack of hiccups on record: higher or lower than 40 years?",
+      "line": 40,
+      "value": 68,
+      "unit": "years",
+      "reveal": "A man in Iowa hiccupped from 1922 to 1990. He still found two wives and had eight children.",
+      "level": 1,
+      "source": "https://www.smithsonianmag.com/history/the-curious-case-of-charles-osborne-who-hiccupped-for-68-years-straight-180980232/",
+      "checked": "2026-12-24"
+    },
+    {
+      "topic": "Marsupial romance",
+      "q": "The longest a tiny marsupial called the antechinus can mate in one go: higher or lower than 5 hours?",
+      "line": 5,
+      "value": 14,
+      "unit": "hours",
+      "reveal": "Up to 14 hours. By the end of the season, every male has died of it.",
+      "level": 3,
+      "source": "https://news.uq.edu.au/2013-10-08-dying-sex-extreme-mammal-habits",
+      "checked": "2026-12-24"
+    },
+    {
+      "topic": "Beetles at the gym",
+      "q": "What the strongest dung beetle can pull, compared with its own weight: higher or lower than 300 times?",
+      "line": 300,
+      "value": 1141,
+      "unit": "times",
+      "reveal": "For you, that would be like lifting six full double-decker buses.",
+      "level": 3,
+      "source": "https://www.qmul.ac.uk/news/latest-news/2010/se/pulling-power-points-the-way-to-the-worlds-strongest-insect.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "topic": "Holiday weight",
+      "q": "Average weight Americans gained from Thanksgiving to New Year in an NIH study: higher or lower than 4 pounds?",
+      "line": 4,
+      "value": 0.8,
+      "unit": "pounds",
+      "reveal": "Less than one pound, so have another plate. The catch is that people never lost it again.",
+      "level": 1,
+      "source": "https://www.nichd.nih.gov/newsroom/releases/holidayweightgain",
+      "checked": "2026-12-24"
+    },
+    {
+      "topic": "Speed eating",
+      "q": "The most Brussels sprouts eaten in one minute: higher or lower than 45 sprouts?",
+      "line": 45,
+      "value": 31,
+      "unit": "sprouts",
+      "reveal": "31, by a man in Sweden, one at a time with a cocktail stick. Nobody has mentioned the evening after.",
+      "level": 2,
+      "source": "https://www.guinnessworldrecords.com/world-records/most-brussels-sprouts-eaten-in-one-minute",
+      "checked": "2026-12-24"
+    },
+    {
+      "topic": "Peeing",
+      "q": "The average time a big mammal, such as an elephant, takes to pee: higher or lower than 45 seconds?",
+      "line": 45,
+      "value": 21,
+      "unit": "seconds",
+      "reveal": "About 21 seconds, and that includes you. Time yourself tonight.",
+      "level": 1,
+      "source": "https://www.nbcnews.com/science/science-news/thanks-gravity-large-mammals-all-take-21-seconds-pee-n144756",
+      "checked": "2026-12-24"
+    },
+    {
+      "topic": "Viking leftovers",
+      "q": "The length of a famous fossilized Viking poop in York, England: higher or lower than 12 inches?",
+      "line": 12,
+      "value": 8,
+      "unit": "inches",
+      "reveal": "Eight inches. It’s in a museum, and in 2003 somebody dropped it and it broke in three.",
+      "level": 3,
+      "source": "https://en.wikipedia.org/wiki/Lloyds_Bank_coprolite",
+      "checked": "2026-12-24"
+    },
+    {
+      "topic": "Pizza",
+      "q": "The longest pizza ever made, in California in 2017: higher or lower than 10,000 feet?",
+      "line": 10000,
+      "value": 6333,
+      "unit": "feet",
+      "reveal": "Still well over a mile of pizza, and someone probably asked for pineapple.",
+      "level": 2,
+      "source": "https://www.guinnessworldrecords.com/world-records/longest-pizza",
+      "checked": "2026-12-24"
+    },
+    {
+      "topic": "French kissing",
+      "q": "Bacteria passed on in one ten-second French kiss: higher or lower than 250 million bacteria?",
+      "line": 250,
+      "value": 80,
+      "unit": "million bacteria",
+      "reveal": "About 80 million. Merry Christmas to anyone under the mistletoe.",
+      "level": 3,
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4233210/",
+      "checked": "2026-12-24"
+    },
+    {
+      "topic": "Old fruitcake",
+      "q": "The age of an “almost edible” fruitcake found in Antarctica in 2017: higher or lower than 140 years?",
+      "line": 140,
+      "value": 106,
+      "unit": "years",
+      "reveal": "106 years old, and still in better shape than most of us will be tomorrow.",
+      "level": 2,
+      "source": "https://www.wusf.org/2017-08-14/photos-almost-edible-106-year-old-fruitcake-found-in-antarctica",
+      "checked": "2026-12-24"
+    },
+    {
+      "topic": "Festive beards",
+      "q": "The most Christmas ornaments clipped into one man’s beard: higher or lower than 1,000 ornaments?",
+      "line": 1000,
+      "value": 710,
+      "unit": "ornaments",
+      "reveal": "710 of them, all hanging from one very patient man in Idaho.",
+      "level": 2,
+      "source": "https://www.guinnessworldrecords.com/world-records/540926-most-baubles-in-a-beard",
+      "checked": "2026-12-24"
+    }
+  ],
+  "demo": {
+    "facts": [
+      {
+        "topic": "Snow women",
+        "q": "The tallest snowwoman ever built, in Bethel, Maine: higher or lower than 60 feet?",
+        "line": 60,
+        "value": 122,
+        "unit": "feet",
+        "reveal": "122 feet and one inch. It took a month to build her.",
+        "level": 1,
+        "source": "https://www.guinnessworldrecords.com/world-records/tallest-snowman",
+        "checked": "2026-12-24"
+      },
+      {
+        "topic": "Christmas lights",
+        "q": "The number of Christmas lights on one New York family’s record-breaking home in 2014: higher or lower than 1 million lights?",
+        "line": 1000000,
+        "value": 601736,
+        "unit": "lights",
+        "reveal": "601,736 lights in New York State. Imagine being the neighbor’s curtains.",
+        "level": 1,
+        "source": "https://www.guinnessworldrecords.com/world-records/most-lights-on-a-residential-property",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+}

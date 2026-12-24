@@ -1,0 +1,214 @@
+{
+  "facts": [
+    {
+      "text": "In 2023, a Swedish town’s giant straw Christmas goat was pulled apart by ____.",
+      "answer": "hungry birds",
+      "accept": [
+        "birds",
+        "jackdaws",
+        "hungry jackdaws",
+        "a flock of birds",
+        "crows"
+      ],
+      "decoys": [
+        "drunk Santas",
+        "other goats",
+        "a marching band"
+      ],
+      "note": "The jackdaws had found seeds in the straw. Most years, the danger is people setting it on fire.",
+      "source": "https://www.thelocal.se/20231214/swedens-gavle-goat-is-christmas-dinner-for-peckish-birds",
+      "checked": "2026-12-24"
+    },
+    {
+      "text": "One real Victorian Christmas card says “A Joyous Christmas to You” with a picture of ____.",
+      "answer": "a dead robin",
+      "accept": [
+        "dead robins",
+        "a dead bird",
+        "dead birds",
+        "a robin lying dead"
+      ],
+      "decoys": [
+        "a weeping turkey",
+        "an angry cabbage",
+        "grandpa in the bathtub"
+      ],
+      "note": "Dead birds turned up on a lot of Victorian cards. Nobody is completely sure why.",
+      "source": "https://www.smithsonianmag.com/smart-news/forget-snowmen-and-reindeer-these-surreal-victorian-christmas-cards-featured-killer-frogs-dead-robins-and-roasted-rats-180989986/",
+      "checked": "2026-12-24"
+    },
+    {
+      "text": "In 1927, the US Department of Commerce gave Santa Claus ____.",
+      "answer": "a pilot’s license",
+      "accept": [
+        "pilot license",
+        "a pilot’s licence",
+        "a flying license",
+        "a license to fly",
+        "airway maps",
+        "maps"
+      ],
+      "decoys": [
+        "a parking ticket",
+        "a fishing permit",
+        "a noise complaint"
+      ],
+      "note": "He got maps too, and a promise to keep the runway lights on for Christmas Eve.",
+      "source": "https://blogs.loc.gov/picturethis/2013/12/caught-our-eyes-santa-gets-credentials/",
+      "checked": "2026-12-24"
+    },
+    {
+      "text": "In Ukraine, it is a Christmas tradition to decorate the tree with fake ____.",
+      "answer": "spider webs",
+      "accept": [
+        "spiderwebs",
+        "cobwebs",
+        "webs",
+        "spiders",
+        "spiders and webs"
+      ],
+      "decoys": [
+        "eyebrows",
+        "sausages",
+        "teeth"
+      ],
+      "note": "In the folk tale, spiders decorate a poor family’s tree and the webs turn to silver and gold.",
+      "source": "https://www.mentalfloss.com/holidays/christmas/why-eastern-europeans-hang-spider-webs-from-christmas-trees",
+      "checked": "2026-12-24"
+    },
+    {
+      "text": "In Icelandic folklore, a giant Christmas cat eats people who didn’t get any ____.",
+      "answer": "new clothes",
+      "accept": [
+        "clothes",
+        "clothing",
+        "new clothing",
+        "new outfits",
+        "new socks",
+        "socks"
+      ],
+      "decoys": [
+        "compliments",
+        "leftovers",
+        "hugs"
+      ],
+      "note": "So be grateful for the socks. They could save your life.",
+      "source": "https://www.smithsonianmag.com/smart-news/each-christmas-icelands-yule-cat-takes-fashion-policing-extreme-180961420/",
+      "checked": "2026-12-24"
+    },
+    {
+      "text": "Lobsters attract a mate by squirting pee out of their ____.",
+      "answer": "faces",
+      "accept": [
+        "face",
+        "heads",
+        "head",
+        "antennae",
+        "foreheads"
+      ],
+      "decoys": [
+        "armpits",
+        "knees",
+        "elbows"
+      ],
+      "note": "The pee is full of scent, so it works a bit like cologne.",
+      "source": "https://utmsi.utexas.edu/science-and-the-sea/print-article/the-sweet-smell-of-romance/",
+      "checked": "2026-12-24"
+    },
+    {
+      "text": "In the 2000s, police officers in one part of India were paid extra for growing ____.",
+      "answer": "mustaches",
+      "accept": [
+        "mustache",
+        "moustaches",
+        "moustache",
+        "facial hair"
+      ],
+      "decoys": [
+        "taller",
+        "marigolds",
+        "giant pumpkins"
+      ],
+      "note": "30 rupees a month in Madhya Pradesh. The bosses said mustaches get more respect.",
+      "source": "https://www.irishtimes.com/news/the-awesome-aura-from-a-hairy-upper-lip-1.408059",
+      "checked": "2026-12-24"
+    },
+    {
+      "text": "From 1998 to 2021, the city of Christchurch, New Zealand, paid an official ____.",
+      "answer": "wizard",
+      "accept": [
+        "city wizard",
+        "warlock",
+        "magician"
+      ],
+      "decoys": [
+        "sheep therapist",
+        "cloud inspector",
+        "town hugger"
+      ],
+      "note": "About $11,000 a year, to “provide acts of wizardry and other wizard-like services.”",
+      "source": "https://www.wusf.org/2021-10-15/a-new-zealand-city-is-taking-its-official-wizard-off-the-payroll-after-over-2-decades",
+      "checked": "2026-12-24"
+    },
+    {
+      "text": "During World War I, France started building a fake ____ to fool German bombers.",
+      "answer": "Paris",
+      "accept": [
+        "city",
+        "city of Paris",
+        "second Paris",
+        "capital",
+        "capital city",
+        "copy of Paris",
+        "train station"
+      ],
+      "decoys": [
+        "moon",
+        "cheese factory",
+        "Belgium"
+      ],
+      "note": "It was made of wood and painted canvas, with fake lights. The war ended before it was done.",
+      "source": "https://historynet.com/faux-paris-1918/",
+      "checked": "2026-12-24"
+    },
+    {
+      "text": "In Denmark, if you’re still single at 25, your friends may cover you in ____.",
+      "answer": "cinnamon",
+      "accept": [
+        "ground cinnamon",
+        "cinnamon powder",
+        "cinnamon and eggs",
+        "spice",
+        "spices"
+      ],
+      "decoys": [
+        "melted cheese",
+        "sticky notes",
+        "pickled herring"
+      ],
+      "note": "They often tie you to a lamppost first. If you make it to 30, they switch to pepper.",
+      "source": "https://www.atlasobscura.com/foods/pebersvend-birthday-spice-attack",
+      "checked": "2026-12-24"
+    }
+  ],
+  "demo": {
+    "facts": [
+      {
+        "text": "The town of Boring, Oregon, has teamed up with a village in Scotland called ____.",
+        "answer": "Dull",
+        "accept": [
+          "Dull, Scotland",
+          "Dull Village"
+        ],
+        "decoys": [
+          "Tedious",
+          "Beige",
+          "Lesser Yawning"
+        ],
+        "note": "It became official-ish in 2012. A place in Australia called Bland joined them later.",
+        "source": "https://en.wikipedia.org/wiki/Dull,_Perth_and_Kinross",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+}

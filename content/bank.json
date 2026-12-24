@@ -1,0 +1,928 @@
+{
+  "questions": [
+    {
+      "q": "How many days are in a leap year?",
+      "a": "366",
+      "level": 1
+    },
+    {
+      "q": "Which gas do people need to breathe in to stay alive?",
+      "a": "Oxygen",
+      "level": 1
+    },
+    {
+      "q": "How many strings does a standard guitar have?",
+      "a": "Six",
+      "level": 1
+    },
+    {
+      "q": "Which ocean lies between California and Japan?",
+      "a": "The Pacific",
+      "level": 1
+    },
+    {
+      "q": "What is the largest planet in our solar system?",
+      "a": "Jupiter",
+      "level": 1
+    },
+    {
+      "q": "Which fast food chain sells the Big Mac?",
+      "a": "McDonald’s",
+      "level": 1
+    },
+    {
+      "q": "What do you call a female deer?",
+      "a": "A doe",
+      "level": 1
+    },
+    {
+      "q": "How many reindeer pull Santa’s sleigh, counting Rudolph?",
+      "a": "Nine",
+      "level": 1
+    },
+    {
+      "q": "Which grumpy green character stole Christmas?",
+      "a": "The Grinch",
+      "level": 1
+    },
+    {
+      "q": "Which US city has the Golden Gate Bridge?",
+      "a": "San Francisco",
+      "level": 1
+    },
+    {
+      "q": "Which fruit is guacamole made from?",
+      "a": "Avocado",
+      "level": 1
+    },
+    {
+      "q": "Hummus is made mostly from what?",
+      "a": "Chickpeas or garbanzo beans",
+      "level": 1
+    },
+    {
+      "q": "How many players does a soccer team have on the field?",
+      "a": "11",
+      "level": 1
+    },
+    {
+      "q": "Which sport uses a shuttlecock?",
+      "a": "Badminton",
+      "level": 1
+    },
+    {
+      "q": "What is the tallest animal in the world?",
+      "a": "The giraffe",
+      "level": 1
+    },
+    {
+      "q": "In which country would you find the Taj Mahal?",
+      "a": "India",
+      "level": 1
+    },
+    {
+      "q": "What is the currency of Japan?",
+      "a": "The yen",
+      "level": 1
+    },
+    {
+      "q": "In Finding Nemo, what kind of fish is Nemo?",
+      "a": "A clownfish",
+      "level": 1
+    },
+    {
+      "q": "Who lives in a pineapple under the sea?",
+      "a": "SpongeBob SquarePants",
+      "level": 1
+    },
+    {
+      "q": "What is the name of the toy cowboy in Toy Story?",
+      "a": "Woody",
+      "level": 1
+    },
+    {
+      "q": "Which superhero is also called the Dark Knight?",
+      "a": "Batman",
+      "level": 1
+    },
+    {
+      "q": "Which glowing rock makes Superman weak?",
+      "a": "Kryptonite",
+      "level": 1
+    },
+    {
+      "q": "Which band sang “Hey Jude”?",
+      "a": "The Beatles",
+      "level": 1
+    },
+    {
+      "q": "Who sang “Thriller”?",
+      "a": "Michael Jackson",
+      "level": 1
+    },
+    {
+      "q": "How many minutes are in two hours?",
+      "a": "120",
+      "level": 1
+    },
+    {
+      "q": "What is 12 times 12?",
+      "a": "144",
+      "level": 1
+    },
+    {
+      "q": "What is half of 90?",
+      "a": "45",
+      "level": 1
+    },
+    {
+      "q": "What color do you get when you mix blue and yellow paint?",
+      "a": "Green",
+      "level": 1
+    },
+    {
+      "q": "How many colors are traditionally in a rainbow?",
+      "a": "Seven",
+      "level": 1
+    },
+    {
+      "q": "Which month has the fewest days?",
+      "a": "February",
+      "level": 1
+    },
+    {
+      "q": "What do you call a dome-shaped house made of snow blocks?",
+      "a": "An igloo",
+      "level": 1
+    },
+    {
+      "q": "What does a thermometer measure?",
+      "a": "Temperature",
+      "level": 1
+    },
+    {
+      "q": "What is a dried grape called?",
+      "a": "A raisin",
+      "level": 1
+    },
+    {
+      "q": "Which nut is in a Snickers bar?",
+      "a": "Peanut",
+      "level": 1
+    },
+    {
+      "q": "What dark green wrap goes around a sushi roll?",
+      "a": "Seaweed or nori",
+      "level": 1
+    },
+    {
+      "q": "Which Italian city has canals instead of streets?",
+      "a": "Venice",
+      "level": 1
+    },
+    {
+      "q": "Which country gave the United States the Statue of Liberty?",
+      "a": "France",
+      "level": 1
+    },
+    {
+      "q": "What is the largest US state by area?",
+      "a": "Alaska",
+      "level": 1
+    },
+    {
+      "q": "Which US state is famous for its potatoes?",
+      "a": "Idaho",
+      "level": 1
+    },
+    {
+      "q": "What is December 31 called?",
+      "a": "New Year’s Eve",
+      "level": 1
+    },
+    {
+      "q": "What kind of tree do acorns grow on?",
+      "a": "Oak",
+      "level": 1
+    },
+    {
+      "q": "Which plant do people kiss under at Christmas?",
+      "a": "Mistletoe",
+      "level": 1
+    },
+    {
+      "q": "What flavor is a classic candy cane?",
+      "a": "Peppermint",
+      "level": 1
+    },
+    {
+      "q": "In the song, what kind of bird sits in a pear tree?",
+      "a": "A partridge",
+      "level": 1
+    },
+    {
+      "q": "What is Frosty the Snowman’s nose made of?",
+      "a": "A button",
+      "level": 1
+    },
+    {
+      "q": "What do you call hot melted rock once it leaves a volcano?",
+      "a": "Lava",
+      "level": 1
+    },
+    {
+      "q": "How many legs does a spider have?",
+      "a": "Eight",
+      "level": 1
+    },
+    {
+      "q": "How many cards are in a standard deck, without jokers?",
+      "a": "52",
+      "level": 1
+    },
+    {
+      "q": "Which chess piece do you have to trap to win?",
+      "a": "The king",
+      "level": 1
+    },
+    {
+      "q": "In bowling, what is it called when you knock down all ten pins at once?",
+      "a": "A strike",
+      "level": 1
+    },
+    {
+      "q": "Which sport is played at Wimbledon?",
+      "a": "Tennis",
+      "level": 1
+    },
+    {
+      "q": "How many rings are on the Olympic flag?",
+      "a": "Five",
+      "level": 1
+    },
+    {
+      "q": "Which company makes the iPhone?",
+      "a": "Apple",
+      "level": 1
+    },
+    {
+      "q": "Which bird is a symbol of peace?",
+      "a": "A dove",
+      "level": 1
+    },
+    {
+      "q": "What is the fastest land animal?",
+      "a": "The cheetah",
+      "level": 1
+    },
+    {
+      "q": "What do you call a group of wolves?",
+      "a": "A pack",
+      "level": 1
+    },
+    {
+      "q": "Which flat pasta do you layer with sauce and cheese, then bake?",
+      "a": "Lasagna",
+      "level": 1
+    },
+    {
+      "q": "Ketchup is made mostly from which fruit?",
+      "a": "Tomato",
+      "level": 1
+    },
+    {
+      "q": "Which drink is made from fermented grapes?",
+      "a": "Wine",
+      "level": 1
+    },
+    {
+      "q": "What is the main alcohol in a margarita?",
+      "a": "Tequila",
+      "level": 1
+    },
+    {
+      "q": "What is the name of Barbie’s boyfriend?",
+      "a": "Ken",
+      "level": 1
+    },
+    {
+      "q": "Which fairy-tale princess lost a glass slipper?",
+      "a": "Cinderella",
+      "level": 1
+    },
+    {
+      "q": "Who painted the Mona Lisa?",
+      "a": "Leonardo da Vinci",
+      "level": 1
+    },
+    {
+      "q": "Who wrote Romeo and Juliet?",
+      "a": "William Shakespeare",
+      "level": 1
+    },
+    {
+      "q": "Which famous ship hit an iceberg and sank in 1912?",
+      "a": "The Titanic",
+      "level": 1
+    },
+    {
+      "q": "Which number do you call for an emergency in the US?",
+      "a": "911",
+      "level": 1
+    },
+    {
+      "q": "What do you call the long seat in the living room that everyone fights over?",
+      "a": "Couch or sofa",
+      "level": 1
+    },
+    {
+      "q": "What does BYOB stand for?",
+      "a": "Bring your own bottle or booze",
+      "level": 1
+    },
+    {
+      "q": "What does the E on a gas gauge mean?",
+      "a": "Empty",
+      "level": 1
+    },
+    {
+      "q": "Which force pulls you down to the ground, especially after eggnog?",
+      "a": "Gravity",
+      "level": 1
+    },
+    {
+      "q": "What is the capital of Australia?",
+      "a": "Canberra",
+      "level": 2
+    },
+    {
+      "q": "What is the capital of Canada?",
+      "a": "Ottawa",
+      "level": 2
+    },
+    {
+      "q": "What is the capital of New Zealand?",
+      "a": "Wellington",
+      "level": 2
+    },
+    {
+      "q": "What is the smallest country in the world?",
+      "a": "Vatican City",
+      "level": 2
+    },
+    {
+      "q": "Which metal has the chemical symbol Au?",
+      "a": "Gold",
+      "level": 2
+    },
+    {
+      "q": "What is the chemical symbol for iron?",
+      "a": "Fe",
+      "level": 2
+    },
+    {
+      "q": "How many bones does an adult human have?",
+      "a": "206",
+      "level": 2
+    },
+    {
+      "q": "What is the longest bone in the human body?",
+      "a": "The femur or thigh bone",
+      "level": 2
+    },
+    {
+      "q": "Which organ makes insulin?",
+      "a": "The pancreas",
+      "level": 2
+    },
+    {
+      "q": "How many hearts does an octopus have?",
+      "a": "Three",
+      "level": 2
+    },
+    {
+      "q": "What is the largest animal alive today?",
+      "a": "The blue whale",
+      "level": 2
+    },
+    {
+      "q": "Which tiny bird can hover and fly backward?",
+      "a": "The hummingbird",
+      "level": 2
+    },
+    {
+      "q": "What do you call a baby kangaroo?",
+      "a": "A joey",
+      "level": 2
+    },
+    {
+      "q": "Which mammal has a duck’s bill and lays eggs?",
+      "a": "The platypus",
+      "level": 2
+    },
+    {
+      "q": "Which 1984 movie made “I’ll be back” famous?",
+      "a": "The Terminator",
+      "level": 2
+    },
+    {
+      "q": "Who directed Jurassic Park?",
+      "a": "Steven Spielberg",
+      "level": 2
+    },
+    {
+      "q": "In The Matrix, what color is the pill Neo swallows?",
+      "a": "Red",
+      "level": 2
+    },
+    {
+      "q": "What is the name of the coffee shop in Friends?",
+      "a": "Central Perk",
+      "level": 2
+    },
+    {
+      "q": "Which paper company does Michael Scott work for in The Office?",
+      "a": "Dunder Mifflin",
+      "level": 2
+    },
+    {
+      "q": "In Frozen, what is the name of Elsa’s sister?",
+      "a": "Anna",
+      "level": 2
+    },
+    {
+      "q": "Which kind of car is the time machine in Back to the Future?",
+      "a": "A DeLorean",
+      "level": 2
+    },
+    {
+      "q": "Which Indian movie gave us the Oscar-winning song “Naatu Naatu”?",
+      "a": "RRR",
+      "level": 2
+    },
+    {
+      "q": "Which Bollywood star is nicknamed King Khan?",
+      "a": "Shah Rukh Khan",
+      "level": 2
+    },
+    {
+      "q": "Which TV quiz show does the hero of Slumdog Millionaire play?",
+      "a": "Who Wants to Be a Millionaire?",
+      "level": 2
+    },
+    {
+      "q": "In which Indian city is Bollywood based?",
+      "a": "Mumbai or Bombay",
+      "level": 2
+    },
+    {
+      "q": "Who sang “Rolling in the Deep”?",
+      "a": "Adele",
+      "level": 2
+    },
+    {
+      "q": "Which band recorded “Bohemian Rhapsody”?",
+      "a": "Queen",
+      "level": 2
+    },
+    {
+      "q": "Which singer named an album 1989, after the year she was born?",
+      "a": "Taylor Swift",
+      "level": 2
+    },
+    {
+      "q": "Who had a 1994 hit with “All I Want for Christmas Is You”?",
+      "a": "Mariah Carey",
+      "level": 2
+    },
+    {
+      "q": "Which duo recorded “Last Christmas”?",
+      "a": "Wham!",
+      "level": 2
+    },
+    {
+      "q": "In A Christmas Carol, what is Scrooge’s first name?",
+      "a": "Ebenezer",
+      "level": 2
+    },
+    {
+      "q": "What is the name of the Grinch’s dog?",
+      "a": "Max",
+      "level": 2
+    },
+    {
+      "q": "In The Nightmare Before Christmas, who is the Pumpkin King?",
+      "a": "Jack Skellington",
+      "level": 2
+    },
+    {
+      "q": "Which of Santa’s reindeer shares a name with a little archer of love?",
+      "a": "Cupid",
+      "level": 2
+    },
+    {
+      "q": "On the fifth day of Christmas, what did my true love give to me?",
+      "a": "Five golden rings",
+      "level": 2
+    },
+    {
+      "q": "Which prickly plant with red berries is said to deck the halls?",
+      "a": "Holly",
+      "level": 2
+    },
+    {
+      "q": "What is the main ingredient of tofu?",
+      "a": "Soybeans",
+      "level": 2
+    },
+    {
+      "q": "What does the word “chai” mean in Hindi?",
+      "a": "Tea",
+      "level": 2
+    },
+    {
+      "q": "Which spice makes curry powder yellow?",
+      "a": "Turmeric",
+      "level": 2
+    },
+    {
+      "q": "What is ghee?",
+      "a": "Clarified butter",
+      "level": 2
+    },
+    {
+      "q": "What do you call espresso topped up with hot water?",
+      "a": "An Americano",
+      "level": 2
+    },
+    {
+      "q": "Which paper-thin pastry is baklava made with?",
+      "a": "Phyllo or filo",
+      "level": 2
+    },
+    {
+      "q": "Which nut is marzipan made from?",
+      "a": "Almond",
+      "level": 2
+    },
+    {
+      "q": "What is Japanese rice wine called?",
+      "a": "Sake",
+      "level": 2
+    },
+    {
+      "q": "Which cocktail is just vodka and orange juice?",
+      "a": "A screwdriver",
+      "level": 2
+    },
+    {
+      "q": "Which country does Gouda cheese come from?",
+      "a": "The Netherlands or Holland",
+      "level": 2
+    },
+    {
+      "q": "Which desert covers most of North Africa?",
+      "a": "The Sahara",
+      "level": 2
+    },
+    {
+      "q": "Mount Everest is part of which mountain range?",
+      "a": "The Himalayas",
+      "level": 2
+    },
+    {
+      "q": "In which country is Machu Picchu?",
+      "a": "Peru",
+      "level": 2
+    },
+    {
+      "q": "Which river runs through London?",
+      "a": "The Thames",
+      "level": 2
+    },
+    {
+      "q": "Which country used to be called Siam?",
+      "a": "Thailand",
+      "level": 2
+    },
+    {
+      "q": "How many points is a field goal worth in American football?",
+      "a": "Three",
+      "level": 2
+    },
+    {
+      "q": "How many holes are on a full-size golf course?",
+      "a": "18",
+      "level": 2
+    },
+    {
+      "q": "What do you call three goals by one player in a single game?",
+      "a": "A hat trick",
+      "level": 2
+    },
+    {
+      "q": "How many balls are in an over in cricket?",
+      "a": "Six",
+      "level": 2
+    },
+    {
+      "q": "To the nearest mile, how long is a marathon?",
+      "a": "26 miles",
+      "level": 2
+    },
+    {
+      "q": "In tennis, what word means a score of zero?",
+      "a": "Love",
+      "level": 2
+    },
+    {
+      "q": "What does ATM stand for?",
+      "a": "Automated teller machine",
+      "level": 2
+    },
+    {
+      "q": "What does GPS stand for?",
+      "a": "Global Positioning System",
+      "level": 2
+    },
+    {
+      "q": "What do you call a group of crows?",
+      "a": "A murder",
+      "level": 2
+    },
+    {
+      "q": "What is arachnophobia a fear of?",
+      "a": "Spiders",
+      "level": 2
+    },
+    {
+      "q": "Which instrument does Yo-Yo Ma play?",
+      "a": "The cello",
+      "level": 2
+    },
+    {
+      "q": "At sea level, water boils at what temperature in Fahrenheit?",
+      "a": "212 degrees",
+      "level": 2
+    },
+    {
+      "q": "What is the center of an atom called?",
+      "a": "The nucleus",
+      "level": 2
+    },
+    {
+      "q": "What is 15 percent of 200?",
+      "a": "30",
+      "level": 2
+    },
+    {
+      "q": "How many seconds are in an hour?",
+      "a": "3,600",
+      "level": 2
+    },
+    {
+      "q": "How many is a baker’s dozen?",
+      "a": "13",
+      "level": 2
+    },
+    {
+      "q": "In which year did World War II end?",
+      "a": "1945",
+      "level": 2
+    },
+    {
+      "q": "Who painted The Starry Night?",
+      "a": "Vincent van Gogh",
+      "level": 2
+    },
+    {
+      "q": "Which store sells furniture named in Swedish, with one tiny wrench to build it?",
+      "a": "IKEA",
+      "level": 2
+    },
+    {
+      "q": "What is the capital of Mongolia?",
+      "a": "Ulaanbaatar",
+      "level": 3
+    },
+    {
+      "q": "What is the chemical symbol for tungsten?",
+      "a": "W",
+      "level": 3
+    },
+    {
+      "q": "Which letter doesn’t appear in the name of any US state?",
+      "a": "Q",
+      "level": 3
+    },
+    {
+      "q": "Which is the only US state with a one-syllable name?",
+      "a": "Maine",
+      "level": 3
+    },
+    {
+      "q": "Which ocean trench is the deepest in the world?",
+      "a": "The Mariana Trench",
+      "level": 3
+    },
+    {
+      "q": "What is the dot over a lowercase i called?",
+      "a": "A tittle",
+      "level": 3
+    },
+    {
+      "q": "What is the plastic tip of a shoelace called?",
+      "a": "An aglet",
+      "level": 3
+    },
+    {
+      "q": "What is the word for the smell of rain on dry ground?",
+      "a": "Petrichor",
+      "level": 3
+    },
+    {
+      "q": "What is a baby puffin called?",
+      "a": "A puffling",
+      "level": 3
+    },
+    {
+      "q": "What do you call a group of owls?",
+      "a": "A parliament",
+      "level": 3
+    },
+    {
+      "q": "At what temperature do Fahrenheit and Celsius read the same?",
+      "a": "Minus 40",
+      "level": 3
+    },
+    {
+      "q": "Which planet spins on its side? Try not to giggle.",
+      "a": "Uranus",
+      "level": 3
+    },
+    {
+      "q": "Who composed The Nutcracker?",
+      "a": "Tchaikovsky",
+      "level": 3
+    },
+    {
+      "q": "In the first Home Alone, what do the two burglars call themselves?",
+      "a": "The Wet Bandits",
+      "level": 3
+    },
+    {
+      "q": "Which reindeer’s name comes from the German word for lightning?",
+      "a": "Blitzen",
+      "level": 3
+    },
+    {
+      "q": "How many gifts are given in total in “The Twelve Days of Christmas”?",
+      "a": "364",
+      "level": 3
+    },
+    {
+      "q": "Which Christmas song opens with chestnuts roasting on an open fire?",
+      "a": "The Christmas Song",
+      "level": 3
+    },
+    {
+      "q": "Real caviar is the eggs of which fish?",
+      "a": "Sturgeon",
+      "level": 3
+    },
+    {
+      "q": "Which Indian city is known as the Pink City?",
+      "a": "Jaipur",
+      "level": 3
+    },
+    {
+      "q": "What is the currency of Thailand?",
+      "a": "The baht",
+      "level": 3
+    },
+    {
+      "q": "Who wrote Frankenstein?",
+      "a": "Mary Shelley",
+      "level": 3
+    },
+    {
+      "q": "What do the British call an eggplant?",
+      "a": "An aubergine",
+      "level": 3
+    },
+    {
+      "q": "What is the largest desert on Earth, counting cold ones?",
+      "a": "Antarctica",
+      "level": 3
+    },
+    {
+      "q": "What do you call a triangle with three sides of different lengths?",
+      "a": "Scalene",
+      "level": 3
+    },
+    {
+      "q": "What is the chemical name for ordinary table salt?",
+      "a": "Sodium chloride",
+      "level": 3
+    },
+    {
+      "q": "What color is an airplane’s black box?",
+      "a": "Orange",
+      "level": 3
+    },
+    {
+      "q": "What is the pale half-moon at the base of your fingernail called?",
+      "a": "The lunula",
+      "level": 3
+    },
+    {
+      "q": "In which sport would you field at silly mid-off?",
+      "a": "Cricket",
+      "level": 3
+    },
+    {
+      "q": "Which toy company’s name comes from the Danish for “play well”?",
+      "a": "LEGO",
+      "level": 3
+    },
+    {
+      "q": "What does the “a.m.” in 8 a.m. stand for?",
+      "a": "Ante meridiem",
+      "level": 3
+    }
+  ],
+  "demo": {
+    "questions": [
+      {
+        "q": "How many wheels does a bicycle have?",
+        "a": "Two",
+        "level": 1
+      },
+      {
+        "q": "What is two plus two?",
+        "a": "Four",
+        "level": 1
+      },
+      {
+        "q": "What sound does a cow make?",
+        "a": "Moo",
+        "level": 1
+      },
+      {
+        "q": "What do you call a baby cat?",
+        "a": "A kitten",
+        "level": 1
+      },
+      {
+        "q": "Which day comes after Tuesday?",
+        "a": "Wednesday",
+        "level": 1
+      },
+      {
+        "q": "What color is the sky on a clear day?",
+        "a": "Blue",
+        "level": 1
+      },
+      {
+        "q": "What is the opposite of up?",
+        "a": "Down",
+        "level": 1
+      },
+      {
+        "q": "What is frozen water called?",
+        "a": "Ice",
+        "level": 1
+      },
+      {
+        "q": "How many months are in a year?",
+        "a": "12",
+        "level": 1
+      },
+      {
+        "q": "Which shape has three sides?",
+        "a": "A triangle",
+        "level": 1
+      },
+      {
+        "q": "Which letter comes after A?",
+        "a": "B",
+        "level": 1
+      },
+      {
+        "q": "What do chickens lay?",
+        "a": "Eggs",
+        "level": 1
+      },
+      {
+        "q": "How many legs does a dog have?",
+        "a": "Four",
+        "level": 1
+      },
+      {
+        "q": "What do you use to unlock a door?",
+        "a": "A key",
+        "level": 1
+      }
+    ]
+  }
+}

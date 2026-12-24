@@ -1,0 +1,56 @@
+{
+  "puzzles": [
+    {
+      "category": "Movie title",
+      "phrase": "NATIONAL LAMPOON'S CHRISTMAS VACATION"
+    },
+    {
+      "category": "Movie line",
+      "phrase": "MERRY CHRISTMAS, YA FILTHY ANIMAL"
+    },
+    {
+      "category": "Song title",
+      "phrase": "YOU'RE A MEAN ONE, MR. GRINCH"
+    },
+    {
+      "category": "Song title",
+      "phrase": "I SAW MOMMY KISSING SANTA CLAUS"
+    },
+    {
+      "category": "Things said at a party",
+      "phrase": "THIS EGGNOG IS MOSTLY RUM"
+    },
+    {
+      "category": "Things said at a potluck",
+      "phrase": "YOU CAN NEVER HAVE TOO MANY SAMOSAS"
+    },
+    {
+      "category": "Things said by the host",
+      "phrase": "PLEASE TAKE SOME LEFTOVERS HOME"
+    },
+    {
+      "category": "Words of wisdom",
+      "phrase": "REGIFTING IS BASICALLY RECYCLING"
+    },
+    {
+      "category": "Things you say about a bad gift",
+      "phrase": "IT'S THE THOUGHT THAT COUNTS"
+    },
+    {
+      "category": "Bad news",
+      "phrase": "SANTA SAW WHAT YOU DID LAST NIGHT"
+    }
+  ],
+  "demo": {
+    "puzzles": [
+      {
+        "category": "Song line",
+        "phrase": "JINGLE ALL THE WAY"
+      },
+      {
+        "category": "Late-night snack",
+        "phrase": "MILK AND COOKIES FOR SANTA"
+      }
+    ]
+  }
+}

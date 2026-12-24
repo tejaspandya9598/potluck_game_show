@@ -85,7 +85,7 @@ Run one browser command at a time. **Open every sheet with the Read tool and loo
 | `price` | `{ closest: [{ name, detail, price, source, checked }], under: [same], demo: { closest, under: [] } }` |
 | `wheel` | `{ puzzles: [{ category, phrase }], demo: { puzzles } }` capitals, A to Z, spaces and `' - & , . ! ?`, words up to 14 letters, 4 rows of 14 |
 | `higher` | `{ facts: [{ topic, q, line, value, unit, reveal, level: 1..3, source, checked }], demo: { facts } }` `q` ends with the line, value never equals it |
-| `friends` | `{ questions: [{ q, a }], demo: { questions } }` very easy, one-word answers of 4 to 7 letters |
+| `friends` | `{ questions: [{ q, a, accept? }], demo: { questions } }` very easy, one-word answers of 4 to 7 letters; `accept` lists other right answers |
 | `brain` | `{ prompts: ['Name something ...'], demo: { prompts } }` |
 | `snow` | `{ facts: [{ text: 'A sentence with ____ in it.', answer, accept: [], decoys: [3 funny lies], note, source, checked }], demo: { facts } }` |
 | `vodka` | `{ questions: ['Questions to ask the drinkers'] }` |

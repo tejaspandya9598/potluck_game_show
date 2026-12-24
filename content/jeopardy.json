@@ -1,25 +1,141 @@
 {
   "categories": [
-    { "name": "Christmas movies", "questions": [
-      { "q": "In Home Alone, which city is the family flying to when they forget Kevin?", "a": "Paris" },
-      { "q": "In Elf, what does Buddy pour all over his spaghetti?", "a": "Maple syrup" },
-      { "q": "Die Hard takes place in which fictional Los Angeles skyscraper?", "a": "Nakatomi Plaza" },
-      { "q": "In It’s a Wonderful Life, what is the name of the angel trying to earn his wings?", "a": "Clarence" } ] },
-    { "name": "Food and booze", "questions": [
-      { "q": "Which spirit goes into a mojito?", "a": "Rum" },
-      { "q": "Which country gave us panettone?", "a": "Italy" },
-      { "q": "Which berry gives gin its flavor?", "a": "Juniper" },
-      { "q": "Which spice, one of the most expensive in the world, comes from a crocus flower?", "a": "Saffron" } ] },
-    { "name": "Christmas abroad", "questions": [
-      { "q": "Which country sends London a giant Christmas tree every year?", "a": "Norway" },
-      { "q": "In Japan, Christmas dinner often comes from which American fast food chain?", "a": "KFC" },
-      { "q": "The poinsettia is native to which country?", "a": "Mexico" },
-      { "q": "What do people in Iceland traditionally give each other on Christmas Eve?", "a": "Books" } ] },
-    { "name": "Bodies and beasts", "questions": [
-      { "q": "What is the largest organ of the human body?", "a": "Skin" },
-      { "q": "What is the only mammal that can truly fly?", "a": "The bat" },
-      { "q": "What is a group of flamingos called?", "a": "A flamboyance" },
-      { "q": "Which animal does cube-shaped poops?", "a": "The wombat" } ] }
+    {
+      "name": "Christmas movies",
+      "questions": [
+        {
+          "q": "In Home Alone, which city is the family flying to when they forget Kevin?",
+          "a": "Paris",
+          "source": "https://en.wikipedia.org/wiki/Home_Alone",
+          "checked": "2026-12-24"
+        },
+        {
+          "q": "In Elf, what does Buddy pour all over his spaghetti at his first family dinner?",
+          "a": "Maple syrup",
+          "source": "https://www.dallasobserver.com/food-drink/we-tried-buddy-the-elfs-spaghetti-and-maple-syrup-18163523/",
+          "checked": "2026-12-24"
+        },
+        {
+          "q": "Die Hard takes place in which fictional Los Angeles skyscraper?",
+          "a": "Nakatomi Plaza",
+          "source": "https://en.wikipedia.org/wiki/Die_Hard",
+          "checked": "2026-12-24"
+        },
+        {
+          "q": "In It’s a Wonderful Life, what is the name of the angel trying to earn his wings?",
+          "a": "Clarence",
+          "source": "https://en.wikipedia.org/wiki/It%27s_a_Wonderful_Life",
+          "checked": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Food and booze",
+      "questions": [
+        {
+          "q": "Which spirit goes into a mojito?",
+          "a": "Rum",
+          "source": "https://en.wikipedia.org/wiki/Mojito",
+          "checked": "2026-12-24"
+        },
+        {
+          "q": "Which country gave us panettone, the tall Christmas cake?",
+          "a": "Italy",
+          "source": "https://en.wikipedia.org/wiki/Panettone",
+          "checked": "2026-12-24"
+        },
+        {
+          "q": "Which berry gives gin its main flavor?",
+          "a": "Juniper",
+          "source": "https://en.wikipedia.org/wiki/Gin",
+          "checked": "2026-12-24"
+        },
+        {
+          "q": "Which spice, one of the most expensive in the world, comes from a crocus flower?",
+          "a": "Saffron",
+          "source": "https://en.wikipedia.org/wiki/Saffron",
+          "checked": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Christmas abroad",
+      "questions": [
+        {
+          "q": "Which country sends London a giant Christmas tree every year?",
+          "a": "Norway",
+          "source": "https://en.wikipedia.org/wiki/Trafalgar_Square_Christmas_tree",
+          "checked": "2026-12-24"
+        },
+        {
+          "q": "In Japan, Christmas dinner often comes from which American fast food chain?",
+          "a": "KFC",
+          "source": "https://www.smithsonianmag.com/arts-culture/why-japan-is-obsessed-with-kentucky-fried-chicken-on-christmas-1-161666960/",
+          "checked": "2026-12-24"
+        },
+        {
+          "q": "The poinsettia is named after a US diplomat who brought it home from which country?",
+          "a": "Mexico",
+          "source": "https://en.wikipedia.org/wiki/Poinsettia",
+          "checked": "2026-12-24"
+        },
+        {
+          "q": "What is the most popular Christmas gift in Iceland, usually given on Christmas Eve?",
+          "a": "Books",
+          "source": "https://en.wikipedia.org/wiki/J%C3%B3lab%C3%B3kafl%C3%B3%C3%B0",
+          "checked": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Bodies and beasts",
+      "questions": [
+        {
+          "q": "What is the human body’s largest organ? You’re wearing it.",
+          "a": "Skin",
+          "source": "https://my.clevelandclinic.org/health/body/10978-skin",
+          "checked": "2026-12-24"
+        },
+        {
+          "q": "What is the only mammal that can truly fly?",
+          "a": "The bat",
+          "source": "https://www.nationalgeographic.com/animals/mammals/facts/bats",
+          "checked": "2026-12-24"
+        },
+        {
+          "q": "A group of flamingos isn’t just a flock. Which much showier F-word is it?",
+          "a": "A flamboyance",
+          "source": "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+          "checked": "2026-12-24"
+        },
+        {
+          "q": "Which animal does cube-shaped poops?",
+          "a": "The wombat",
+          "source": "https://www.smithsonianmag.com/smart-news/why-wombats-make-cube-shaped-poos-180970847/",
+          "checked": "2026-12-24"
+        }
+      ]
+    }
   ],
-  "demo": { "categories": [ { "name": "Easy ones", "questions": [ { "q": "What color is Santa’s suit?", "a": "Red" }, { "q": "What do you hang by the fireplace for Santa to fill?", "a": "Stockings" } ] } ] }
+  "demo": {
+    "categories": [
+      {
+        "name": "Easy ones",
+        "questions": [
+          {
+            "q": "What color is Santa’s suit?",
+            "a": "Red",
+            "source": "https://en.wikipedia.org/wiki/Santa_Claus",
+            "checked": "2026-12-24"
+          },
+          {
+            "q": "What do you hang by the fireplace for Santa to fill?",
+            "a": "Stockings",
+            "source": "https://en.wikipedia.org/wiki/Christmas_stocking",
+            "checked": "2026-12-24"
+          }
+        ]
+      }
+    ]
+  }
 }
