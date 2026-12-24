@@ -1,0 +1,11 @@
+import { launch, wait } from './drive.mjs'; import { stage } from './stage.mjs';
+const sizes = (process.argv[2] || '2,2,3').split(',').map(Number); const tag = sizes.join(''); const s = await stage({ sizes, start: false }); const b = await launch(); let bad = 0;
+try {
+  const p = await b.page({ url: s.url + '/screen', width: 1600, height: 900, touch: false, name: 'screen' }); await p.wait('document.querySelector(".lobby")'); await p.eval('wake.remove()');
+  const snap = async (n, ms = 900) => { await wait(ms); await p.shot(`shots/screen-${tag}-${n}.png`); const l = await p.layout(); if (l.length) { bad += l.length; console.log(n, l); } };
+  await snap('1-lobby'); await s.host('START'); await snap('2-street'); console.log('street fps', await p.fps()); await s.host('OPEN_DOOR', { n: 9 }); await snap('3-door', 700); await s.host('NEXT'); await snap('4-explain', 1500); await p.wait('document.querySelector(".exscore")', 'scoring scene', 9000); await snap('5-scoring', 1800);
+  await s.host('NEXT'); await snap('6-demo-intro'); await s.host('NEXT'); await s.host('NEXT'); await s.host('NEXT'); await snap('7-demo-end', 1500); await s.host('NEXT'); await snap('8-ready'); await s.host('NEXT'); await snap('9-play'); console.log('game fps', await p.fps());
+  for (const x of s.show.players.slice(0, 3)) { const { token } = await s.post('/api/join', { player: x.id }); await s.post('/api/play', { token, type: 'ANSWER', payload: { value: 'yes' } }); } while (s.show.game.stage !== 'results') await s.host('NEXT'); await snap('10-results', 1700); await s.host('NEXT');
+  await s.host('SLIP', { player: s.show.players[0].id, kind: 'name' }); await snap('11-stamp', 700); await wait(3200); const silent = s.show.doors.find((d) => d.game === 'brain').n; await s.host('OPEN_DOOR', { n: silent }); while (s.show.game.stage !== 'seating') await s.host('NEXT'); await snap('12-seats', 1700); await s.host('LEAVE_GAME');
+  await s.host('PODIUM'); for (let i = 0; i < sizes.length; i++) await s.host('NEXT'); await snap('13-podium', 1600); if (p.errors.length) { bad += 1; console.log('page errors', p.errors); }
+} finally { await b.close(); await s.close(); } console.log(tag, bad ? bad + ' problems' : 'clean'); process.exit(bad ? 1 : 0);

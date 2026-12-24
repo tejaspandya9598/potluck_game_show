@@ -61,7 +61,7 @@ function createApp({ games, order, finale, content, dataDir, pin, port, quiet })
   const ping = setInterval(() => clients.forEach((c, res) => res.write('event: ping\ndata: 1\n\n')), 10000); ping.unref();
 
   // ---------- requests ----------
-  const HEAD = { 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', 'Content-Security-Policy': "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:" };
+  const HEAD = { 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', 'Content-Security-Policy': "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' data:" };
   const send = (res, code, body, type) => { if (res.headersSent) return; res.writeHead(code, { ...HEAD, 'Content-Type': type || 'application/json; charset=utf-8' }); res.end(typeof body === 'string' || Buffer.isBuffer(body) ? body : JSON.stringify(body)); };
   function page(res, name) {
     const ids = [...order, finale].filter((id) => games[id]); const has = (id, f) => fs.existsSync(path.join(ROOT, 'games', id, f));

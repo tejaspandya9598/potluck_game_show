@@ -1,0 +1,10 @@
+@import url('/fonts/fonts.css');
+:root {
+  --night: #2b4d70; --ink: #26303a; --snow: #f5f6f3; --shade: #c9d7de; --kraft: #b9b4aa; --lamp: #f2b843;
+  --teal: #2f7a78; --red: #c5452f; --mustard: #d18a2a; --plum: #7a3a52; --blue: #3f6f9a; --pine: #4c7a3d;
+  --right: #2f7a54; --wrong: #b3372a; --cut: 'Londrina Solid', sans-serif; --read: 'Averia Sans Libre', sans-serif; --print: 'Ranchers', sans-serif; --note: 'Boogaloo', sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; -webkit-text-size-adjust: 100%; }
+button, input { font: inherit; color: inherit; }
+.t-teal { --c: var(--teal); } .t-red { --c: var(--red); } .t-mustard { --c: var(--mustard); } .t-plum { --c: var(--plum); } .t-blue { --c: var(--blue); } .t-pine { --c: var(--pine); }
