@@ -252,8 +252,8 @@ function makeCore({ games, order, finale, content }) {
     host(show, now) {
       const out = views.screen(show, now); const G = show.game;
       out.settings = show.settings; out.roster = show.players.map((p) => ({ ...p })); out.ledger = show.ledger.slice(-60).reverse();
-      out.doors = show.doors.map((d) => ({ n: d.n, state: d.state, best: d.best, game: d.game, name: modOf(d.game).name })); out.finale = { ...show.finale, name: modOf(finale).name };
-      out.gameSettings = Object.fromEntries([...order, finale].map((id) => [id, { name: games[id].name, items: Object.entries(games[id].settings || {}).map(([key, d]) => ({ key, label: d.label, min: d.min, max: d.max, step: d.step, set: (show.overrides[id] || {})[key] ?? null })) }]));
+      out.doors = show.doors.map((d) => ({ n: d.n, state: d.state, best: d.best, game: d.game, name: modOf(d.game).name })); out.finale = { ...show.finale, name: (games[finale] || { name: 'The finale' }).name };
+      out.gameSettings = Object.fromEntries([...order, finale].filter((id) => games[id]).map((id) => [id, { name: games[id].name, items: Object.entries(games[id].settings || {}).map(([key, d]) => ({ key, label: d.label, min: d.min, max: d.max, step: d.step, set: (show.overrides[id] || {})[key] ?? null })) }]));
       if (G) {
         const ctx = context(show, now, false); const mod = modOf(G.id); out.game.settings = settingsOf(show, mod, ctx);
         if (inPlay(show)) out.game.host = mod.hostView(ctx, G.g);
