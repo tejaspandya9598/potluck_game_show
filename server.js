@@ -43,8 +43,9 @@ function createApp({ games, order, finale, content, dataDir, pin, port, quiet })
 
   // ---------- live updates ----------
   const clients = new Map(); // response -> { role, token }
-  const playerOf = (token) => { const id = phones.get(token); return id && store.show.players.some((p) => p.id === id) ? id : null; };
-  const online = () => { const on = {}; clients.forEach((c) => { const id = c.role === 'play' && playerOf(c.token); if (id) on[id] = true; }); return on; };
+  const standIns = new Map(); // the host's iPad acting as someone's phone
+  const playerOf = (token) => { const id = phones.get(token) || standIns.get(token); return id && store.show.players.some((p) => p.id === id) ? id : null; };
+  const online = () => { const on = {}; clients.forEach((c) => { const id = c.role === 'play' && !standIns.has(c.token) && playerOf(c.token); if (id) on[id] = true; }); return on; };
   function message(c, now, on) {
     const show = store.show; const base = { rev: store.rev, now, join, online: on };
     if (c.role === 'screen') return { ...base, ...core.views.screen(show, now) };
@@ -117,6 +118,7 @@ function createApp({ games, order, finale, content, dataDir, pin, port, quiet })
     }
     if (p === '/api/host') {
       const s = pinState(req, b.pin); if (s !== 200) return send(res, s, { error: PIN_ERROR[s] }); const now = Date.now();
+      if (b.type === 'PHONE_FOR') { const who = (b.payload || {}).player; if (!store.show.players.some((x) => x.id === who)) return send(res, 400, { error: 'Pick a player.' }); const token = crypto.randomBytes(12).toString('hex'); standIns.set(token, who); return send(res, 200, { token }); }
       return attempt(res, () => {
         if (b.type === 'UNDO') store.undo(b.rev, now); else if (b.type === 'BACK') store.back(b.rev, now);
         else if (b.type === 'RELEASE') { signOut((b.payload || {}).player); savePhones(); }

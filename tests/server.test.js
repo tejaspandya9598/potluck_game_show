@@ -71,6 +71,12 @@ test('the clock runs out by itself and every screen hears about it', async (t) =
 
 test('a double-tapped button is refused the second time', async (t) => { const s = await start(t); await playing(s); const rev = s.app.store.hostRev; const r = await Promise.all([s.host('NEXT', {}, rev), s.host('NEXT', {}, rev)]); assert.deepEqual(r.map((x) => x.status).sort(), [200, 409]); });
 
+test('the iPad can stand in for a phone without signing it out', async (t) => {
+  const s = await start(t); const [p] = await playing(s); const { token } = await s.post('/api/join', { player: p.id }); const phone = await s.listen('role=play&token=' + token);
+  const r = await s.host('PHONE_FOR', { player: p.id }); assert.equal((await s.post('/api/play', { token: r.token, type: 'ANSWER', payload: { value: 'yes' } })).status, 200); assert.equal(s.app.store.show.game.g.answers[p.id], 'yes'); assert.equal(phone.last.me.id, p.id);
+  assert.equal((await s.post('/api/host', { pin: 'x', type: 'PHONE_FOR', payload: { player: p.id } })).status, 401);
+});
+
 test('nonsense requests get an answer and change nothing', async (t) => {
   const s = await start(t); assert.equal((await s.post('/api/host', null, '{bad')).status, 400); assert.equal((await s.post('/api/play', null, 'null')).status, 401); assert.equal((await s.post('/api/play', { token: 'x', type: 'ANSWER' })).status, 401);
   assert.equal((await s.post('/api/host', { pin: '2512', type: '__proto__' })).status, 400); assert.equal((await s.post('/api/nope', {})).status, 404);
