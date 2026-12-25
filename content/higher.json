@@ -1,26 +1,26 @@
 {
   "facts": [
     {
-      "topic": "Pigs in love",
-      "q": "The average pig’s orgasm, according to Guinness World Records: higher or lower than 12 minutes?",
-      "line": 12,
-      "value": 30,
-      "unit": "minutes",
-      "reveal": "Guinness says 30 minutes on average, and sometimes 90. Next time around, be a pig.",
+      "topic": "Sholay",
+      "q": "How long Sholay ran without a break at one Mumbai cinema: higher or lower than 2 years?",
+      "line": 2,
+      "value": 5,
+      "unit": "years",
+      "reveal": "More than five years, at the Minerva. That’s a lot of samosas in the interval.",
       "level": 1,
-      "source": "https://www.guinnessworldrecords.com/world-records/100659-longest-orgasm-in-mammals",
-      "checked": "2026-12-24"
+      "source": "https://en.wikipedia.org/wiki/Sholay",
+      "checked": "2026-12-25"
     },
     {
-      "topic": "Kissing",
-      "q": "The longest kiss on record: higher or lower than 24 hours?",
-      "line": 24,
-      "value": 58.6,
-      "unit": "hours",
-      "reveal": "58 hours and 35 minutes, by a couple in Thailand in 2013. Guinness has since retired the record.",
+      "topic": "Sachin Tendulkar",
+      "q": "The number of international centuries Sachin Tendulkar scored: higher or lower than 75 centuries?",
+      "line": 75,
+      "value": 100,
+      "unit": "centuries",
+      "reveal": "Exactly 100. Nobody else has got there.",
       "level": 1,
-      "source": "https://www.guinnessworldrecords.com/news/2023/7/why-did-we-deactivate-the-longest-kiss-world-record-754853",
-      "checked": "2026-12-24"
+      "source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+      "checked": "2026-12-25"
     },
     {
       "topic": "Litter on the Moon",
@@ -67,15 +67,15 @@
       "checked": "2026-12-24"
     },
     {
-      "topic": "Marsupial romance",
-      "q": "The longest a tiny marsupial called the antechinus can mate in one go: higher or lower than 5 hours?",
-      "line": 5,
-      "value": 14,
-      "unit": "hours",
-      "reveal": "Up to 14 hours. By the end of the season, every male has died of it.",
+      "topic": "Fingernails",
+      "q": "The length of all the nails on one hand of a man from Pune, added up: higher or lower than 15 feet?",
+      "line": 15,
+      "value": 29.8,
+      "unit": "feet",
+      "reveal": "Nearly 30 feet. He stopped cutting them in 1952 and gave in after 66 years.",
       "level": 3,
-      "source": "https://news.uq.edu.au/2013-10-08-dying-sex-extreme-mammal-habits",
-      "checked": "2026-12-24"
+      "source": "https://en.wikipedia.org/wiki/Shridhar_Chillal",
+      "checked": "2026-12-25"
     },
     {
       "topic": "Beetles at the gym",
@@ -100,14 +100,14 @@
       "checked": "2026-12-25"
     },
     {
-      "topic": "Vishy Anand",
-      "q": "Viswanathan Anand’s age when he became India’s first chess grandmaster: higher or lower than 22 years?",
-      "line": 22,
+      "topic": "Gukesh",
+      "q": "D. Gukesh’s age when he became world chess champion: higher or lower than 21 years?",
+      "line": 21,
       "value": 18,
       "unit": "years",
-      "reveal": "He was 18, in 1988. What were you doing at 18?",
+      "reveal": "He was 18, the youngest ever. Garry Kasparov was 22.",
       "level": 2,
-      "source": "https://en.wikipedia.org/wiki/Viswanathan_Anand",
+      "source": "https://en.wikipedia.org/wiki/Gukesh_Dommaraju",
       "checked": "2026-12-25"
     },
     {
@@ -174,6 +174,72 @@
       "reveal": "About eight days. Then it climbs all the way down the tree to go.",
       "level": 2,
       "source": "https://en.wikipedia.org/wiki/Sloth",
+      "checked": "2026-12-25"
+    },
+    {
+      "topic": "Rohit Sharma",
+      "q": "Rohit Sharma’s highest score in a one-day international: higher or lower than 220 runs?",
+      "line": 220,
+      "value": 264,
+      "unit": "runs",
+      "reveal": "264 against Sri Lanka in 2014. Sri Lanka’s whole team made less.",
+      "level": 2,
+      "source": "https://en.wikipedia.org/wiki/Rohit_Sharma",
+      "checked": "2026-12-25"
+    },
+    {
+      "topic": "Yuvraj Singh",
+      "q": "How many balls Yuvraj Singh needed for his fifty in the six sixes match: higher or lower than 17 balls?",
+      "line": 17,
+      "value": 12,
+      "unit": "balls",
+      "reveal": "Just 12, against England in 2007.",
+      "level": 2,
+      "source": "https://en.wikipedia.org/wiki/Yuvraj_Singh",
+      "checked": "2026-12-25"
+    },
+    {
+      "topic": "Qutub Minar",
+      "q": "The height of the Qutub Minar in Delhi: higher or lower than 100 meters?",
+      "line": 100,
+      "value": 72.5,
+      "unit": "meters",
+      "reveal": "72.5 meters, or about 24 floors.",
+      "level": 2,
+      "source": "https://en.wikipedia.org/wiki/Qutb_Minar",
+      "checked": "2026-12-25"
+    },
+    {
+      "topic": "Taj Mahal",
+      "q": "How long it took to build the whole Taj Mahal: higher or lower than 35 years?",
+      "line": 35,
+      "value": 22,
+      "unit": "years",
+      "reveal": "About 22 years, from 1631 to 1653. Still faster than some metro lines.",
+      "level": 1,
+      "source": "https://en.wikipedia.org/wiki/Taj_Mahal",
+      "checked": "2026-12-25"
+    },
+    {
+      "topic": "Stepwells",
+      "q": "The number of steps in Chand Baori, the giant stepwell in Rajasthan: higher or lower than 2,000 steps?",
+      "line": 2000,
+      "value": 3500,
+      "unit": "steps",
+      "reveal": "3,500 steps, going 13 stories down. No lift.",
+      "level": 3,
+      "source": "https://en.wikipedia.org/wiki/Chand_Baori",
+      "checked": "2026-12-25"
+    },
+    {
+      "topic": "Sunlight",
+      "q": "How long sunlight takes to reach Earth: higher or lower than 15 minutes?",
+      "line": 15,
+      "value": 8.3,
+      "unit": "minutes",
+      "reveal": "A bit over eight minutes. You’re always looking at an old sun.",
+      "level": 1,
+      "source": "https://en.wikipedia.org/wiki/Sunlight",
       "checked": "2026-12-25"
     }
   ],

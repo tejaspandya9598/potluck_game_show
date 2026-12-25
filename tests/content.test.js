@@ -23,7 +23,7 @@ test('every file has the right number of everything', () => {
   assert.equal(bank.questions.length, 250); assert.equal(bank.demo.questions.length, 14);
   assert.deepEqual([price.closest.length, price.under.length, price.demo.closest.length + price.demo.under.length], [8, 4, 2]);
   assert.deepEqual([wheel.puzzles.length, wheel.demo.puzzles.length], [10, 2]);
-  assert.deepEqual([higher.facts.length, higher.demo.facts.length], [16, 2]);
+  assert.deepEqual([higher.facts.length, higher.demo.facts.length], [22, 2]);
   assert.deepEqual([friends.questions.length, friends.demo.questions.length], [20, 2]);
   assert.deepEqual([brain.prompts.length, brain.demo.prompts.length], [18, 2]);
   assert.deepEqual([snow.facts.length, snow.demo.facts.length], [10, 1]);
