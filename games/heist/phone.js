@@ -25,8 +25,9 @@
   const JOB = { thief: 'Who do you want to knock out?', bodyguard: 'Who do you want to protect?', inspector: 'Who do you want to check?', guest: 'Who do you suspect the most?' };
   function night(v, app) {
     const mates = v.mates || []; const theirs = v.theirs || {}; const names = list(mates.map((id) => name(app, id))); const sub = (id) => { if (id === app.me.id) return 'You'; const by = Object.keys(theirs).filter((m) => theirs[m] === id); if (by.length) return list(by.map((m) => name(app, m))) + '’s pick'; if (mates.includes(id)) return 'Your partner'; const x = v.names.find((n) => n.id === id); return x.no ? 'Not twice running' : null; };
-    const picks = Object.values(theirs); let foot = v.mine ? 'Got it. You can still change it.' : 'Tap a name'; if (mates.length) foot = !v.mine ? (picks.length ? `${names} picked ${list([...new Set(picks)].map((id) => name(app, id)))}` : `You and ${names} must agree`) : picks.length < mates.length ? `Waiting for ${names}` : picks.every((x) => x === v.mine) ? 'You both agree. You can still change it.' : `${names} picked ${list([...new Set(picks)].map((id) => name(app, id)))}. Agree!`;
-    return { body: Kit.head(v.night === 1 ? 'Night 1 is safe' : 'Night ' + v.night) + Kit.small(JOB[v.role]) + grid(v, app, 'PICK', { sub, on: v.mine ? [v.mine] : [] }), foot };
+    // The big line at the bottom is the same on every phone. What thieves need to agree on is in the small print.
+    const picks = [...new Set(Object.values(theirs))]; const plan = !mates.length ? JOB[v.role] : !picks.length ? `You and ${names}: who to knock out?` : picks.length === 1 && picks[0] === v.mine ? `You and ${names} agree` : `${names} picked ${list(picks.map((id) => name(app, id)))}. Agree!`;
+    return { body: Kit.head(v.night === 1 ? 'Night 1 is safe' : 'Night ' + v.night) + Kit.small(plan) + grid(v, app, 'PICK', { sub, on: v.mine ? [v.mine] : [] }), foot: v.mine ? 'Got it. You can still change it.' : 'Tap a name' };
   }
   function gone(v, app) {
     const where = v.how === 'night' ? 'You’re knocked out' : 'You’re out in the snow';

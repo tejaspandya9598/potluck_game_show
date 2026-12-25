@@ -58,7 +58,7 @@ function makeCore({ games, order, finale, content }) {
       left: (name) => (ctx.content[name] || []).length - ((store[name] || []).length),
       fx: only((name) => fx(show, name)),
       timer: {
-        start: only((key, secs) => { G.timer = { key, secs, endsAt: now + secs * 1000, paused: false, left: null }; }),
+        start: only((key, secs, { hidden = false } = {}) => { G.timer = { key, secs, endsAt: now + secs * 1000, paused: false, left: null, ...(hidden ? { hidden } : {}) }; }), // hidden: nobody sees this clock
         clear: only(() => { G.timer = null; }),
         left: () => (G.timer ? Math.max(0, G.timer.paused ? G.timer.left : G.timer.endsAt - now) : 0),
         key: () => (G.timer ? G.timer.key : null),
@@ -255,7 +255,7 @@ function makeCore({ games, order, finale, content }) {
 
   // ---------- what each screen may see ----------
   const inPlay = (show) => show.game && (show.game.stage === 'demo' || show.game.stage === 'play') && show.game.g;
-  const clock = (G) => (G.timer ? { key: G.timer.key, secs: G.timer.secs, endsAt: G.timer.endsAt, paused: G.timer.paused, left: G.timer.left } : null);
+  const clock = (G) => (G.timer ? { key: G.timer.key, secs: G.timer.secs, endsAt: G.timer.endsAt, paused: G.timer.paused, left: G.timer.left, ...(G.timer.hidden ? { hidden: true } : {}) } : null);
   const placed = (show) => { const s = scores(show); return show.teams.map((t) => ({ team: t.id, score: s[t.id] })).sort((a, b) => a.score - b.score || b.team - a.team); };
   function shared(show, now) {
     const s = scores(show); const G = show.game;

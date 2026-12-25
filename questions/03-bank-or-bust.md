@@ -1,6 +1,6 @@
 # Bank or Bust: quick questions
 
-170 questions. Every team gets the same mix of easy, medium and hard, and no question comes up twice.
+250 questions. Every team gets the same mix of easy, medium and hard, and no question comes up twice.
 
 ## Easy
 
@@ -205,3 +205,98 @@
 | 182 | What do chickens lay? | Eggs |
 | 183 | How many legs does a dog have? | Four |
 | 184 | What do you use to unlock a door? | A key |
+
+## Added for extra rounds: easy
+
+| # | Question | Answer |
+|---|---|---|
+| 185 | How many sides does a hexagon have? | Six |
+| 186 | How many letters are in the English alphabet? | 26 |
+| 187 | Which planet is called the Red Planet? | Mars |
+| 188 | Which star is closest to Earth? | The sun |
+| 189 | What does a caterpillar turn into? | A butterfly or a moth |
+| 190 | How many cents are in a quarter? | 25 |
+| 191 | What is the capital of the United States? | Washington, D.C. |
+| 192 | Which European country is shaped like a boot? | Italy |
+| 193 | Which pirate is always chasing Peter Pan? | Captain Hook |
+| 194 | What does Popeye eat to get strong? | Spinach |
+| 195 | What is the name of Mickey Mouse’s dog? | Pluto |
+| 196 | Who is Batman’s sidekick? | Robin |
+| 197 | Which striped animal is the national animal of India? | The tiger |
+| 198 | Which Hindu holiday is known as the festival of lights? | Diwali |
+| 199 | At which Indian festival does everyone throw colored powder? | Holi |
+| 200 | Which three-cornered Indian snack is often filled with spiced potatoes? | Samosa |
+| 201 | Which creamy Indian curry is half dairy and half poultry, going by its name? | Butter chicken |
+| 202 | Which sport made Sachin Tendulkar famous? | Cricket |
+| 203 | What do Americans celebrate on July 4? | Independence Day |
+| 204 | What do people call Santa’s wife? | Mrs. Claus |
+| 205 | What do kids leave out for Santa to eat? | Cookies |
+| 206 | Where is Santa’s workshop? | The North Pole |
+| 207 | What does Santa leave for naughty kids? | Coal |
+| 208 | What usually goes on the very top of a Christmas tree? | A star or an angel |
+| 209 | What is the date of Christmas Eve? | December 24 |
+| 210 | Which cookie shouts “You can’t catch me” and runs away? | The Gingerbread Man |
+| 211 | What is 7 times 8? | 56 |
+| 212 | Which vegetable makes you cry when you chop it? | Onion |
+| 213 | Which US city is nicknamed the Big Apple? | New York |
+| 214 | What is the name of the snowman in Frozen? | Olaf |
+| 215 | Which green ogre has a talking donkey for a friend? | Shrek |
+| 216 | Which instrument has 88 keys? | The piano |
+| 217 | What do you call a pointy stick of ice hanging from a roof? | An icicle |
+
+## Added for extra rounds: medium
+
+| # | Question | Answer |
+|---|---|---|
+| 218 | What is the capital of Spain? | Madrid |
+| 219 | What is the capital of Egypt? | Cairo |
+| 220 | What is the capital of Brazil? It isn’t Rio. | Brasília |
+| 221 | What is the currency of India? | The rupee |
+| 222 | Which planet is closest to the sun? | Mercury |
+| 223 | Which gas do plants take in from the air to make food? | Carbon dioxide |
+| 224 | How many teeth are in a full adult mouth, counting wisdom teeth? | 32 |
+| 225 | What is the largest bird in the world? | The ostrich |
+| 226 | What do you call a group of lions? | A pride |
+| 227 | Which detective lives at 221B Baker Street? | Sherlock Holmes |
+| 228 | Who wrote Pride and Prejudice? | Jane Austen |
+| 229 | Who painted the ceiling of the Sistine Chapel? | Michelangelo |
+| 230 | In which city is the Colosseum? | Rome |
+| 231 | Who played Jack in the movie Titanic? | Leonardo DiCaprio |
+| 232 | Who played Iron Man in the 2008 movie? | Robert Downey Jr. |
+| 233 | In which Bollywood movie does Aamir Khan play an engineering student called Rancho? | 3 Idiots |
+| 234 | Bollywood fans say DDLJ. What does it stand for? | Dilwale Dulhania Le Jayenge |
+| 235 | Which Indian city is nicknamed India’s Silicon Valley? | Bengaluru or Bangalore |
+| 236 | The Taj Mahal is in which Indian city? | Agra |
+| 237 | Which river is the holiest in Hinduism? | The Ganges or Ganga |
+| 238 | Paneer is what kind of food? | Cheese |
+| 239 | Which Indian yogurt drink comes sweet, salty or with mango? | Lassi |
+| 240 | Who led India’s Salt March in 1930? | Mahatma Gandhi |
+| 241 | In which year did India become independent? | 1947 |
+| 242 | How many nights does Hanukkah last? | Eight |
+| 243 | The three wise men brought gold and two other gifts. Name one. | Frankincense or myrrh |
+| 244 | Stollen is a Christmas bread from which country? | Germany |
+| 245 | In A Christmas Carol, who is Scrooge’s dead business partner? | Jacob Marley |
+| 246 | In golf, what do you call one stroke under par? | A birdie |
+| 247 | What shape is a stop sign? | An octagon |
+| 248 | Calamari is which sea creature? | Squid |
+| 249 | Which TV show turns a chemistry teacher into a drug lord? | Breaking Bad |
+| 250 | Which vitamin does your skin make in sunlight? | Vitamin D |
+
+## Added for extra rounds: hard
+
+| # | Question | Answer |
+|---|---|---|
+| 251 | What is the capital of Turkey? It isn’t Istanbul. | Ankara |
+| 252 | In which country is the ancient city of Petra? | Jordan |
+| 253 | Which blood type can be given to almost anyone? | O negative |
+| 254 | Which letter is the Roman numeral for 50? | L |
+| 255 | What is the largest organ inside your body? | The liver |
+| 256 | What is the chemical symbol for potassium? | K |
+| 257 | Which pasta has a name that means “little ears”? | Orecchiette |
+| 258 | Who wrote India’s national anthem? | Rabindranath Tagore |
+| 259 | What is the word for a fear of heights? | Acrophobia |
+| 260 | What is the most common element in the universe? | Hydrogen |
+| 261 | What is India’s smallest state by area? | Goa |
+| 262 | Who wrote and sang “Feliz Navidad”? | José Feliciano |
+| 263 | Which of Santa’s reindeer comes last in alphabetical order? | Vixen |
+| 264 | In cricket, what does it mean to be out for a duck? | You scored zero |

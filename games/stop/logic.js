@@ -69,7 +69,7 @@ module.exports = {
   },
   timeUp(ctx, g, key) {
     if (key === 'show' && g.step === 'reveal') return this.score(ctx, g); if (key !== 'count' || g.step !== 'count') return;
-    const late = ctx.now - g.due; g.from += g.secs * 1000 + (late >= 0 && late < 1000 ? late : GRACE); g.sub = 'hide'; // much later than that means the clock was paused
+    const late = ctx.now - g.due; g.from += g.secs * 1000 + (late >= 0 && late < 1000 ? late : GRACE); if (g.sub === 'open') { g.sub = 'hide'; g.auto = ctx.now; } // much later than that means the clock was paused
     if (this.everyone(ctx, g)) return this.close(ctx, g); this.distract(ctx, g);
   },
 

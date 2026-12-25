@@ -97,7 +97,7 @@ module.exports = {
     if (!(id in g.roles)) ctx.fail('You’re in from the next heist.'); const alive = g.living.includes(id); const x = typeof p.value === 'string' ? p.value : '';
     if (type === 'SEEN') { if (!g.seen.includes(id)) g.seen.push(id); return; }
     if (type === 'PICK') { if (g.step !== 'night') ctx.fail('It’s not night any more.'); if (!alive) ctx.fail('You’re out, so you sleep through this.'); return this.pick(ctx, g, id, x); }
-    if (type === 'READY') { if (g.step !== 'day' || !alive) ctx.fail('Not right now.'); g.ready = g.ready.filter((y) => y !== id); if (p.on !== false) g.ready.push(id); if (here(ctx, g).every((y) => g.ready.includes(y))) this.poll(ctx, g); return; }
+    if (type === 'READY') { if (g.step !== 'day' || !alive) ctx.fail('Not right now.'); g.ready = g.ready.filter((y) => y !== id); if (p.on !== false) g.ready.push(id); if (here(ctx, g).every((y) => g.ready.includes(y)) && ctx.timer.left() > 3000) ctx.timer.start('talk', 3); return; } // a short clock, not a jump: the host may be tapping “Start the vote” right now, and that tap mustn't close it
     if (type === 'VOTE') {
       if (g.step !== 'vote') ctx.fail('Voting is closed.'); if (!alive) ctx.fail('You’re out, so you can’t vote.'); if (x === id) ctx.fail('You can’t vote for yourself.'); if (!g.living.includes(x)) ctx.fail('Tap someone who’s still in.');
       g.votes[id] = x; if (here(ctx, g).every((y) => g.votes[y]) && ctx.timer.left() > 3000) ctx.timer.start('vote', 3); return;
@@ -118,7 +118,7 @@ module.exports = {
   },
   hostView(ctx, g) {
     const name = (id) => (id ? ctx.player(id).name : 'nobody'); const out = this.screen(ctx, g); const m = g.morning; const t = g.tally; const end = g.step === 'end';
-    if (!end) out.secret = { roles: g.roles, living: g.living, ...(g.step === 'night' ? { picks: g.picks, agreed: loose(g).length > 1 && agreed(ctx, g) } : {}), ...(m ? { target: m.target, guard: g.guarded } : {}) };
+    if (!end) out.secret = { roles: g.roles, living: g.living, ...(g.step === 'night' ? { picks: g.picks } : {}), ...(m ? { target: m.target, guard: g.guarded } : {}) };
     out.away = g.living.filter((id) => ctx.player(id).away);
     const mins = ctx.settings.talk % 60 ? ctx.settings.talk + ' seconds' : ctx.settings.talk === 60 ? 'one minute' : ctx.settings.talk / 60 + ' minutes';
     out.say = {

@@ -11,7 +11,7 @@ window.friendsCount = (typed, answer, accept) => { const squash = (s) => String(
   // Typed but not locked in: send it just before the clock runs out, so what the phone promised is what counts.
   setInterval(() => {
     const el = document.querySelector('[data-live]'); const G = el && Phone.app.s && Phone.app.s.game; if (!G) { sent = null; return; } const t = G.timer; if (!t || t.paused || t.endsAt - window.Net.now() > 700) return;
-    const v = clean(document.querySelector('.body [data-draft]')?.value); if (!v || v === el.dataset.typed || v === sent) return; sent = v; Phone.send('TYPE', { value: v });
+    const v = clean(document.querySelector('.body [data-draft]')?.value); if (!v || v === el.dataset.typed || v === sent) return; sent = v; Phone.send('TYPE', { value: v }).then((r) => { if (!r) sent = null; }); // the phone was busy sending something else: try again
   }, 120);
   const points = (n) => `<div class="fpw ${n > 0 ? 'pos' : n < 0 ? 'neg' : ''}">${n > 0 ? '+' + n : n < 0 ? '−' + -n : '0'}</div>`; const paper = (small, word, cls) => `<div class="fpp ${cls}"><small>${small}</small><b>${word}</b></div>`;
   Phone.game('friends', {

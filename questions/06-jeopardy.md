@@ -76,7 +76,7 @@ All 16 on a board are played. One of them, picked at random, is worth double. Th
 | 29 | 25 | How many arms does a typical snowflake have? | Six | [link](https://en.wikipedia.org/wiki/Snowflake) |
 | 30 | 50 | Which planet is famous for its huge rings? | Saturn | [link](https://en.wikipedia.org/wiki/Saturn) |
 | 31 | 75 | What is the hardest substance in the human body? | Tooth enamel | [link](https://en.wikipedia.org/wiki/Tooth_enamel) |
-| 32 | 100 | Which cuddly animal has fingerprints a lot like ours? | The koala | [link](https://en.wikipedia.org/wiki/Koala) |
+| 32 | 100 | Which cuddly animal has fingerprints a lot like ours? | The koala | [link](https://www.livescience.com/14007-koalas-human-fingerprints.html) |
 
 # Demo round
 

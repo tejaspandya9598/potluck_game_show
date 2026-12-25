@@ -18,7 +18,7 @@
   // The people who are up, team by team in the order of the score tags. draw(team, k) says what goes over them and how each looks.
   function crowd(v, app, draw) {
     const room = 1296 / v.teams.length;
-    return `<div class="hcrowd">${v.teams.map((t, k) => {
+    return `<div class="hcrowd n${v.teams.length}">${v.teams.map((t, k) => {
       const color = app.team(t.id).color; const w = Math.floor(Math.min(166, (room - 22) / t.up.length)); const d = draw(t, k);
       return `<section class="t-${color} ${d.cls || ''}" data-k="g${t.id}" style="--w:${w}px;--g:${Math.floor(room - 12)}px;--i:${k}"><div class="hover">${d.over || ''}</div><div class="hrow">${t.up.map((x) => { const i = seat(app, x.id); const look = d.look(x); return `<div class="hp" data-k="${x.id}"><div class="hsign">${d.sign(x)}</div><svg class="hman" data-k="${v.step}" viewBox="-130 -124 260 336">${look.length > 1 ? Film.turn(look[2], Film.person(color, i, look[0]), Film.person(color, i, look[1])) : Film.person(color, i, look[0])}</svg><span class="hname" data-fit>${app.esc(app.player(x.id).name)}</span></div>`; }).join('')}</div></section>`;
     }).join('')}</div>`;
