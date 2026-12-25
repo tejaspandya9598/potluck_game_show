@@ -8,9 +8,9 @@ One puzzle per team, picked at random.
 | 2 | Movie line | MOGAMBO KHUSH HUA |
 | 3 | Song title | CHAIYYA CHAIYYA |
 | 4 | Movie line | HOW'S THE JOSH? HIGH, SIR! |
-| 5 | Things said at a party | WHO INVITED MY EX? |
-| 6 | Things said at a potluck | YOU CAN NEVER HAVE TOO MANY SAMOSAS |
-| 7 | Things said by the host | PLEASE TAKE SOME LEFTOVERS HOME |
+| 5 | Things said at a wedding | WHEN WILL THE FOOD START? |
+| 6 | Cricket commentary | DHONI FINISHES OFF IN STYLE |
+| 7 | Famous lies | I AM REACHING IN FIVE MINUTES |
 | 8 | Words of wisdom | CALORIES DON'T COUNT ON WEEKENDS |
 | 9 | Things Indian parents say | WHAT WILL PEOPLE SAY? |
 | 10 | Things Indian aunties ask | WHEN ARE YOU GETTING MARRIED? |

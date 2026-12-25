@@ -18,15 +18,15 @@
               "checked": "2026-12-25"
             },
             {
-              "q": "In which movie do villagers play cricket so they won’t have to pay a tax?",
-              "a": "Lagaan",
-              "source": "https://en.wikipedia.org/wiki/Lagaan",
+              "q": "In which 2007 movie is Shah Rukh Khan’s character reborn as a film star?",
+              "a": "Om Shanti Om",
+              "source": "https://en.wikipedia.org/wiki/Om_Shanti_Om",
               "checked": "2026-12-25"
             },
             {
-              "q": "Which Satyajit Ray movie comes first in the Apu Trilogy?",
-              "a": "Pather Panchali",
-              "source": "https://en.wikipedia.org/wiki/Pather_Panchali",
+              "q": "What is the name of Munna Bhai’s loyal sidekick?",
+              "a": "Circuit",
+              "source": "https://en.wikipedia.org/wiki/Munna_Bhai_M.B.B.S.",
               "checked": "2026-12-25"
             }
           ]
@@ -47,16 +47,16 @@
               "checked": "2026-12-25"
             },
             {
-              "q": "Dhokla comes from which Indian state?",
-              "a": "Gujarat",
-              "source": "https://en.wikipedia.org/wiki/Dhokla",
+              "q": "Which lentil is ground with rice to make dosa batter?",
+              "a": "Urad dal",
+              "source": "https://en.wikipedia.org/wiki/Dosa_(food)",
               "checked": "2026-12-25"
             },
             {
-              "q": "Which spice, one of the most expensive in the world, comes from a crocus flower?",
-              "a": "Saffron",
-              "source": "https://en.wikipedia.org/wiki/Saffron",
-              "checked": "2026-12-24"
+              "q": "Which Goan drink is made from cashew apples?",
+              "a": "Feni",
+              "source": "https://en.wikipedia.org/wiki/Feni_(liquor)",
+              "checked": "2026-12-25"
             }
           ]
         },
@@ -105,48 +105,15 @@
               "checked": "2026-12-24"
             },
             {
-              "q": "A group of flamingos isn’t just a flock. Which much showier F-word is it?",
-              "a": "A flamboyance",
-              "source": "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
-              "checked": "2026-12-24"
-            },
-            {
-              "q": "Which animal does cube-shaped poops?",
-              "a": "The wombat",
-              "source": "https://www.smithsonianmag.com/smart-news/why-wombats-make-cube-shaped-poos-180970847/",
-              "checked": "2026-12-24"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "categories": [
-        {
-          "name": "Name that music",
-          "questions": [
-            {
-              "q": "Who sang “Tum Hi Ho”?",
-              "a": "Arijit Singh",
-              "source": "https://en.wikipedia.org/wiki/Tum_Hi_Ho",
+              "q": "How many chambers does the human heart have?",
+              "a": "Four",
+              "source": "https://en.wikipedia.org/wiki/Heart",
               "checked": "2026-12-25"
             },
             {
-              "q": "Who won two Oscars for the music of Slumdog Millionaire?",
-              "a": "A. R. Rahman",
-              "source": "https://en.wikipedia.org/wiki/A._R._Rahman",
-              "checked": "2026-12-25"
-            },
-            {
-              "q": "Which instrument made Ravi Shankar famous?",
-              "a": "The sitar",
-              "source": "https://en.wikipedia.org/wiki/Ravi_Shankar",
-              "checked": "2026-12-25"
-            },
-            {
-              "q": "Which composer kept writing music after he went deaf?",
-              "a": "Beethoven",
-              "source": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+              "q": "How many bones does a shark have?",
+              "a": "None",
+              "source": "https://en.wikipedia.org/wiki/Shark",
               "checked": "2026-12-25"
             }
           ]
@@ -161,15 +128,15 @@
               "checked": "2026-12-25"
             },
             {
-              "q": "Which city used to be called Constantinople?",
-              "a": "Istanbul",
-              "source": "https://en.wikipedia.org/wiki/Names_of_Istanbul",
+              "q": "In which city is the Burj Khalifa?",
+              "a": "Dubai",
+              "source": "https://en.wikipedia.org/wiki/Burj_Khalifa",
               "checked": "2026-12-25"
             },
             {
-              "q": "Which country has the most time zones, counting its overseas territories?",
-              "a": "France",
-              "source": "https://en.wikipedia.org/wiki/List_of_time_zones_by_country",
+              "q": "The Great Barrier Reef is off the coast of which country?",
+              "a": "Australia",
+              "source": "https://en.wikipedia.org/wiki/Great_Barrier_Reef",
               "checked": "2026-12-25"
             },
             {
@@ -181,47 +148,18 @@
           ]
         },
         {
-          "name": "Screen time",
-          "questions": [
-            {
-              "q": "Who hosts Kaun Banega Crorepati?",
-              "a": "Amitabh Bachchan",
-              "source": "https://en.wikipedia.org/wiki/Kaun_Banega_Crorepati",
-              "checked": "2026-12-25"
-            },
-            {
-              "q": "What is the name of the school Harry Potter goes to?",
-              "a": "Hogwarts",
-              "source": "https://en.wikipedia.org/wiki/Hogwarts",
-              "checked": "2026-12-25"
-            },
-            {
-              "q": "Which comedy show is set in Gokuldham Society?",
-              "a": "Taarak Mehta Ka Ooltah Chashmah",
-              "source": "https://en.wikipedia.org/wiki/Taarak_Mehta_Ka_Ooltah_Chashmah",
-              "checked": "2026-12-25"
-            },
-            {
-              "q": "Which detective show gave us “Daya, darwaza tod do”?",
-              "a": "CID",
-              "source": "https://en.wikipedia.org/wiki/CID_(Indian_TV_series)",
-              "checked": "2026-12-25"
-            }
-          ]
-        },
-        {
           "name": "Weird science",
           "questions": [
             {
-              "q": "Which metal is liquid at room temperature?",
-              "a": "Mercury",
-              "source": "https://en.wikipedia.org/wiki/Mercury_(element)",
+              "q": "Which gas makes balloons float and your voice squeaky?",
+              "a": "Helium",
+              "source": "https://en.wikipedia.org/wiki/Helium",
               "checked": "2026-12-25"
             },
             {
-              "q": "Which planet is famous for its huge rings?",
-              "a": "Saturn",
-              "source": "https://en.wikipedia.org/wiki/Saturn",
+              "q": "What is the fastest thing in the universe?",
+              "a": "Light",
+              "source": "https://en.wikipedia.org/wiki/Speed_of_light",
               "checked": "2026-12-25"
             },
             {

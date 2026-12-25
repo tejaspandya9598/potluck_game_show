@@ -12,14 +12,14 @@
       "checked": "2026-12-25"
     },
     {
-      "topic": "Sachin Tendulkar",
-      "q": "The number of international centuries Sachin Tendulkar scored: higher or lower than 75 centuries?",
-      "line": 75,
-      "value": 100,
-      "unit": "centuries",
-      "reveal": "Exactly 100. Nobody else has got there.",
+      "topic": "Pregnant elephants",
+      "q": "How long an elephant is pregnant: higher or lower than 14 months?",
+      "line": 14,
+      "value": 22,
+      "unit": "months",
+      "reveal": "About 22 months. Nobody dares ask her how she’s feeling.",
       "level": 1,
-      "source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+      "source": "https://en.wikipedia.org/wiki/Elephant",
       "checked": "2026-12-25"
     },
     {
@@ -177,14 +177,14 @@
       "checked": "2026-12-25"
     },
     {
-      "topic": "Rohit Sharma",
-      "q": "Rohit Sharma’s highest score in a one-day international: higher or lower than 220 runs?",
-      "line": 220,
-      "value": 264,
-      "unit": "runs",
-      "reveal": "264 against Sri Lanka in 2014. Sri Lanka’s whole team made less.",
+      "topic": "Big families",
+      "q": "The most children ever recorded for one mother: higher or lower than 40 children?",
+      "line": 40,
+      "value": 69,
+      "unit": "children",
+      "reveal": "69, in 18th-century Russia: 16 pairs of twins, 7 sets of triplets and 4 sets of four.",
       "level": 2,
-      "source": "https://en.wikipedia.org/wiki/Rohit_Sharma",
+      "source": "https://en.wikipedia.org/wiki/List_of_people_with_the_most_children",
       "checked": "2026-12-25"
     },
     {
@@ -199,14 +199,14 @@
       "checked": "2026-12-25"
     },
     {
-      "topic": "Qutub Minar",
-      "q": "The height of the Qutub Minar in Delhi: higher or lower than 100 meters?",
-      "line": 100,
-      "value": 72.5,
-      "unit": "meters",
-      "reveal": "72.5 meters, or about 24 floors.",
+      "topic": "India’s first movie",
+      "q": "The running time of Raja Harishchandra, India’s first full-length movie, from 1913: higher or lower than 90 minutes?",
+      "line": 90,
+      "value": 40,
+      "unit": "minutes",
+      "reveal": "About 40 minutes, with no songs. It wouldn’t even reach the interval today.",
       "level": 2,
-      "source": "https://en.wikipedia.org/wiki/Qutb_Minar",
+      "source": "https://en.wikipedia.org/wiki/Raja_Harishchandra",
       "checked": "2026-12-25"
     },
     {

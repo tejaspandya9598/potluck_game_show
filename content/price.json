@@ -1,18 +1,18 @@
 {
   "closest": [
     {
-      "name": "A five-pound gummy bear",
-      "detail": "The Huge Gummy Bear, cherry flavor. That is one bear, not a bag. Sold on Amazon.",
-      "price": 38.95,
-      "source": "https://www.amazon.com/dp/B08NH7DCJP",
-      "checked": "2026-12-24"
+      "name": "A packet of Parle-G biscuits",
+      "detail": "One 130-gram packet, sent from India to the US. From Distacart.",
+      "price": 6.91,
+      "source": "https://www.distacart.com/products/parle-g-original-gluco-biscuits",
+      "checked": "2026-12-25"
     },
     {
-      "name": "50 pounds of rainbow sprinkles",
-      "detail": "Adourne Expressions, one 50 lb case. From WebstaurantStore, a restaurant supplier.",
-      "price": 96.49,
-      "source": "https://www.webstaurantstore.com/adourne-expressions-rainbow-sprinkles-50-lb/711SPRN50.html",
-      "checked": "2026-12-24"
+      "name": "Four packs of Maggi noodles",
+      "detail": "Masala flavor, 70 grams each. Two minutes, they said. Sent from India by Distacart.",
+      "price": 13.36,
+      "source": "https://www.distacart.com/products/nestle-maggi-2-minute-noodles-masala-70g-pack-of-12",
+      "checked": "2026-12-25"
     },
     {
       "name": "A 6.6-pound tub of Nutella",
@@ -22,11 +22,11 @@
       "checked": "2026-12-24"
     },
     {
-      "name": "An Eames lounge chair and ottoman",
-      "detail": "The famous molded wood armchair with its footstool, brand new, from the Herman Miller store.",
-      "price": 9395,
-      "source": "https://store.hermanmiller.com/living-room-furniture-lounge-chairs-and-ottomans/eames-lounge-chair-and-ottoman/5667.html",
-      "checked": "2026-12-24"
+      "name": "A Hawkins pressure cooker",
+      "detail": "The 5-liter Contura. Whistles included. Sent from India by Distacart.",
+      "price": 171.11,
+      "source": "https://www.distacart.com/products/hawkins-contura-pressure-cooker-5-litre-silver-hc50",
+      "checked": "2026-12-25"
     },
     {
       "name": "A box of garam masala",
@@ -50,11 +50,11 @@
       "checked": "2026-12-24"
     },
     {
-      "name": "Five pounds of fruitcake",
-      "detail": "Claxton Fruit Cake, five one-pound cakes, straight from the bakery in Georgia.",
-      "price": 36.95,
-      "source": "https://www.claxtonfruitcake.com",
-      "checked": "2026-12-24"
+      "name": "An SG cricket bat",
+      "detail": "The SG Catch. No ball, no wickets, no excuses. Sent from India by Distacart.",
+      "price": 47.06,
+      "source": "https://www.distacart.com/products/sg-catch-cricket-bat",
+      "checked": "2026-12-25"
     }
   ],
   "under": [
@@ -73,18 +73,18 @@
       "checked": "2026-12-24"
     },
     {
-      "name": "A singing fish for your tree",
-      "detail": "Big Mouth Billy Bass Christmas ornament. Sings “Jingle Bells” and “I Will Survive”. Sold on Amazon.",
-      "price": 21,
-      "source": "https://www.amazon.com/dp/B077WKR8XQ",
-      "checked": "2026-12-24"
+      "name": "A tin of Amul ghee",
+      "detail": "500 ml of pure ghee. Your grandmother would use it in a week. Sent from India by Distacart.",
+      "price": 15.61,
+      "source": "https://www.distacart.com/products/amul-pure-ghee-tin",
+      "checked": "2026-12-25"
     },
     {
-      "name": "One postage stamp",
-      "detail": "A single US stamp for a regular letter, from the post office.",
-      "price": 0.82,
-      "source": "https://www.usps.com/business/prices.htm",
-      "checked": "2026-12-24"
+      "name": "A packet of Haldiram’s aloo bhujia",
+      "detail": "400 grams, or one evening. Sent from India by Distacart.",
+      "price": 15.08,
+      "source": "https://www.distacart.com/products/haldirams-namkeen-aloo-bhujia",
+      "checked": "2026-12-25"
     }
   ],
   "demo": {

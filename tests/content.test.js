@@ -27,7 +27,7 @@ test('every file has the right number of everything', () => {
   assert.deepEqual([friends.questions.length, friends.demo.questions.length], [20, 2]);
   assert.deepEqual([brain.prompts.length, brain.demo.prompts.length], [18, 2]);
   assert.deepEqual([snow.facts.length, snow.demo.facts.length], [10, 1]);
-  assert.equal(jeopardy.boards.length, 2); jeopardy.boards.forEach((b) => assert.equal(b.categories.length, 4)); jeopardy.boards.flatMap((b) => b.categories).forEach((c) => assert.equal(c.questions.length, 4, c.name));
+  assert.equal(jeopardy.boards.length, 1); jeopardy.boards.forEach((b) => assert.equal(b.categories.length, 6)); jeopardy.boards.flatMap((b) => b.categories).forEach((c) => assert.equal(c.questions.length, 4, c.name));
 });
 
 test('nothing is empty, untrimmed or left over from a starter file', () => {
