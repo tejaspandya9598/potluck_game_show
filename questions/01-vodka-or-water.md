@@ -5,7 +5,7 @@ Six appear on the big screen each round, in random order. They are suggestions, 
 1. How does it taste?
 2. Describe that drink like a wine expert.
 3. Breathe out for us. Slowly.
-4. Say “Rudolph’s really wretched relatives” three times.
+4. Say “red lorry, yellow lorry” three times.
 5. Would you give that glass to a child? Why did you hesitate?
 6. What did that remind you of, and was it a mistake you’ve made before?
 7. Look at the host and say “delicious” like you mean it.
@@ -24,8 +24,8 @@ Six appear on the big screen each round, in random order. They are suggestions, 
 20. Give that drink a dating profile.
 21. Would you wash a cut with it?
 22. How did it feel going down? One word.
-23. Could you drive a sleigh right now?
-24. Sing one line of “Jingle Bells” with no wobble.
+23. Could you thread a needle right now?
+24. Sing one line of “Happy Birthday” with no wobble.
 25. Is it the kind of drink that makes you text people?
 26. What would your doctor say about that glass?
 27. Blink twice if you need water.
@@ -36,7 +36,7 @@ Six appear on the big screen each round, in random order. They are suggestions, 
 32. Do you feel warmer than you did a minute ago?
 33. Which emoji is that drink?
 34. Tell us the last lie you told. Not this one.
-35. Would Santa accept that instead of milk?
+35. Would your grandmother approve of that glass?
 36. Say “I swear it’s water” without laughing.
 37. Does it need ice, or an apology?
 38. Hold eye contact with someone for five seconds. Go.

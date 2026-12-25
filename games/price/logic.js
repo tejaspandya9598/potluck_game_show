@@ -17,7 +17,7 @@ const off = (ctx, g, team) => g.locks[team].cents - now(ctx, g).cents;
 module.exports = {
   id: 'price', name: 'Price Check', silent: false, size: 'big', minPlayers: 4,
   settings: {
-    rounds: { label: 'Items', unit: 'item', value: 10, min: 1, max: 15 },
+    rounds: { label: 'Items', unit: 'item', value: 10, min: 1, max: 12 },
     seconds: { label: 'Seconds to agree', value: (ctx) => (ctx.demo ? 20 : 30), min: 10, max: 90, step: 5 },
   },
   init(ctx) { const g = { step: 'item', i: 0, round: 0, rounds: ctx.demo ? 2 : ctx.settings.rounds, twisted: false, seen: [], typist: {}, locks: {}, won: [], lost: [], done: false }; this.nextRound(ctx, g); return g; },

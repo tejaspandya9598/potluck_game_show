@@ -2,7 +2,7 @@
   "puzzles": [
     {
       "category": "Movie title",
-      "phrase": "NATIONAL LAMPOON'S CHRISTMAS VACATION"
+      "phrase": "THE GOOD, THE BAD AND THE UGLY"
     },
     {
       "category": "Movie line",
@@ -10,15 +10,15 @@
     },
     {
       "category": "Song title",
-      "phrase": "YOU'RE A MEAN ONE, MR. GRINCH"
+      "phrase": "I WANNA DANCE WITH SOMEBODY"
     },
     {
-      "category": "Song title",
-      "phrase": "I SAW MOMMY KISSING SANTA CLAUS"
+      "category": "Movie line",
+      "phrase": "YOU CAN'T HANDLE THE TRUTH!"
     },
     {
       "category": "Things said at a party",
-      "phrase": "THIS EGGNOG IS MOSTLY RUM"
+      "phrase": "WHO INVITED MY EX?"
     },
     {
       "category": "Things said at a potluck",
@@ -30,15 +30,15 @@
     },
     {
       "category": "Words of wisdom",
-      "phrase": "REGIFTING IS BASICALLY RECYCLING"
+      "phrase": "CALORIES DON'T COUNT ON WEEKENDS"
     },
     {
-      "category": "Things you say about a bad gift",
-      "phrase": "IT'S THE THOUGHT THAT COUNTS"
+      "category": "Excuses for being late",
+      "phrase": "THERE WAS SO MUCH TRAFFIC"
     },
     {
       "category": "Bad news",
-      "phrase": "SANTA SAW WHAT YOU DID LAST NIGHT"
+      "phrase": "YOUR PHONE IS AT ONE PERCENT"
     }
   ],
   "demo": {

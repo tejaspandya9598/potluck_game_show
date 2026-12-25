@@ -18,8 +18,8 @@ Five are picked at random, plus one if you play the last question. Half the answ
 | 12 | Viking leftovers | Hard | The length of a famous fossilized Viking poop in York, England: higher or lower than 12 inches? | Lower: 8 inches | Eight inches. It’s in a museum, and in 2003 somebody dropped it and it broke in three. | [link](https://en.wikipedia.org/wiki/Lloyds_Bank_coprolite) |
 | 13 | Pizza | Medium | The longest pizza ever made, in California in 2017: higher or lower than 10,000 feet? | Lower: 6,333 feet | Still well over a mile of pizza, and someone probably asked for pineapple. | [link](https://www.guinnessworldrecords.com/world-records/longest-pizza) |
 | 14 | French kissing | Hard | Bacteria passed on in one ten-second French kiss: higher or lower than 250 million bacteria? | Lower: 80 million bacteria | About 80 million. Merry Christmas to anyone under the mistletoe. | [link](https://pmc.ncbi.nlm.nih.gov/articles/PMC4233210/) |
-| 15 | Old fruitcake | Medium | The age of an “almost edible” fruitcake found in Antarctica in 2017: higher or lower than 140 years? | Lower: 106 years | 106 years old, and still in better shape than most of us will be tomorrow. | [link](https://www.wusf.org/2017-08-14/photos-almost-edible-106-year-old-fruitcake-found-in-antarctica) |
-| 16 | Festive beards | Medium | The most Christmas ornaments clipped into one man’s beard: higher or lower than 1,000 ornaments? | Lower: 710 ornaments | 710 of them, all hanging from one very patient man in Idaho. | [link](https://www.guinnessworldrecords.com/world-records/540926-most-baubles-in-a-beard) |
+| 15 | Shortest war ever | Medium | The shortest war in history, Britain against Zanzibar in 1896: higher or lower than 90 minutes? | Lower: 38 minutes | About 38 minutes, or 45 if you ask someone else. Zanzibar lost. | [link](https://en.wikipedia.org/wiki/Anglo-Zanzibar_War) |
+| 16 | Sloth bathroom breaks | Medium | How long a sloth waits between poops: higher or lower than 14 days? | Lower: 8 days | About eight days. Then it climbs all the way down the tree to go. | [link](https://en.wikipedia.org/wiki/Sloth) |
 
 ## Demo round
 

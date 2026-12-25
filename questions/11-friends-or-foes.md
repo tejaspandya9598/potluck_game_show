@@ -13,7 +13,7 @@ These are meant to be very easy, because the game is about bluffing. Six are use
 | 7 | Which month comes after March? | April |
 | 8 | Which day comes after Thursday? | Friday |
 | 9 | Which season comes after winter? | Spring |
-| 10 | Which orange vegetable does a snowman have for a nose? | Carrot |
+| 10 | Which orange vegetable do cartoon rabbits love? | Carrot |
 | 11 | Which bird do Americans eat at Thanksgiving? | Turkey |
 | 12 | Which animal looks like a horse in striped pajamas? | Zebra |
 | 13 | What soft thing do you rest your head on in bed? | Pillow |

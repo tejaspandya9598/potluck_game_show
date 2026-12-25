@@ -13,7 +13,7 @@
 | 5 | What is the largest planet in our solar system? | Jupiter |
 | 6 | Which fast food chain sells the Big Mac? | McDonald’s |
 | 7 | What do you call a female deer? | A doe |
-| 8 | How many reindeer pull Santa’s sleigh, counting Rudolph? | Nine |
+| 8 | Which fruit is said to keep the doctor away if you eat one a day? | Apple |
 | 9 | Which grumpy green character stole Christmas? | The Grinch |
 | 10 | Which US city has the Golden Gate Bridge? | San Francisco |
 | 11 | Which fruit is guacamole made from? | Avocado |
@@ -47,10 +47,10 @@
 | 39 | Which US state is famous for its potatoes? | Idaho |
 | 40 | What is December 31 called? | New Year’s Eve |
 | 41 | What kind of tree do acorns grow on? | Oak |
-| 42 | Which plant do people kiss under at Christmas? | Mistletoe |
-| 43 | What flavor is a classic candy cane? | Peppermint |
-| 44 | In the song, what kind of bird sits in a pear tree? | A partridge |
-| 45 | What is Frosty the Snowman’s nose made of? | A button |
+| 42 | How many wheels does a tricycle have? | Three |
+| 43 | Which animal is called man’s best friend? | A dog |
+| 44 | Which board game has houses, hotels and a jail? | Monopoly |
+| 45 | What is the tallest mountain in the world? | Mount Everest |
 | 46 | What do you call hot melted rock once it leaves a volcano? | Lava |
 | 47 | How many legs does a spider have? | Eight |
 | 48 | How many cards are in a standard deck, without jokers? | 52 |
@@ -75,7 +75,7 @@
 | 67 | What do you call the long seat in the living room that everyone fights over? | Couch or sofa |
 | 68 | What does BYOB stand for? | Bring your own bottle or booze |
 | 69 | What does the E on a gas gauge mean? | Empty |
-| 70 | Which force pulls you down to the ground, especially after eggnog? | Gravity |
+| 70 | Which force pulls you down to the ground, especially after a few drinks? | Gravity |
 
 ## Medium
 
@@ -110,13 +110,13 @@
 | 97 | Which band recorded “Bohemian Rhapsody”? | Queen |
 | 98 | Which singer named an album 1989, after the year she was born? | Taylor Swift |
 | 99 | Who had a 1994 hit with “All I Want for Christmas Is You”? | Mariah Carey |
-| 100 | Which duo recorded “Last Christmas”? | Wham! |
-| 101 | In A Christmas Carol, what is Scrooge’s first name? | Ebenezer |
-| 102 | What is the name of the Grinch’s dog? | Max |
-| 103 | In The Nightmare Before Christmas, who is the Pumpkin King? | Jack Skellington |
-| 104 | Which of Santa’s reindeer shares a name with a little archer of love? | Cupid |
-| 105 | On the fifth day of Christmas, what did my true love give to me? | Five golden rings |
-| 106 | Which prickly plant with red berries is said to deck the halls? | Holly |
+| 100 | What is the hardest natural substance on Earth? | Diamond |
+| 101 | What is the longest river in South America? | The Amazon |
+| 102 | How many squares are on a chessboard? | 64 |
+| 103 | Which TV show has dragons, an Iron Throne and some very bad weddings? | Game of Thrones |
+| 104 | Which singer’s fans call themselves the BeyHive? | Beyoncé |
+| 105 | Which company makes the PlayStation? | Sony |
+| 106 | Which Indian cricketer is nicknamed Captain Cool? | MS Dhoni |
 | 107 | What is the main ingredient of tofu? | Soybeans |
 | 108 | What does the word “chai” mean in Hindi? | Tea |
 | 109 | Which spice makes curry powder yellow? | Turmeric |
@@ -170,9 +170,9 @@
 | 152 | Which planet spins on its side? Try not to giggle. | Uranus |
 | 153 | Who composed The Nutcracker? | Tchaikovsky |
 | 154 | In the first Home Alone, what do the two burglars call themselves? | The Wet Bandits |
-| 155 | Which reindeer’s name comes from the German word for lightning? | Blitzen |
-| 156 | How many gifts are given in total in “The Twelve Days of Christmas”? | 364 |
-| 157 | Which Christmas song opens with chestnuts roasting on an open fire? | The Christmas Song |
+| 155 | What is the smallest bone in the human body? | The stapes or stirrup bone |
+| 156 | Which element is named after the man who created the periodic table? | Mendelevium |
+| 157 | What is the capital of Bhutan? | Thimphu |
 | 158 | Real caviar is the eggs of which fish? | Sturgeon |
 | 159 | Which Indian city is known as the Pink City? | Jaipur |
 | 160 | What is the currency of Thailand? | The baht |
@@ -229,12 +229,12 @@
 | 201 | Which creamy Indian curry is half dairy and half poultry, going by its name? | Butter chicken |
 | 202 | Which sport made Sachin Tendulkar famous? | Cricket |
 | 203 | What do Americans celebrate on July 4? | Independence Day |
-| 204 | What do people call Santa’s wife? | Mrs. Claus |
-| 205 | What do kids leave out for Santa to eat? | Cookies |
-| 206 | Where is Santa’s workshop? | The North Pole |
-| 207 | What does Santa leave for naughty kids? | Coal |
-| 208 | What usually goes on the very top of a Christmas tree? | A star or an angel |
-| 209 | What is the date of Christmas Eve? | December 24 |
+| 204 | Which app has a little white ghost for a logo? | Snapchat |
+| 205 | What is the first letter of the Greek alphabet? | Alpha |
+| 206 | Which Disney movie is about a cub called Simba? | The Lion King |
+| 207 | How many zeros are in one million? | Six |
+| 208 | Which vegetable are french fries made from? | Potato |
+| 209 | Which country has a maple leaf on its flag? | Canada |
 | 210 | Which cookie shouts “You can’t catch me” and runs away? | The Gingerbread Man |
 | 211 | What is 7 times 8? | 56 |
 | 212 | Which vegetable makes you cry when you chop it? | Onion |
@@ -273,9 +273,9 @@
 | 240 | Who led India’s Salt March in 1930? | Mahatma Gandhi |
 | 241 | In which year did India become independent? | 1947 |
 | 242 | How many nights does Hanukkah last? | Eight |
-| 243 | The three wise men brought gold and two other gifts. Name one. | Frankincense or myrrh |
-| 244 | Stollen is a Christmas bread from which country? | Germany |
-| 245 | In A Christmas Carol, who is Scrooge’s dead business partner? | Jacob Marley |
+| 243 | What do you mix with rum to make a Cuba libre? | Cola |
+| 244 | Which city hosted the 2016 Summer Olympics? | Rio de Janeiro |
+| 245 | Which artist cut off part of his own ear? | Vincent van Gogh |
 | 246 | In golf, what do you call one stroke under par? | A birdie |
 | 247 | What shape is a stop sign? | An octagon |
 | 248 | Calamari is which sea creature? | Squid |
@@ -297,6 +297,6 @@
 | 259 | What is the word for a fear of heights? | Acrophobia |
 | 260 | What is the most common element in the universe? | Hydrogen |
 | 261 | What is India’s smallest state by area? | Goa |
-| 262 | Who wrote and sang “Feliz Navidad”? | José Feliciano |
-| 263 | Which of Santa’s reindeer comes last in alphabetical order? | Vixen |
+| 262 | Which Shakespeare play opens with three witches? | Macbeth |
+| 263 | What does HTTP stand for in a web address? | Hypertext Transfer Protocol |
 | 264 | In cricket, what does it mean to be out for a duck? | You scored zero |

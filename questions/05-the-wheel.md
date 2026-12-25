@@ -4,16 +4,16 @@ One puzzle per team, picked at random.
 
 | # | Category | Phrase |
 |---|---|---|
-| 1 | Movie title | NATIONAL LAMPOON'S CHRISTMAS VACATION |
+| 1 | Movie title | THE GOOD, THE BAD AND THE UGLY |
 | 2 | Movie line | MERRY CHRISTMAS, YA FILTHY ANIMAL |
-| 3 | Song title | YOU'RE A MEAN ONE, MR. GRINCH |
-| 4 | Song title | I SAW MOMMY KISSING SANTA CLAUS |
-| 5 | Things said at a party | THIS EGGNOG IS MOSTLY RUM |
+| 3 | Song title | I WANNA DANCE WITH SOMEBODY |
+| 4 | Movie line | YOU CAN'T HANDLE THE TRUTH! |
+| 5 | Things said at a party | WHO INVITED MY EX? |
 | 6 | Things said at a potluck | YOU CAN NEVER HAVE TOO MANY SAMOSAS |
 | 7 | Things said by the host | PLEASE TAKE SOME LEFTOVERS HOME |
-| 8 | Words of wisdom | REGIFTING IS BASICALLY RECYCLING |
-| 9 | Things you say about a bad gift | IT'S THE THOUGHT THAT COUNTS |
-| 10 | Bad news | SANTA SAW WHAT YOU DID LAST NIGHT |
+| 8 | Words of wisdom | CALORIES DON'T COUNT ON WEEKENDS |
+| 9 | Excuses for being late | THERE WAS SO MUCH TRAFFIC |
+| 10 | Bad news | YOUR PHONE IS AT ONE PERCENT |
 
 ## Demo round
 

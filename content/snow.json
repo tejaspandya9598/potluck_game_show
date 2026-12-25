@@ -1,41 +1,35 @@
 {
   "facts": [
     {
-      "text": "In 2023, a Swedish town’s giant straw Christmas goat was pulled apart by ____.",
-      "answer": "hungry birds",
+      "text": "In 1932, Australia sent soldiers with machine guns to fight ____.",
+      "answer": "emus",
       "accept": [
-        "birds",
-        "jackdaws",
-        "hungry jackdaws",
-        "a flock of birds",
-        "crows"
+        "emu",
+        "big birds"
       ],
       "decoys": [
-        "drunk Santas",
-        "other goats",
-        "a marching band"
+        "kangaroos",
+        "sheep thieves",
+        "a giant lizard"
       ],
-      "note": "The jackdaws had found seeds in the straw. Most years, the danger is people setting it on fire.",
-      "source": "https://www.thelocal.se/20231214/swedens-gavle-goat-is-christmas-dinner-for-peckish-birds",
-      "checked": "2026-12-24"
+      "note": "There were about 20,000 of them, and most got away. The army gave up.",
+      "source": "https://en.wikipedia.org/wiki/Emu_War",
+      "checked": "2026-12-25"
     },
     {
-      "text": "One real Victorian Christmas card says “A Joyous Christmas to You” with a picture of ____.",
-      "answer": "a dead robin",
+      "text": "In Switzerland, it’s against the law to own just one ____.",
+      "answer": "guinea pig",
       "accept": [
-        "dead robins",
-        "a dead bird",
-        "dead birds",
-        "a robin lying dead"
+        "guinea pigs"
       ],
       "decoys": [
-        "a weeping turkey",
-        "an angry cabbage",
-        "grandpa in the bathtub"
+        "fondue fork",
+        "ski",
+        "sad cow"
       ],
-      "note": "Dead birds turned up on a lot of Victorian cards. Nobody is completely sure why.",
-      "source": "https://www.smithsonianmag.com/smart-news/forget-snowmen-and-reindeer-these-surreal-victorian-christmas-cards-featured-killer-frogs-dead-robins-and-roasted-rats-180989986/",
-      "checked": "2026-12-24"
+      "note": "They get lonely, so you have to keep at least two.",
+      "source": "https://en.wikipedia.org/wiki/Guinea_pig",
+      "checked": "2026-12-25"
     },
     {
       "text": "In 1927, the US Department of Commerce gave Santa Claus ____.",
@@ -58,43 +52,34 @@
       "checked": "2026-12-24"
     },
     {
-      "text": "In Ukraine, it is a Christmas tradition to decorate the tree with fake ____.",
-      "answer": "spider webs",
+      "text": "In 1518, a crowd of people in Strasbourg couldn’t stop ____.",
+      "answer": "dancing",
       "accept": [
-        "spiderwebs",
-        "cobwebs",
-        "webs",
-        "spiders",
-        "spiders and webs"
+        "dancing in the street"
       ],
       "decoys": [
-        "eyebrows",
-        "sausages",
-        "teeth"
+        "sneezing",
+        "laughing",
+        "arguing about cheese"
       ],
-      "note": "In the folk tale, spiders decorate a poor family’s tree and the webs turn to silver and gold.",
-      "source": "https://www.mentalfloss.com/holidays/christmas/why-eastern-europeans-hang-spider-webs-from-christmas-trees",
-      "checked": "2026-12-24"
+      "note": "It went on for weeks. Nobody is completely sure why.",
+      "source": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+      "checked": "2026-12-25"
     },
     {
-      "text": "In Icelandic folklore, a giant Christmas cat eats people who didn’t get any ____.",
-      "answer": "new clothes",
+      "text": "The national animal of Scotland is the ____.",
+      "answer": "unicorn",
       "accept": [
-        "clothes",
-        "clothing",
-        "new clothing",
-        "new outfits",
-        "new socks",
-        "socks"
+        "unicorns"
       ],
       "decoys": [
-        "compliments",
-        "leftovers",
-        "hugs"
+        "Loch Ness Monster",
+        "angry sheep",
+        "wet badger"
       ],
-      "note": "So be grateful for the socks. They could save your life.",
-      "source": "https://www.smithsonianmag.com/smart-news/each-christmas-icelands-yule-cat-takes-fashion-policing-extreme-180961420/",
-      "checked": "2026-12-24"
+      "note": "It has been on Scottish royal coats of arms for hundreds of years.",
+      "source": "https://www.nts.org.uk/stories/the-unicorn-scotlands-national-animal",
+      "checked": "2026-12-25"
     },
     {
       "text": "Lobsters attract a mate by squirting pee out of their ____.",

@@ -4,32 +4,32 @@ All 16 on a board are played. One of them, picked at random, is worth double. Th
 
 # Board 1
 
-## Christmas movies
+## Movies
 
 | # | Value | Question | Answer | Source |
 |---|---|---|---|---|
 | 1 | 25 | In Home Alone, which city is the family flying to when they forget Kevin? | Paris | [link](https://en.wikipedia.org/wiki/Home_Alone) |
-| 2 | 50 | In Elf, what does Buddy pour all over his spaghetti at his first family dinner? | Maple syrup | [link](https://www.dallasobserver.com/food-drink/we-tried-buddy-the-elfs-spaghetti-and-maple-syrup-18163523/) |
-| 3 | 75 | Die Hard takes place in which fictional Los Angeles skyscraper? | Nakatomi Plaza | [link](https://en.wikipedia.org/wiki/Die_Hard) |
-| 4 | 100 | In It’s a Wonderful Life, what is the name of the angel trying to earn his wings? | Clarence | [link](https://en.wikipedia.org/wiki/It%27s_a_Wonderful_Life) |
+| 2 | 50 | Which movie has a giant shark and the line about needing a bigger boat? | Jaws | [link](https://en.wikipedia.org/wiki/Jaws_(film)) |
+| 3 | 75 | In which Tarantino movie do John Travolta and Uma Thurman enter a twist contest? | Pulp Fiction | [link](https://en.wikipedia.org/wiki/Pulp_Fiction) |
+| 4 | 100 | Captain America’s shield is made with which made-up metal? | Vibranium | [link](https://en.wikipedia.org/wiki/Captain_America%27s_shield) |
 
 ## Food and booze
 
 | # | Value | Question | Answer | Source |
 |---|---|---|---|---|
 | 5 | 25 | Which spirit goes into a mojito? | Rum | [link](https://en.wikipedia.org/wiki/Mojito) |
-| 6 | 50 | Which country gave us panettone, the tall Christmas cake? | Italy | [link](https://en.wikipedia.org/wiki/Panettone) |
+| 6 | 50 | Feta cheese comes from which country? | Greece | [link](https://en.wikipedia.org/wiki/Feta) |
 | 7 | 75 | Which berry gives gin its main flavor? | Juniper | [link](https://en.wikipedia.org/wiki/Gin) |
 | 8 | 100 | Which spice, one of the most expensive in the world, comes from a crocus flower? | Saffron | [link](https://en.wikipedia.org/wiki/Saffron) |
 
-## Christmas abroad
+## Sports and games
 
 | # | Value | Question | Answer | Source |
 |---|---|---|---|---|
-| 9 | 25 | Which country sends London a giant Christmas tree every year? | Norway | [link](https://en.wikipedia.org/wiki/Trafalgar_Square_Christmas_tree) |
-| 10 | 50 | In Japan, Christmas dinner often comes from which American fast food chain? | KFC | [link](https://www.smithsonianmag.com/arts-culture/why-japan-is-obsessed-with-kentucky-fried-chicken-on-christmas-1-161666960/) |
-| 11 | 75 | The poinsettia is named after a US diplomat who brought it home from which country? | Mexico | [link](https://en.wikipedia.org/wiki/Poinsettia) |
-| 12 | 100 | What is the most popular Christmas gift in Iceland, usually given on Christmas Eve? | Books | [link](https://en.wikipedia.org/wiki/J%C3%B3lab%C3%B3kafl%C3%B3%C3%B0) |
+| 9 | 25 | How many players does a basketball team have on the court? | Five | [link](https://en.wikipedia.org/wiki/Basketball) |
+| 10 | 50 | Which chess piece can never move backward? | The pawn | [link](https://en.wikipedia.org/wiki/Pawn_(chess)) |
+| 11 | 75 | Which team won the first men’s Cricket World Cup, in 1975? | The West Indies | [link](https://en.wikipedia.org/wiki/1975_Cricket_World_Cup) |
+| 12 | 100 | The Fosbury Flop is a move in which Olympic event? | High jump | [link](https://en.wikipedia.org/wiki/Fosbury_flop) |
 
 ## Bodies and beasts
 
@@ -42,14 +42,14 @@ All 16 on a board are played. One of them, picked at random, is worth double. Th
 
 # Board 2
 
-## Christmas songs
+## Name that music
 
 | # | Value | Question | Answer | Source |
 |---|---|---|---|---|
-| 17 | 25 | Which reindeer had a very shiny nose? | Rudolph | [link](https://en.wikipedia.org/wiki/Rudolph_the_Red-Nosed_Reindeer) |
-| 18 | 50 | In “Jingle Bells”, how many horses pull the open sleigh? | One | [link](https://en.wikipedia.org/wiki/Jingle_Bells) |
-| 19 | 75 | Which Irving Berlin song is the best-selling single of all time? | White Christmas | [link](https://en.wikipedia.org/wiki/White_Christmas_(song)) |
-| 20 | 100 | In “The Twelve Days of Christmas”, how many lords are leaping? | Ten | [link](https://en.wikipedia.org/wiki/The_Twelve_Days_of_Christmas_(song)) |
+| 17 | 25 | Which Swedish group sang “Dancing Queen”? | ABBA | [link](https://en.wikipedia.org/wiki/Dancing_Queen) |
+| 18 | 50 | Which Indian instrument made Ravi Shankar famous? | The sitar | [link](https://en.wikipedia.org/wiki/Ravi_Shankar) |
+| 19 | 75 | Which composer kept writing music after he went deaf? | Beethoven | [link](https://en.wikipedia.org/wiki/Ludwig_van_Beethoven) |
+| 20 | 100 | Which rapper’s real name is Marshall Mathers? | Eminem | [link](https://en.wikipedia.org/wiki/Eminem) |
 
 ## Around the world
 
@@ -73,7 +73,7 @@ All 16 on a board are played. One of them, picked at random, is worth double. Th
 
 | # | Value | Question | Answer | Source |
 |---|---|---|---|---|
-| 29 | 25 | How many arms does a typical snowflake have? | Six | [link](https://en.wikipedia.org/wiki/Snowflake) |
+| 29 | 25 | Which metal is liquid at room temperature? | Mercury | [link](https://en.wikipedia.org/wiki/Mercury_(element)) |
 | 30 | 50 | Which planet is famous for its huge rings? | Saturn | [link](https://en.wikipedia.org/wiki/Saturn) |
 | 31 | 75 | What is the hardest substance in the human body? | Tooth enamel | [link](https://en.wikipedia.org/wiki/Tooth_enamel) |
 | 32 | 100 | Which cuddly animal has fingerprints a lot like ours? | The koala | [link](https://www.livescience.com/14007-koalas-human-fingerprints.html) |

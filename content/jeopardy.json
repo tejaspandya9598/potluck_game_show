@@ -3,7 +3,7 @@
     {
       "categories": [
         {
-          "name": "Christmas movies",
+          "name": "Movies",
           "questions": [
             {
               "q": "In Home Alone, which city is the family flying to when they forget Kevin?",
@@ -12,22 +12,22 @@
               "checked": "2026-12-24"
             },
             {
-              "q": "In Elf, what does Buddy pour all over his spaghetti at his first family dinner?",
-              "a": "Maple syrup",
-              "source": "https://www.dallasobserver.com/food-drink/we-tried-buddy-the-elfs-spaghetti-and-maple-syrup-18163523/",
-              "checked": "2026-12-24"
+              "q": "Which movie has a giant shark and the line about needing a bigger boat?",
+              "a": "Jaws",
+              "source": "https://en.wikipedia.org/wiki/Jaws_(film)",
+              "checked": "2026-12-25"
             },
             {
-              "q": "Die Hard takes place in which fictional Los Angeles skyscraper?",
-              "a": "Nakatomi Plaza",
-              "source": "https://en.wikipedia.org/wiki/Die_Hard",
-              "checked": "2026-12-24"
+              "q": "In which Tarantino movie do John Travolta and Uma Thurman enter a twist contest?",
+              "a": "Pulp Fiction",
+              "source": "https://en.wikipedia.org/wiki/Pulp_Fiction",
+              "checked": "2026-12-25"
             },
             {
-              "q": "In It’s a Wonderful Life, what is the name of the angel trying to earn his wings?",
-              "a": "Clarence",
-              "source": "https://en.wikipedia.org/wiki/It%27s_a_Wonderful_Life",
-              "checked": "2026-12-24"
+              "q": "Captain America’s shield is made with which made-up metal?",
+              "a": "Vibranium",
+              "source": "https://en.wikipedia.org/wiki/Captain_America%27s_shield",
+              "checked": "2026-12-25"
             }
           ]
         },
@@ -41,10 +41,10 @@
               "checked": "2026-12-24"
             },
             {
-              "q": "Which country gave us panettone, the tall Christmas cake?",
-              "a": "Italy",
-              "source": "https://en.wikipedia.org/wiki/Panettone",
-              "checked": "2026-12-24"
+              "q": "Feta cheese comes from which country?",
+              "a": "Greece",
+              "source": "https://en.wikipedia.org/wiki/Feta",
+              "checked": "2026-12-25"
             },
             {
               "q": "Which berry gives gin its main flavor?",
@@ -61,31 +61,31 @@
           ]
         },
         {
-          "name": "Christmas abroad",
+          "name": "Sports and games",
           "questions": [
             {
-              "q": "Which country sends London a giant Christmas tree every year?",
-              "a": "Norway",
-              "source": "https://en.wikipedia.org/wiki/Trafalgar_Square_Christmas_tree",
-              "checked": "2026-12-24"
+              "q": "How many players does a basketball team have on the court?",
+              "a": "Five",
+              "source": "https://en.wikipedia.org/wiki/Basketball",
+              "checked": "2026-12-25"
             },
             {
-              "q": "In Japan, Christmas dinner often comes from which American fast food chain?",
-              "a": "KFC",
-              "source": "https://www.smithsonianmag.com/arts-culture/why-japan-is-obsessed-with-kentucky-fried-chicken-on-christmas-1-161666960/",
-              "checked": "2026-12-24"
+              "q": "Which chess piece can never move backward?",
+              "a": "The pawn",
+              "source": "https://en.wikipedia.org/wiki/Pawn_(chess)",
+              "checked": "2026-12-25"
             },
             {
-              "q": "The poinsettia is named after a US diplomat who brought it home from which country?",
-              "a": "Mexico",
-              "source": "https://en.wikipedia.org/wiki/Poinsettia",
-              "checked": "2026-12-24"
+              "q": "Which team won the first men’s Cricket World Cup, in 1975?",
+              "a": "The West Indies",
+              "source": "https://en.wikipedia.org/wiki/1975_Cricket_World_Cup",
+              "checked": "2026-12-25"
             },
             {
-              "q": "What is the most popular Christmas gift in Iceland, usually given on Christmas Eve?",
-              "a": "Books",
-              "source": "https://en.wikipedia.org/wiki/J%C3%B3lab%C3%B3kafl%C3%B3%C3%B0",
-              "checked": "2026-12-24"
+              "q": "The Fosbury Flop is a move in which Olympic event?",
+              "a": "High jump",
+              "source": "https://en.wikipedia.org/wiki/Fosbury_flop",
+              "checked": "2026-12-25"
             }
           ]
         },
@@ -123,30 +123,30 @@
     {
       "categories": [
         {
-          "name": "Christmas songs",
+          "name": "Name that music",
           "questions": [
             {
-              "q": "Which reindeer had a very shiny nose?",
-              "a": "Rudolph",
-              "source": "https://en.wikipedia.org/wiki/Rudolph_the_Red-Nosed_Reindeer",
+              "q": "Which Swedish group sang “Dancing Queen”?",
+              "a": "ABBA",
+              "source": "https://en.wikipedia.org/wiki/Dancing_Queen",
               "checked": "2026-12-25"
             },
             {
-              "q": "In “Jingle Bells”, how many horses pull the open sleigh?",
-              "a": "One",
-              "source": "https://en.wikipedia.org/wiki/Jingle_Bells",
+              "q": "Which Indian instrument made Ravi Shankar famous?",
+              "a": "The sitar",
+              "source": "https://en.wikipedia.org/wiki/Ravi_Shankar",
               "checked": "2026-12-25"
             },
             {
-              "q": "Which Irving Berlin song is the best-selling single of all time?",
-              "a": "White Christmas",
-              "source": "https://en.wikipedia.org/wiki/White_Christmas_(song)",
+              "q": "Which composer kept writing music after he went deaf?",
+              "a": "Beethoven",
+              "source": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
               "checked": "2026-12-25"
             },
             {
-              "q": "In “The Twelve Days of Christmas”, how many lords are leaping?",
-              "a": "Ten",
-              "source": "https://en.wikipedia.org/wiki/The_Twelve_Days_of_Christmas_(song)",
+              "q": "Which rapper’s real name is Marshall Mathers?",
+              "a": "Eminem",
+              "source": "https://en.wikipedia.org/wiki/Eminem",
               "checked": "2026-12-25"
             }
           ]
@@ -213,9 +213,9 @@
           "name": "Weird science",
           "questions": [
             {
-              "q": "How many arms does a typical snowflake have?",
-              "a": "Six",
-              "source": "https://en.wikipedia.org/wiki/Snowflake",
+              "q": "Which metal is liquid at room temperature?",
+              "a": "Mercury",
+              "source": "https://en.wikipedia.org/wiki/Mercury_(element)",
               "checked": "2026-12-25"
             },
             {

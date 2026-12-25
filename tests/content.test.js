@@ -21,7 +21,7 @@ const short = (s, max, what) => assert.ok(typeof s === 'string' && s.trim() && s
 
 test('every file has the right number of everything', () => {
   assert.equal(bank.questions.length, 250); assert.equal(bank.demo.questions.length, 14);
-  assert.deepEqual([price.closest.length, price.under.length, price.demo.closest.length + price.demo.under.length], [10, 5, 2]);
+  assert.deepEqual([price.closest.length, price.under.length, price.demo.closest.length + price.demo.under.length], [8, 4, 2]);
   assert.deepEqual([wheel.puzzles.length, wheel.demo.puzzles.length], [10, 2]);
   assert.deepEqual([higher.facts.length, higher.demo.facts.length], [16, 2]);
   assert.deepEqual([friends.questions.length, friends.demo.questions.length], [20, 2]);
@@ -100,7 +100,7 @@ test('friends or foes: one word of 4 to 7 letters, not given away by the questio
 });
 
 test('snow job: one blank, three lies, and no lie that is true', () => {
-  assert.ok(snow.facts.filter((x) => /christmas|santa/i.test(x.text)).length >= 4, 'at least 4 Christmas facts');
+  assert.ok(snow.facts.filter((x) => /christmas|santa/i.test(x.text)).length <= 2, 'only a little Christmas');
   tales.forEach((x) => {
     assert.equal(x.text.split('____').length, 2, x.text); assert.equal(x.decoys.length, 3, x.text); assert.ok(!flat(x.text).includes(flat(x.answer)), x.text);
     const truths = [x.answer, ...x.accept].map(flat); const lies = x.decoys.map(flat); assert.equal(new Set(truths).size, truths.length, `repeated in accept: ${x.text}`); assert.equal(new Set(lies).size, 3, x.text);
