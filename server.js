@@ -26,7 +26,7 @@ function createApp({ games, order, finale, content, dataDir, pin, port, quiet, g
 
   // ---------- saving ----------
   function load() {
-    const saved = readJson(FILES.show); if (!saved || !saved.show || saved.show.v !== 1) return fresh();
+    const saved = readJson(FILES.show); if (!saved || !saved.show || saved.show.v !== 2) return fresh();
     const id = saved.show.game && saved.show.game.id; if (id && !games[id]) return fresh();
     const h = readJson(FILES.history); if (h && h.rev === saved.rev) saved.history = h.history;
     const G = saved.show.game; // time stood still while the app was closed, and the host restarts the clock
@@ -56,7 +56,8 @@ function createApp({ games, order, finale, content, dataDir, pin, port, quiet, g
   }
   let join = ''; const problems = [...missing];
   let queued = false;
-  function sendTo(res, c, now, on) { try { res.write('data: ' + JSON.stringify(message(c, now, on)) + '\n\n'); } catch (e) { console.error('Could not draw for ' + c.role + ':', e); } }
+  // Phones and the big screen hear only about changes they can see, so nobody can tell from the traffic that somebody else tapped something.
+  function sendTo(res, c, now, on) { try { const { rev, ...m } = message(c, now, on); const same = JSON.stringify({ ...m, now: 0 }); if (c.role !== 'host' && c.same === same) return; c.same = same; res.write('data: ' + JSON.stringify(c.role === 'host' ? { rev, ...m } : m) + '\n\n'); } catch (e) { console.error('Could not draw for ' + c.role + ':', e); } }
   function broadcast() { if (queued) return; queued = true; setImmediate(() => { queued = false; const now = Date.now(); const on = online(); clients.forEach((c, res) => sendTo(res, c, now, on)); }); }
   let alarm = null;
   function wake() { clearTimeout(alarm); const at = core.nextTick(store.show); if (at === null) return; alarm = setTimeout(() => { try { if (store.tick(Date.now())) { save(); broadcast(); } } catch (e) { console.error('The clock could not end this step:', e); return; } wake(); }, Math.max(0, at - Date.now())); }

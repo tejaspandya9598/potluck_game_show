@@ -27,7 +27,7 @@ A Christmas game night for 4 to 18 people in 2 to 6 teams of any size. The lapto
 - [ ] Play one demo round of each game you plan to use.
 - [ ] Lock a phone, unlock it, and check it carries on.
 - [ ] Close the terminal in the middle of a game, start it again, and check it picks up where it was. The clock waits for you to press Go.
-- [ ] Laptop and iPad are plugged in, and the laptop is set not to sleep.
+- [ ] Laptop and iPad are plugged in with their own chargers. The TV page keeps the laptop awake while it's showing, but leave the lid open.
 - [ ] Ask players to set their phone's auto-lock to 5 minutes or more.
 
 ## If something goes wrong

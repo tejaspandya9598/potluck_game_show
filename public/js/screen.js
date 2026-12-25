@@ -91,12 +91,15 @@
     if (!tune) return; if (pausedAt || t > tune.duration) { if (!tune.paused) tune.pause(); return; } if (Math.abs(tune.currentTime - t) > 0.35 && tune.readyState > 0) tune.currentTime = t; if (tune.paused && window.Sfx.on) tune.play().catch(() => {});
   }
   const mini = location.search === '?mini';
+  // Keeps the laptop from dimming or locking while the show is on screen.
+  let lock = null; async function stayOn() { try { if (!lock && document.visibilityState === 'visible') { lock = await navigator.wakeLock.request('screen'); lock.addEventListener('release', () => { lock = null; }); } } catch { lock = null; } }
+  document.addEventListener('visibilitychange', () => { if (!$('wake')) stayOn(); });
   function size() { const k = Math.min(innerWidth / 1600, innerHeight / 900); $('stage').style.transform = `translate(${(innerWidth - 1600 * k) / 2}px,${(innerHeight - 900 * k) / 2}px) scale(${k})`; }
   function frame() { requestAnimationFrame(frame); clock(); roll(); }
   addEventListener('DOMContentLoaded', () => {
     window.Street.mount($('street')); addEventListener('resize', size); size();
     if (mini) { document.documentElement.classList.add('mini'); $('wake').remove(); window.Sfx.play = () => {}; }
-    else $('wake').onclick = () => { window.Sfx.unlock(); window.Sfx.play('start'); $('wake').remove(); document.documentElement.requestFullscreen?.().catch(() => {}); }; addEventListener('keydown', (e) => { if (e.key === 'f' || e.key === 'F') document.documentElement.requestFullscreen?.().catch(() => {}); });
+    else $('wake').onclick = () => { stayOn(); window.Sfx.unlock(); window.Sfx.play('start'); $('wake').remove(); document.documentElement.requestFullscreen?.().catch(() => {}); }; addEventListener('keydown', (e) => { if (e.key === 'f' || e.key === 'F') document.documentElement.requestFullscreen?.().catch(() => {}); });
     document.fonts.ready.then(() => { window.Net.connect({ role: 'screen', onState: (s) => { S = s; draw(); } }); requestAnimationFrame(frame); });
   });
 })();

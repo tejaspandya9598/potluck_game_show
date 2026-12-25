@@ -35,7 +35,7 @@ function makeCore({ games, order, finale, content }) {
   const fx = (show, name) => { show.seq += 1; show.fx = { n: show.seq, name }; };
 
   function create({ seed = 1 } = {}) {
-    return { v: 1, seed, seq: 0, phase: 'setup', settings: { title: 'Christmas Showdown', hostName: 'Your Royal Fruitcake' }, overrides: {},
+    return { v: 2, seed, seq: 0, phase: 'setup', settings: { title: 'Christmas Showdown', hostName: 'Your Royal Fruitcake' }, overrides: {},
       teams: [], players: [], ledger: [], used: {}, slipped: [], doors: [], finale: { game: finale, state: 'shut', best: [] }, seating: [], game: null, podium: null, fx: null, stamp: null };
   }
 
