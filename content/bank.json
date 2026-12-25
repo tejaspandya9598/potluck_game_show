@@ -41,8 +41,8 @@
       "level": 1
     },
     {
-      "q": "Which grumpy green character stole Christmas?",
-      "a": "The Grinch",
+      "q": "What is the capital of Maharashtra?",
+      "a": "Mumbai",
       "level": 1
     },
     {
@@ -96,8 +96,8 @@
       "level": 1
     },
     {
-      "q": "What is the name of the toy cowboy in Toy Story?",
-      "a": "Woody",
+      "q": "What does India celebrate on January 26?",
+      "a": "Republic Day",
       "level": 1
     },
     {
@@ -111,8 +111,8 @@
       "level": 1
     },
     {
-      "q": "Which band sang “Hey Jude”?",
-      "a": "The Beatles",
+      "q": "How many paise are in a rupee?",
+      "a": "100",
       "level": 1
     },
     {
@@ -151,8 +151,8 @@
       "level": 1
     },
     {
-      "q": "What do you call a dome-shaped house made of snow blocks?",
-      "a": "An igloo",
+      "q": "Which sweet white balls from Bengal come in sugar syrup?",
+      "a": "Rasgulla",
       "level": 1
     },
     {
@@ -186,13 +186,13 @@
       "level": 1
     },
     {
-      "q": "What is the largest US state by area?",
-      "a": "Alaska",
+      "q": "Which number do people in India dial for the police?",
+      "a": "100 or 112",
       "level": 1
     },
     {
-      "q": "Which US state is famous for its potatoes?",
-      "a": "Idaho",
+      "q": "What is India’s national flower?",
+      "a": "The lotus",
       "level": 1
     },
     {
@@ -326,8 +326,8 @@
       "level": 1
     },
     {
-      "q": "Which number do you call for an emergency in the US?",
-      "a": "911",
+      "q": "What is India’s national bird?",
+      "a": "The peacock",
       "level": 1
     },
     {
@@ -341,7 +341,7 @@
       "level": 1
     },
     {
-      "q": "What does the E on a gas gauge mean?",
+      "q": "What does the E on a car’s fuel gauge mean?",
       "a": "Empty",
       "level": 1
     },
@@ -426,13 +426,13 @@
       "level": 2
     },
     {
-      "q": "Who directed Jurassic Park?",
-      "a": "Steven Spielberg",
+      "q": "Who directed 3 Idiots and PK?",
+      "a": "Rajkumar Hirani",
       "level": 2
     },
     {
-      "q": "In The Matrix, what color is the pill Neo swallows?",
-      "a": "Red",
+      "q": "Which actor plays Chulbul Pandey in Dabangg?",
+      "a": "Salman Khan",
       "level": 2
     },
     {
@@ -441,18 +441,18 @@
       "level": 2
     },
     {
-      "q": "Which paper company does Michael Scott work for in The Office?",
-      "a": "Dunder Mifflin",
+      "q": "Which 2012 movie launched Alia Bhatt, Varun Dhawan and Sidharth Malhotra?",
+      "a": "Student of the Year",
       "level": 2
     },
     {
-      "q": "In Frozen, what is the name of Elsa’s sister?",
-      "a": "Anna",
+      "q": "What is the name of Paresh Rawal’s character in Hera Pheri?",
+      "a": "Baburao",
       "level": 2
     },
     {
-      "q": "Which kind of car is the time machine in Back to the Future?",
-      "a": "A DeLorean",
+      "q": "Which wrestling movie stars Aamir Khan as a father of two champions?",
+      "a": "Dangal",
       "level": 2
     },
     {
@@ -486,13 +486,13 @@
       "level": 2
     },
     {
-      "q": "Which singer named an album 1989, after the year she was born?",
-      "a": "Taylor Swift",
+      "q": "Who was India’s captain when it won the 1983 Cricket World Cup?",
+      "a": "Kapil Dev",
       "level": 2
     },
     {
-      "q": "Who had a 1994 hit with “All I Want for Christmas Is You”?",
-      "a": "Mariah Carey",
+      "q": "Which city’s IPL team is called the Super Kings?",
+      "a": "Chennai",
       "level": 2
     },
     {
@@ -516,8 +516,8 @@
       "level": 2
     },
     {
-      "q": "Which singer’s fans call themselves the BeyHive?",
-      "a": "Beyoncé",
+      "q": "Who was India’s first prime minister?",
+      "a": "Jawaharlal Nehru",
       "level": 2
     },
     {
@@ -606,8 +606,8 @@
       "level": 2
     },
     {
-      "q": "How many points is a field goal worth in American football?",
-      "a": "Three",
+      "q": "Which Indian state is famous for backwaters and houseboats?",
+      "a": "Kerala",
       "level": 2
     },
     {
@@ -626,8 +626,8 @@
       "level": 2
     },
     {
-      "q": "To the nearest mile, how long is a marathon?",
-      "a": "26 miles",
+      "q": "To the nearest kilometer, how long is a marathon?",
+      "a": "42 kilometers",
       "level": 2
     },
     {
@@ -656,13 +656,13 @@
       "level": 2
     },
     {
-      "q": "Which instrument does Yo-Yo Ma play?",
-      "a": "The cello",
+      "q": "In which city is the Golden Temple?",
+      "a": "Amritsar",
       "level": 2
     },
     {
-      "q": "At sea level, water boils at what temperature in Fahrenheit?",
-      "a": "212 degrees",
+      "q": "At sea level, water boils at what temperature in Celsius?",
+      "a": "100 degrees",
       "level": 2
     },
     {
@@ -711,13 +711,13 @@
       "level": 3
     },
     {
-      "q": "Which letter doesn’t appear in the name of any US state?",
-      "a": "Q",
+      "q": "Which Indian mathematician worked with G. H. Hardy at Cambridge?",
+      "a": "Srinivasa Ramanujan",
       "level": 3
     },
     {
-      "q": "Which is the only US state with a one-syllable name?",
-      "a": "Maine",
+      "q": "What do most Indians call an eggplant in English?",
+      "a": "Brinjal",
       "level": 3
     },
     {
@@ -761,13 +761,13 @@
       "level": 3
     },
     {
-      "q": "Who composed The Nutcracker?",
-      "a": "Tchaikovsky",
+      "q": "Which Indian mission landed near the Moon’s south pole in 2023?",
+      "a": "Chandrayaan-3",
       "level": 3
     },
     {
-      "q": "In the first Home Alone, what do the two burglars call themselves?",
-      "a": "The Wet Bandits",
+      "q": "Which Indian state has the most people?",
+      "a": "Uttar Pradesh",
       "level": 3
     },
     {
@@ -806,8 +806,8 @@
       "level": 3
     },
     {
-      "q": "What do the British call an eggplant?",
-      "a": "An aubergine",
+      "q": "Who was Arjuna’s charioteer in the Mahabharata?",
+      "a": "Krishna",
       "level": 3
     },
     {
@@ -916,8 +916,8 @@
       "level": 3
     },
     {
-      "q": "How many cents are in a quarter?",
-      "a": "25",
+      "q": "The top stripe of the Indian flag is which shade?",
+      "a": "Saffron or orange",
       "level": 1
     },
     {
@@ -951,8 +951,8 @@
       "level": 3
     },
     {
-      "q": "Which pirate is always chasing Peter Pan?",
-      "a": "Captain Hook",
+      "q": "Which flatbread comes hot from a tandoor, often with butter and garlic?",
+      "a": "Naan",
       "level": 1
     },
     {
@@ -1071,8 +1071,8 @@
       "level": 2
     },
     {
-      "q": "What do Americans celebrate on July 4?",
-      "a": "Independence Day",
+      "q": "Who is called the Father of the Nation in India?",
+      "a": "Mahatma Gandhi",
       "level": 1
     },
     {
@@ -1151,13 +1151,13 @@
       "level": 1
     },
     {
-      "q": "How many nights does Hanukkah last?",
-      "a": "Eight",
+      "q": "Who was the first Indian in space?",
+      "a": "Rakesh Sharma",
       "level": 2
     },
     {
-      "q": "Which cookie shouts “You can’t catch me” and runs away?",
-      "a": "The Gingerbread Man",
+      "q": "Which rice dish is Hyderabad most famous for?",
+      "a": "Biryani",
       "level": 1
     },
     {
@@ -1206,8 +1206,8 @@
       "level": 3
     },
     {
-      "q": "What is the name of the snowman in Frozen?",
-      "a": "Olaf",
+      "q": "Which January festival fills the sky with kites in Gujarat?",
+      "a": "Uttarayan or Makar Sankranti",
       "level": 1
     },
     {
@@ -1236,8 +1236,8 @@
       "level": 1
     },
     {
-      "q": "Which TV show turns a chemistry teacher into a drug lord?",
-      "a": "Breaking Bad",
+      "q": "Which Indian city has the Howrah Bridge?",
+      "a": "Kolkata or Calcutta",
       "level": 2
     },
     {

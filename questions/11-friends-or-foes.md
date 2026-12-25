@@ -14,14 +14,14 @@ These are meant to be very easy, because the game is about bluffing. Six are use
 | 8 | Which day comes after Thursday? | Friday |
 | 9 | Which season comes after winter? | Spring |
 | 10 | Which orange vegetable do cartoon rabbits love? | Carrot |
-| 11 | Which bird do Americans eat at Thanksgiving? | Turkey |
+| 11 | Which fruit do Indians call the king of fruits? | Mango |
 | 12 | Which animal looks like a horse in striped pajamas? | Zebra |
 | 13 | What soft thing do you rest your head on in bed? | Pillow |
 | 14 | What do giant pandas eat all day? | Bamboo |
 | 15 | What do you wear on your feet inside your shoes? | Socks |
 | 16 | In which country are the pyramids of Giza? | Egypt |
 | 17 | What is Harry the boy wizard’s last name? | Potter |
-| 18 | What do people carve for Halloween? | Pumpkin |
+| 18 | Which milky drink do Indians have every morning and offer every guest? | Chai, or Tea, or Masala chai |
 | 19 | Which country is home to sushi and Mount Fuji? | Japan |
 | 20 | Which big cat is called the king of the jungle? | Lion |
 

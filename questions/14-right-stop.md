@@ -8,7 +8,7 @@ The big screen shows these in random order while everyone counts.
 4. One elephant, two giraffes, three… where was I?
 5. Twenty-six. No, sixty-two.
 6. 7… 7… 7… still 7…
-7. One Mississippi, two Tennessee…
+7. One Mumbai, two Mumbai, three Pune…
 8. 1, 2, skip a few, 99, 100
 9. Ninety-nine bottles of chutney on the wall…
 10. Lost count? Start again from 6.
@@ -31,14 +31,14 @@ The big screen shows these in random order while everyone counts.
 27. You’re counting out loud. Everyone can hear.
 28. Stop! …said nobody important.
 29. Your phone is at 4%. Or it isn’t.
-30. Santa has seen your search history.
+30. Sharma ji’s son has already stopped.
 31. Your mom is calling. Again.
 32. Someone put raisins in the biryani.
 33. Alexa, stop. Alexa. ALEXA!
-34. The turkey was fine when I left it.
-35. Six geese a-laying. Who cleans that up?
+34. Was that four cooker whistles or five?
+35. Beta, have you eaten?
 36. The Wi-Fi password is… never mind.
-37. Breaking news: fruitcake found alive.
+37. Bhaiya, meter se chaloge?
 38. The tree is judging your outfit.
 39. Who let the dogs out? Seriously, who?
 40. Free wine! Not here. Just in general.

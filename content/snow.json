@@ -32,24 +32,21 @@
       "checked": "2026-12-25"
     },
     {
-      "text": "In 1927, the US Department of Commerce gave Santa Claus ____.",
-      "answer": "a pilot’s license",
+      "text": "In the village of Shani Shingnapur in Maharashtra, the houses famously have no ____.",
+      "answer": "doors",
       "accept": [
-        "pilot license",
-        "a pilot’s licence",
-        "a flying license",
-        "a license to fly",
-        "airway maps",
-        "maps"
+        "front doors",
+        "locks",
+        "locks or doors"
       ],
       "decoys": [
-        "a parking ticket",
-        "a fishing permit",
-        "a noise complaint"
+        "kitchens",
+        "mirrors",
+        "mothers-in-law"
       ],
-      "note": "He got maps too, and a promise to keep the runway lights on for Christmas Eve.",
-      "source": "https://blogs.loc.gov/picturethis/2013/12/caught-our-eyes-santa-gets-credentials/",
-      "checked": "2026-12-24"
+      "note": "People trust Lord Shani to deal with any thieves.",
+      "source": "https://en.wikipedia.org/wiki/Shani_Shingnapur",
+      "checked": "2026-12-25"
     },
     {
       "text": "In 1518, a crowd of people in Strasbourg couldn’t stop ____.",
@@ -82,23 +79,21 @@
       "checked": "2026-12-25"
     },
     {
-      "text": "Lobsters attract a mate by squirting pee out of their ____.",
-      "answer": "faces",
+      "text": "At the Karni Mata Temple in Rajasthan, visitors share the place with thousands of holy ____.",
+      "answer": "rats",
       "accept": [
-        "face",
-        "heads",
-        "head",
-        "antennae",
-        "foreheads"
+        "rat",
+        "mice",
+        "black rats"
       ],
       "decoys": [
-        "armpits",
-        "knees",
-        "elbows"
+        "peacocks",
+        "camels",
+        "parrots"
       ],
-      "note": "The pee is full of scent, so it works a bit like cologne.",
-      "source": "https://utmsi.utexas.edu/science-and-the-sea/print-article/the-sweet-smell-of-romance/",
-      "checked": "2026-12-24"
+      "note": "If you spot a white one, it’s very good luck.",
+      "source": "https://en.wikipedia.org/wiki/Karni_Mata_Temple",
+      "checked": "2026-12-25"
     },
     {
       "text": "In the 2000s, police officers in one part of India were paid extra for growing ____.",

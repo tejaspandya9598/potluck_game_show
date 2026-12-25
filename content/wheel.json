@@ -2,19 +2,19 @@
   "puzzles": [
     {
       "category": "Movie title",
-      "phrase": "THE GOOD, THE BAD AND THE UGLY"
+      "phrase": "DILWALE DULHANIA LE JAYENGE"
     },
     {
       "category": "Movie line",
-      "phrase": "MERRY CHRISTMAS, YA FILTHY ANIMAL"
+      "phrase": "MOGAMBO KHUSH HUA"
     },
     {
       "category": "Song title",
-      "phrase": "I WANNA DANCE WITH SOMEBODY"
+      "phrase": "CHAIYYA CHAIYYA"
     },
     {
       "category": "Movie line",
-      "phrase": "YOU CAN'T HANDLE THE TRUTH!"
+      "phrase": "HOW'S THE JOSH? HIGH, SIR!"
     },
     {
       "category": "Things said at a party",
@@ -33,12 +33,12 @@
       "phrase": "CALORIES DON'T COUNT ON WEEKENDS"
     },
     {
-      "category": "Excuses for being late",
-      "phrase": "THERE WAS SO MUCH TRAFFIC"
+      "category": "Things Indian parents say",
+      "phrase": "WHAT WILL PEOPLE SAY?"
     },
     {
-      "category": "Bad news",
-      "phrase": "YOUR PHONE IS AT ONE PERCENT"
+      "category": "Things Indian aunties ask",
+      "phrase": "WHEN ARE YOU GETTING MARRIED?"
     }
   ],
   "demo": {

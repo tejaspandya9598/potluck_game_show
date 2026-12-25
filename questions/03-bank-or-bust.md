@@ -14,7 +14,7 @@
 | 6 | Which fast food chain sells the Big Mac? | McDonald’s |
 | 7 | What do you call a female deer? | A doe |
 | 8 | Which fruit is said to keep the doctor away if you eat one a day? | Apple |
-| 9 | Which grumpy green character stole Christmas? | The Grinch |
+| 9 | What is the capital of Maharashtra? | Mumbai |
 | 10 | Which US city has the Golden Gate Bridge? | San Francisco |
 | 11 | Which fruit is guacamole made from? | Avocado |
 | 12 | Hummus is made mostly from what? | Chickpeas or garbanzo beans |
@@ -25,10 +25,10 @@
 | 17 | What is the currency of Japan? | The yen |
 | 18 | In Finding Nemo, what kind of fish is Nemo? | A clownfish |
 | 19 | Who lives in a pineapple under the sea? | SpongeBob SquarePants |
-| 20 | What is the name of the toy cowboy in Toy Story? | Woody |
+| 20 | What does India celebrate on January 26? | Republic Day |
 | 21 | Which superhero is also called the Dark Knight? | Batman |
 | 22 | Which glowing rock makes Superman weak? | Kryptonite |
-| 23 | Which band sang “Hey Jude”? | The Beatles |
+| 23 | How many paise are in a rupee? | 100 |
 | 24 | Who sang “Thriller”? | Michael Jackson |
 | 25 | How many minutes are in two hours? | 120 |
 | 26 | What is 12 times 12? | 144 |
@@ -36,15 +36,15 @@
 | 28 | What color do you get when you mix blue and yellow paint? | Green |
 | 29 | How many colors are traditionally in a rainbow? | Seven |
 | 30 | Which month has the fewest days? | February |
-| 31 | What do you call a dome-shaped house made of snow blocks? | An igloo |
+| 31 | Which sweet white balls from Bengal come in sugar syrup? | Rasgulla |
 | 32 | What does a thermometer measure? | Temperature |
 | 33 | What is a dried grape called? | A raisin |
 | 34 | Which nut is in a Snickers bar? | Peanut |
 | 35 | What dark green wrap goes around a sushi roll? | Seaweed or nori |
 | 36 | Which Italian city has canals instead of streets? | Venice |
 | 37 | Which country gave the United States the Statue of Liberty? | France |
-| 38 | What is the largest US state by area? | Alaska |
-| 39 | Which US state is famous for its potatoes? | Idaho |
+| 38 | Which number do people in India dial for the police? | 100 or 112 |
+| 39 | What is India’s national flower? | The lotus |
 | 40 | What is December 31 called? | New Year’s Eve |
 | 41 | What kind of tree do acorns grow on? | Oak |
 | 42 | How many wheels does a tricycle have? | Three |
@@ -71,10 +71,10 @@
 | 63 | Who painted the Mona Lisa? | Leonardo da Vinci |
 | 64 | Who wrote Romeo and Juliet? | William Shakespeare |
 | 65 | Which famous ship hit an iceberg and sank in 1912? | The Titanic |
-| 66 | Which number do you call for an emergency in the US? | 911 |
+| 66 | What is India’s national bird? | The peacock |
 | 67 | What do you call the long seat in the living room that everyone fights over? | Couch or sofa |
 | 68 | What does BYOB stand for? | Bring your own bottle or booze |
-| 69 | What does the E on a gas gauge mean? | Empty |
+| 69 | What does the E on a car’s fuel gauge mean? | Empty |
 | 70 | Which force pulls you down to the ground, especially after a few drinks? | Gravity |
 
 ## Medium
@@ -96,25 +96,25 @@
 | 83 | What do you call a baby kangaroo? | A joey |
 | 84 | Which mammal has a duck’s bill and lays eggs? | The platypus |
 | 85 | Which 1984 movie made “I’ll be back” famous? | The Terminator |
-| 86 | Who directed Jurassic Park? | Steven Spielberg |
-| 87 | In The Matrix, what color is the pill Neo swallows? | Red |
+| 86 | Who directed 3 Idiots and PK? | Rajkumar Hirani |
+| 87 | Which actor plays Chulbul Pandey in Dabangg? | Salman Khan |
 | 88 | What is the name of the coffee shop in Friends? | Central Perk |
-| 89 | Which paper company does Michael Scott work for in The Office? | Dunder Mifflin |
-| 90 | In Frozen, what is the name of Elsa’s sister? | Anna |
-| 91 | Which kind of car is the time machine in Back to the Future? | A DeLorean |
+| 89 | Which 2012 movie launched Alia Bhatt, Varun Dhawan and Sidharth Malhotra? | Student of the Year |
+| 90 | What is the name of Paresh Rawal’s character in Hera Pheri? | Baburao |
+| 91 | Which wrestling movie stars Aamir Khan as a father of two champions? | Dangal |
 | 92 | Which Indian movie gave us the Oscar-winning song “Naatu Naatu”? | RRR |
 | 93 | Which Bollywood star is nicknamed King Khan? | Shah Rukh Khan |
 | 94 | Which TV quiz show does the hero of Slumdog Millionaire play? | Who Wants to Be a Millionaire? |
 | 95 | In which Indian city is Bollywood based? | Mumbai or Bombay |
 | 96 | Who sang “Rolling in the Deep”? | Adele |
 | 97 | Which band recorded “Bohemian Rhapsody”? | Queen |
-| 98 | Which singer named an album 1989, after the year she was born? | Taylor Swift |
-| 99 | Who had a 1994 hit with “All I Want for Christmas Is You”? | Mariah Carey |
+| 98 | Who was India’s captain when it won the 1983 Cricket World Cup? | Kapil Dev |
+| 99 | Which city’s IPL team is called the Super Kings? | Chennai |
 | 100 | What is the hardest natural substance on Earth? | Diamond |
 | 101 | What is the longest river in South America? | The Amazon |
 | 102 | How many squares are on a chessboard? | 64 |
 | 103 | Which TV show has dragons, an Iron Throne and some very bad weddings? | Game of Thrones |
-| 104 | Which singer’s fans call themselves the BeyHive? | Beyoncé |
+| 104 | Who was India’s first prime minister? | Jawaharlal Nehru |
 | 105 | Which company makes the PlayStation? | Sony |
 | 106 | Which Indian cricketer is nicknamed Captain Cool? | MS Dhoni |
 | 107 | What is the main ingredient of tofu? | Soybeans |
@@ -132,18 +132,18 @@
 | 119 | In which country is Machu Picchu? | Peru |
 | 120 | Which river runs through London? | The Thames |
 | 121 | Which country used to be called Siam? | Thailand |
-| 122 | How many points is a field goal worth in American football? | Three |
+| 122 | Which Indian state is famous for backwaters and houseboats? | Kerala |
 | 123 | How many holes are on a full-size golf course? | 18 |
 | 124 | What do you call three goals by one player in a single game? | A hat trick |
 | 125 | How many balls are in an over in cricket? | Six |
-| 126 | To the nearest mile, how long is a marathon? | 26 miles |
+| 126 | To the nearest kilometer, how long is a marathon? | 42 kilometers |
 | 127 | In tennis, what word means a score of zero? | Love |
 | 128 | What does ATM stand for? | Automated teller machine |
 | 129 | What does GPS stand for? | Global Positioning System |
 | 130 | What do you call a group of crows? | A murder |
 | 131 | What is arachnophobia a fear of? | Spiders |
-| 132 | Which instrument does Yo-Yo Ma play? | The cello |
-| 133 | At sea level, water boils at what temperature in Fahrenheit? | 212 degrees |
+| 132 | In which city is the Golden Temple? | Amritsar |
+| 133 | At sea level, water boils at what temperature in Celsius? | 100 degrees |
 | 134 | What is the center of an atom called? | The nucleus |
 | 135 | What is 15 percent of 200? | 30 |
 | 136 | How many seconds are in an hour? | 3,600 |
@@ -158,8 +158,8 @@
 |---|---|---|
 | 141 | What is the capital of Mongolia? | Ulaanbaatar |
 | 142 | What is the chemical symbol for tungsten? | W |
-| 143 | Which letter doesn’t appear in the name of any US state? | Q |
-| 144 | Which is the only US state with a one-syllable name? | Maine |
+| 143 | Which Indian mathematician worked with G. H. Hardy at Cambridge? | Srinivasa Ramanujan |
+| 144 | What do most Indians call an eggplant in English? | Brinjal |
 | 145 | Which ocean trench is the deepest in the world? | The Mariana Trench |
 | 146 | What is the dot over a lowercase i called? | A tittle |
 | 147 | What is the plastic tip of a shoelace called? | An aglet |
@@ -168,8 +168,8 @@
 | 150 | What do you call a group of owls? | A parliament |
 | 151 | At what temperature do Fahrenheit and Celsius read the same? | Minus 40 |
 | 152 | Which planet spins on its side? Try not to giggle. | Uranus |
-| 153 | Who composed The Nutcracker? | Tchaikovsky |
-| 154 | In the first Home Alone, what do the two burglars call themselves? | The Wet Bandits |
+| 153 | Which Indian mission landed near the Moon’s south pole in 2023? | Chandrayaan-3 |
+| 154 | Which Indian state has the most people? | Uttar Pradesh |
 | 155 | What is the smallest bone in the human body? | The stapes or stirrup bone |
 | 156 | Which element is named after the man who created the periodic table? | Mendelevium |
 | 157 | What is the capital of Bhutan? | Thimphu |
@@ -177,7 +177,7 @@
 | 159 | Which Indian city is known as the Pink City? | Jaipur |
 | 160 | What is the currency of Thailand? | The baht |
 | 161 | Who wrote Frankenstein? | Mary Shelley |
-| 162 | What do the British call an eggplant? | An aubergine |
+| 162 | Who was Arjuna’s charioteer in the Mahabharata? | Krishna |
 | 163 | What is the largest desert on Earth, counting cold ones? | Antarctica |
 | 164 | What do you call a triangle with three sides of different lengths? | Scalene |
 | 165 | What is the chemical name for ordinary table salt? | Sodium chloride |
@@ -215,10 +215,10 @@
 | 187 | Which planet is called the Red Planet? | Mars |
 | 188 | Which star is closest to Earth? | The sun |
 | 189 | What does a caterpillar turn into? | A butterfly or a moth |
-| 190 | How many cents are in a quarter? | 25 |
+| 190 | The top stripe of the Indian flag is which shade? | Saffron or orange |
 | 191 | What is the capital of the United States? | Washington, D.C. |
 | 192 | Which European country is shaped like a boot? | Italy |
-| 193 | Which pirate is always chasing Peter Pan? | Captain Hook |
+| 193 | Which flatbread comes hot from a tandoor, often with butter and garlic? | Naan |
 | 194 | What does Popeye eat to get strong? | Spinach |
 | 195 | What is the name of Mickey Mouse’s dog? | Pluto |
 | 196 | Who is Batman’s sidekick? | Robin |
@@ -228,18 +228,18 @@
 | 200 | Which three-cornered Indian snack is often filled with spiced potatoes? | Samosa |
 | 201 | Which creamy Indian curry is half dairy and half poultry, going by its name? | Butter chicken |
 | 202 | Which sport made Sachin Tendulkar famous? | Cricket |
-| 203 | What do Americans celebrate on July 4? | Independence Day |
+| 203 | Who is called the Father of the Nation in India? | Mahatma Gandhi |
 | 204 | Which app has a little white ghost for a logo? | Snapchat |
 | 205 | What is the first letter of the Greek alphabet? | Alpha |
 | 206 | Which Disney movie is about a cub called Simba? | The Lion King |
 | 207 | How many zeros are in one million? | Six |
 | 208 | Which vegetable are french fries made from? | Potato |
 | 209 | Which country has a maple leaf on its flag? | Canada |
-| 210 | Which cookie shouts “You can’t catch me” and runs away? | The Gingerbread Man |
+| 210 | Which rice dish is Hyderabad most famous for? | Biryani |
 | 211 | What is 7 times 8? | 56 |
 | 212 | Which vegetable makes you cry when you chop it? | Onion |
 | 213 | Which US city is nicknamed the Big Apple? | New York |
-| 214 | What is the name of the snowman in Frozen? | Olaf |
+| 214 | Which January festival fills the sky with kites in Gujarat? | Uttarayan or Makar Sankranti |
 | 215 | Which green ogre has a talking donkey for a friend? | Shrek |
 | 216 | Which instrument has 88 keys? | The piano |
 | 217 | What do you call a pointy stick of ice hanging from a roof? | An icicle |
@@ -272,14 +272,14 @@
 | 239 | Which Indian yogurt drink comes sweet, salty or with mango? | Lassi |
 | 240 | Who led India’s Salt March in 1930? | Mahatma Gandhi |
 | 241 | In which year did India become independent? | 1947 |
-| 242 | How many nights does Hanukkah last? | Eight |
+| 242 | Who was the first Indian in space? | Rakesh Sharma |
 | 243 | What do you mix with rum to make a Cuba libre? | Cola |
 | 244 | Which city hosted the 2016 Summer Olympics? | Rio de Janeiro |
 | 245 | Which artist cut off part of his own ear? | Vincent van Gogh |
 | 246 | In golf, what do you call one stroke under par? | A birdie |
 | 247 | What shape is a stop sign? | An octagon |
 | 248 | Calamari is which sea creature? | Squid |
-| 249 | Which TV show turns a chemistry teacher into a drug lord? | Breaking Bad |
+| 249 | Which Indian city has the Howrah Bridge? | Kolkata or Calcutta |
 | 250 | Which vitamin does your skin make in sunlight? | Vitamin D |
 
 ## Added for extra rounds: hard

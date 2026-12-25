@@ -47,8 +47,8 @@
       "a": "Carrot"
     },
     {
-      "q": "Which bird do Americans eat at Thanksgiving?",
-      "a": "Turkey"
+      "q": "Which fruit do Indians call the king of fruits?",
+      "a": "Mango"
     },
     {
       "q": "Which animal looks like a horse in striped pajamas?",
@@ -75,8 +75,12 @@
       "a": "Potter"
     },
     {
-      "q": "What do people carve for Halloween?",
-      "a": "Pumpkin"
+      "q": "Which milky drink do Indians have every morning and offer every guest?",
+      "a": "Chai",
+      "accept": [
+        "Tea",
+        "Masala chai"
+      ]
     },
     {
       "q": "Which country is home to sushi and Mount Fuji?",

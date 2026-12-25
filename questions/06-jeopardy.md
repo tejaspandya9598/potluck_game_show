@@ -4,32 +4,32 @@ All 16 on a board are played. One of them, picked at random, is worth double. Th
 
 # Board 1
 
-## Movies
+## Bollywood
 
 | # | Value | Question | Answer | Source |
 |---|---|---|---|---|
-| 1 | 25 | In Home Alone, which city is the family flying to when they forget Kevin? | Paris | [link](https://en.wikipedia.org/wiki/Home_Alone) |
-| 2 | 50 | Which movie has a giant shark and the line about needing a bigger boat? | Jaws | [link](https://en.wikipedia.org/wiki/Jaws_(film)) |
-| 3 | 75 | In which Tarantino movie do John Travolta and Uma Thurman enter a twist contest? | Pulp Fiction | [link](https://en.wikipedia.org/wiki/Pulp_Fiction) |
-| 4 | 100 | Captain America’s shield is made with which made-up metal? | Vibranium | [link](https://en.wikipedia.org/wiki/Captain_America%27s_shield) |
+| 1 | 25 | Which 1975 movie has the villain Gabbar Singh? | Sholay | [link](https://en.wikipedia.org/wiki/Sholay) |
+| 2 | 50 | In which movie does Shah Rukh Khan coach a women’s hockey team? | Chak De! India | [link](https://en.wikipedia.org/wiki/Chak_De!_India) |
+| 3 | 75 | In which movie do villagers play cricket so they won’t have to pay a tax? | Lagaan | [link](https://en.wikipedia.org/wiki/Lagaan) |
+| 4 | 100 | Which Satyajit Ray movie comes first in the Apu Trilogy? | Pather Panchali | [link](https://en.wikipedia.org/wiki/Pather_Panchali) |
 
 ## Food and booze
 
 | # | Value | Question | Answer | Source |
 |---|---|---|---|---|
 | 5 | 25 | Which spirit goes into a mojito? | Rum | [link](https://en.wikipedia.org/wiki/Mojito) |
-| 6 | 50 | Feta cheese comes from which country? | Greece | [link](https://en.wikipedia.org/wiki/Feta) |
-| 7 | 75 | Which berry gives gin its main flavor? | Juniper | [link](https://en.wikipedia.org/wiki/Gin) |
+| 6 | 50 | Which city made vada pav famous? | Mumbai | [link](https://en.wikipedia.org/wiki/Vada_pav) |
+| 7 | 75 | Dhokla comes from which Indian state? | Gujarat | [link](https://en.wikipedia.org/wiki/Dhokla) |
 | 8 | 100 | Which spice, one of the most expensive in the world, comes from a crocus flower? | Saffron | [link](https://en.wikipedia.org/wiki/Saffron) |
 
 ## Sports and games
 
 | # | Value | Question | Answer | Source |
 |---|---|---|---|---|
-| 9 | 25 | How many players does a basketball team have on the court? | Five | [link](https://en.wikipedia.org/wiki/Basketball) |
-| 10 | 50 | Which chess piece can never move backward? | The pawn | [link](https://en.wikipedia.org/wiki/Pawn_(chess)) |
-| 11 | 75 | Which team won the first men’s Cricket World Cup, in 1975? | The West Indies | [link](https://en.wikipedia.org/wiki/1975_Cricket_World_Cup) |
-| 12 | 100 | The Fosbury Flop is a move in which Olympic event? | High jump | [link](https://en.wikipedia.org/wiki/Fosbury_flop) |
+| 9 | 25 | In which event did Neeraj Chopra win Olympic gold? | Javelin throw | [link](https://en.wikipedia.org/wiki/Neeraj_Chopra) |
+| 10 | 50 | Who hit the winning six in the 2011 Cricket World Cup final? | MS Dhoni | [link](https://en.wikipedia.org/wiki/2011_Cricket_World_Cup_final) |
+| 11 | 75 | Which chess piece can never move backward? | The pawn | [link](https://en.wikipedia.org/wiki/Pawn_(chess)) |
+| 12 | 100 | How many players does a kabaddi team have on the mat? | Seven | [link](https://en.wikipedia.org/wiki/Kabaddi) |
 
 ## Bodies and beasts
 
@@ -46,10 +46,10 @@ All 16 on a board are played. One of them, picked at random, is worth double. Th
 
 | # | Value | Question | Answer | Source |
 |---|---|---|---|---|
-| 17 | 25 | Which Swedish group sang “Dancing Queen”? | ABBA | [link](https://en.wikipedia.org/wiki/Dancing_Queen) |
-| 18 | 50 | Which Indian instrument made Ravi Shankar famous? | The sitar | [link](https://en.wikipedia.org/wiki/Ravi_Shankar) |
-| 19 | 75 | Which composer kept writing music after he went deaf? | Beethoven | [link](https://en.wikipedia.org/wiki/Ludwig_van_Beethoven) |
-| 20 | 100 | Which rapper’s real name is Marshall Mathers? | Eminem | [link](https://en.wikipedia.org/wiki/Eminem) |
+| 17 | 25 | Who sang “Tum Hi Ho”? | Arijit Singh | [link](https://en.wikipedia.org/wiki/Tum_Hi_Ho) |
+| 18 | 50 | Who won two Oscars for the music of Slumdog Millionaire? | A. R. Rahman | [link](https://en.wikipedia.org/wiki/A._R._Rahman) |
+| 19 | 75 | Which instrument made Ravi Shankar famous? | The sitar | [link](https://en.wikipedia.org/wiki/Ravi_Shankar) |
+| 20 | 100 | Which composer kept writing music after he went deaf? | Beethoven | [link](https://en.wikipedia.org/wiki/Ludwig_van_Beethoven) |
 
 ## Around the world
 
@@ -64,10 +64,10 @@ All 16 on a board are played. One of them, picked at random, is worth double. Th
 
 | # | Value | Question | Answer | Source |
 |---|---|---|---|---|
-| 25 | 25 | What is the name of the school Harry Potter goes to? | Hogwarts | [link](https://en.wikipedia.org/wiki/Hogwarts) |
-| 26 | 50 | Which cartoon family lives at 742 Evergreen Terrace? | The Simpsons | [link](https://en.wikipedia.org/wiki/The_Simpsons_house) |
-| 27 | 75 | Which 1994 movie says life is like a box of chocolates? | Forrest Gump | [link](https://en.wikipedia.org/wiki/Forrest_Gump) |
-| 28 | 100 | In The Office, which kitchen gadget does Michael Scott burn his foot on? | A George Foreman grill | [link](https://en.wikipedia.org/wiki/The_Injury) |
+| 25 | 25 | Who hosts Kaun Banega Crorepati? | Amitabh Bachchan | [link](https://en.wikipedia.org/wiki/Kaun_Banega_Crorepati) |
+| 26 | 50 | What is the name of the school Harry Potter goes to? | Hogwarts | [link](https://en.wikipedia.org/wiki/Hogwarts) |
+| 27 | 75 | Which comedy show is set in Gokuldham Society? | Taarak Mehta Ka Ooltah Chashmah | [link](https://en.wikipedia.org/wiki/Taarak_Mehta_Ka_Ooltah_Chashmah) |
+| 28 | 100 | Which detective show gave us “Daya, darwaza tod do”? | CID | [link](https://en.wikipedia.org/wiki/CID_(Indian_TV_series)) |
 
 ## Weird science
 

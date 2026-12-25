@@ -89,26 +89,26 @@
       "checked": "2026-12-24"
     },
     {
-      "topic": "Holiday weight",
-      "q": "Average weight Americans gained from Thanksgiving to New Year in an NIH study: higher or lower than 4 pounds?",
-      "line": 4,
-      "value": 0.8,
-      "unit": "pounds",
-      "reveal": "Less than one pound, so have another plate. The catch is that people never lost it again.",
-      "level": 1,
-      "source": "https://www.nichd.nih.gov/newsroom/releases/holidayweightgain",
-      "checked": "2026-12-24"
+      "topic": "Rupee notes",
+      "q": "The number of languages printed on an Indian banknote: higher or lower than 10 languages?",
+      "line": 10,
+      "value": 17,
+      "unit": "languages",
+      "reveal": "17, counting Hindi and English. Most people have never looked.",
+      "level": 2,
+      "source": "https://en.wikipedia.org/wiki/Indian_rupee",
+      "checked": "2026-12-25"
     },
     {
-      "topic": "Speed eating",
-      "q": "The most Brussels sprouts eaten in one minute: higher or lower than 45 sprouts?",
-      "line": 45,
-      "value": 31,
-      "unit": "sprouts",
-      "reveal": "31, by a man in Sweden, one at a time with a cocktail stick. Nobody has mentioned the evening after.",
+      "topic": "Vishy Anand",
+      "q": "Viswanathan Anand’s age when he became India’s first chess grandmaster: higher or lower than 22 years?",
+      "line": 22,
+      "value": 18,
+      "unit": "years",
+      "reveal": "He was 18, in 1988. What were you doing at 18?",
       "level": 2,
-      "source": "https://www.guinnessworldrecords.com/world-records/most-brussels-sprouts-eaten-in-one-minute",
-      "checked": "2026-12-24"
+      "source": "https://en.wikipedia.org/wiki/Viswanathan_Anand",
+      "checked": "2026-12-25"
     },
     {
       "topic": "Peeing",
@@ -133,15 +133,15 @@
       "checked": "2026-12-24"
     },
     {
-      "topic": "Pizza",
-      "q": "The longest pizza ever made, in California in 2017: higher or lower than 10,000 feet?",
-      "line": 10000,
-      "value": 6333,
-      "unit": "feet",
-      "reveal": "Still well over a mile of pizza, and someone probably asked for pineapple.",
+      "topic": "Statue of Unity",
+      "q": "The height of the Statue of Unity in Gujarat: higher or lower than 250 meters?",
+      "line": 250,
+      "value": 182,
+      "unit": "meters",
+      "reveal": "182 meters, and still the tallest statue in the world.",
       "level": 2,
-      "source": "https://www.guinnessworldrecords.com/world-records/longest-pizza",
-      "checked": "2026-12-24"
+      "source": "https://en.wikipedia.org/wiki/Statue_of_Unity",
+      "checked": "2026-12-25"
     },
     {
       "topic": "French kissing",

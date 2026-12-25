@@ -3,30 +3,30 @@
     {
       "categories": [
         {
-          "name": "Movies",
+          "name": "Bollywood",
           "questions": [
             {
-              "q": "In Home Alone, which city is the family flying to when they forget Kevin?",
-              "a": "Paris",
-              "source": "https://en.wikipedia.org/wiki/Home_Alone",
-              "checked": "2026-12-24"
-            },
-            {
-              "q": "Which movie has a giant shark and the line about needing a bigger boat?",
-              "a": "Jaws",
-              "source": "https://en.wikipedia.org/wiki/Jaws_(film)",
+              "q": "Which 1975 movie has the villain Gabbar Singh?",
+              "a": "Sholay",
+              "source": "https://en.wikipedia.org/wiki/Sholay",
               "checked": "2026-12-25"
             },
             {
-              "q": "In which Tarantino movie do John Travolta and Uma Thurman enter a twist contest?",
-              "a": "Pulp Fiction",
-              "source": "https://en.wikipedia.org/wiki/Pulp_Fiction",
+              "q": "In which movie does Shah Rukh Khan coach a women’s hockey team?",
+              "a": "Chak De! India",
+              "source": "https://en.wikipedia.org/wiki/Chak_De!_India",
               "checked": "2026-12-25"
             },
             {
-              "q": "Captain America’s shield is made with which made-up metal?",
-              "a": "Vibranium",
-              "source": "https://en.wikipedia.org/wiki/Captain_America%27s_shield",
+              "q": "In which movie do villagers play cricket so they won’t have to pay a tax?",
+              "a": "Lagaan",
+              "source": "https://en.wikipedia.org/wiki/Lagaan",
+              "checked": "2026-12-25"
+            },
+            {
+              "q": "Which Satyajit Ray movie comes first in the Apu Trilogy?",
+              "a": "Pather Panchali",
+              "source": "https://en.wikipedia.org/wiki/Pather_Panchali",
               "checked": "2026-12-25"
             }
           ]
@@ -41,16 +41,16 @@
               "checked": "2026-12-24"
             },
             {
-              "q": "Feta cheese comes from which country?",
-              "a": "Greece",
-              "source": "https://en.wikipedia.org/wiki/Feta",
+              "q": "Which city made vada pav famous?",
+              "a": "Mumbai",
+              "source": "https://en.wikipedia.org/wiki/Vada_pav",
               "checked": "2026-12-25"
             },
             {
-              "q": "Which berry gives gin its main flavor?",
-              "a": "Juniper",
-              "source": "https://en.wikipedia.org/wiki/Gin",
-              "checked": "2026-12-24"
+              "q": "Dhokla comes from which Indian state?",
+              "a": "Gujarat",
+              "source": "https://en.wikipedia.org/wiki/Dhokla",
+              "checked": "2026-12-25"
             },
             {
               "q": "Which spice, one of the most expensive in the world, comes from a crocus flower?",
@@ -64,9 +64,15 @@
           "name": "Sports and games",
           "questions": [
             {
-              "q": "How many players does a basketball team have on the court?",
-              "a": "Five",
-              "source": "https://en.wikipedia.org/wiki/Basketball",
+              "q": "In which event did Neeraj Chopra win Olympic gold?",
+              "a": "Javelin throw",
+              "source": "https://en.wikipedia.org/wiki/Neeraj_Chopra",
+              "checked": "2026-12-25"
+            },
+            {
+              "q": "Who hit the winning six in the 2011 Cricket World Cup final?",
+              "a": "MS Dhoni",
+              "source": "https://en.wikipedia.org/wiki/2011_Cricket_World_Cup_final",
               "checked": "2026-12-25"
             },
             {
@@ -76,15 +82,9 @@
               "checked": "2026-12-25"
             },
             {
-              "q": "Which team won the first men’s Cricket World Cup, in 1975?",
-              "a": "The West Indies",
-              "source": "https://en.wikipedia.org/wiki/1975_Cricket_World_Cup",
-              "checked": "2026-12-25"
-            },
-            {
-              "q": "The Fosbury Flop is a move in which Olympic event?",
-              "a": "High jump",
-              "source": "https://en.wikipedia.org/wiki/Fosbury_flop",
+              "q": "How many players does a kabaddi team have on the mat?",
+              "a": "Seven",
+              "source": "https://en.wikipedia.org/wiki/Kabaddi",
               "checked": "2026-12-25"
             }
           ]
@@ -126,13 +126,19 @@
           "name": "Name that music",
           "questions": [
             {
-              "q": "Which Swedish group sang “Dancing Queen”?",
-              "a": "ABBA",
-              "source": "https://en.wikipedia.org/wiki/Dancing_Queen",
+              "q": "Who sang “Tum Hi Ho”?",
+              "a": "Arijit Singh",
+              "source": "https://en.wikipedia.org/wiki/Tum_Hi_Ho",
               "checked": "2026-12-25"
             },
             {
-              "q": "Which Indian instrument made Ravi Shankar famous?",
+              "q": "Who won two Oscars for the music of Slumdog Millionaire?",
+              "a": "A. R. Rahman",
+              "source": "https://en.wikipedia.org/wiki/A._R._Rahman",
+              "checked": "2026-12-25"
+            },
+            {
+              "q": "Which instrument made Ravi Shankar famous?",
               "a": "The sitar",
               "source": "https://en.wikipedia.org/wiki/Ravi_Shankar",
               "checked": "2026-12-25"
@@ -141,12 +147,6 @@
               "q": "Which composer kept writing music after he went deaf?",
               "a": "Beethoven",
               "source": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
-              "checked": "2026-12-25"
-            },
-            {
-              "q": "Which rapper’s real name is Marshall Mathers?",
-              "a": "Eminem",
-              "source": "https://en.wikipedia.org/wiki/Eminem",
               "checked": "2026-12-25"
             }
           ]
@@ -184,27 +184,27 @@
           "name": "Screen time",
           "questions": [
             {
+              "q": "Who hosts Kaun Banega Crorepati?",
+              "a": "Amitabh Bachchan",
+              "source": "https://en.wikipedia.org/wiki/Kaun_Banega_Crorepati",
+              "checked": "2026-12-25"
+            },
+            {
               "q": "What is the name of the school Harry Potter goes to?",
               "a": "Hogwarts",
               "source": "https://en.wikipedia.org/wiki/Hogwarts",
               "checked": "2026-12-25"
             },
             {
-              "q": "Which cartoon family lives at 742 Evergreen Terrace?",
-              "a": "The Simpsons",
-              "source": "https://en.wikipedia.org/wiki/The_Simpsons_house",
+              "q": "Which comedy show is set in Gokuldham Society?",
+              "a": "Taarak Mehta Ka Ooltah Chashmah",
+              "source": "https://en.wikipedia.org/wiki/Taarak_Mehta_Ka_Ooltah_Chashmah",
               "checked": "2026-12-25"
             },
             {
-              "q": "Which 1994 movie says life is like a box of chocolates?",
-              "a": "Forrest Gump",
-              "source": "https://en.wikipedia.org/wiki/Forrest_Gump",
-              "checked": "2026-12-25"
-            },
-            {
-              "q": "In The Office, which kitchen gadget does Michael Scott burn his foot on?",
-              "a": "A George Foreman grill",
-              "source": "https://en.wikipedia.org/wiki/The_Injury",
+              "q": "Which detective show gave us “Daya, darwaza tod do”?",
+              "a": "CID",
+              "source": "https://en.wikipedia.org/wiki/CID_(Indian_TV_series)",
               "checked": "2026-12-25"
             }
           ]
