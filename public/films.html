@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><title>Christmas Showdown: explainers</title><link rel="icon" href="/img/icon.svg">
+<link rel="stylesheet" href="/css/base.css"><link rel="stylesheet" href="/css/film.css"><style>body { background: #101c2b; } #film { position: absolute; left: 0; top: 0; width: 1600px; height: 900px; }</style>
+<script src="/js/icons.js"></script><script src="/js/sfx.js"></script><script src="/js/film.js"></script>
+<script src="/films/vodka.js"></script><script src="/films/heist.js"></script><script src="/films/bank.js"></script><script src="/films/price.js"></script><script src="/films/wheel.js"></script><script src="/films/jeopardy.js"></script><script src="/films/pour.js"></script><script src="/films/flip.js"></script><script src="/films/flash.js"></script><script src="/films/higher.js"></script><script src="/films/friends.js"></script><script src="/films/brain.js"></script><script src="/films/snow.js"></script>
+</head>
+<body><div id="film"></div>
+<script>
+  // Draws one explainer for tonight's likely teams. /films.html?id=heist plays it; the video maker calls seek() instead.
+  const app = { teams: [{ id: 1, name: 'Sprouts', color: 'teal', players: [{ name: 'Aditi' }, { name: 'Rithik' }] }, { id: 2, name: 'Turtle Doves', color: 'red', players: [{ name: 'Arpit' }, { name: 'Deepesh' }] }, { id: 3, name: 'Wise Ones', color: 'mustard', players: [{ name: 'Amey' }, { name: 'Omkar' }, { name: 'Aman S.' }] }] };
+  const id = new URLSearchParams(location.search).get('id'); const el = document.getElementById('film');
+  window.seek = (t) => { Film.draw(el, id, app, t, { hold: true }); return true; };
+  window.info = () => ({ length: Film.lengthOf(id, app), scenes: Film.reel(id, app).map((s) => ({ say: Film.plain(typeof s.say === 'function' ? s.say(app) : s.say), seconds: s.seconds })), cues: Film.cues(id, app) });
+  if (!new URLSearchParams(location.search).has('still') && id) { const t0 = performance.now(); (function go() { requestAnimationFrame(go); Film.draw(el, id, app, ((performance.now() - t0) / 1000) % Film.lengthOf(id, app)); })(); }
+</script></body>
+</html>

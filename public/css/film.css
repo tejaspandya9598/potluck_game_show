@@ -1,0 +1,46 @@
+/* The paper theatre. Every move is "both" filled and starts at --d, so any moment of a scene can be drawn on its own. */
+.film { position: absolute; left: 0; top: 0; width: 1600px; height: 900px; overflow: hidden; background: #14202f; } .film svg { position: absolute; inset: 0; width: 1600px; height: 900px; overflow: hidden; } .film svg svg { position: static; overflow: visible; }
+.ff-set, .ff-act { position: absolute; inset: 0; } .ff-act.dim { background: rgba(10,20,32,.62); clip-path: inset(0); } .ff-frame { pointer-events: none; } .ff-grain { position: absolute; inset: 0; background: url(/img/paper.svg); pointer-events: none; }
+.ff-cut { font-family: var(--cut); } .ff-read { font-family: var(--read); } .ff-print { font-family: var(--print); word-spacing: .16em; } .ff-note { font-family: var(--note); }
+.ff-say { position: absolute; left: 90px; right: 90px; bottom: 46px; height: 130px; display: flex; align-items: center; justify-content: center; } .ff-say span { background: var(--snow); color: var(--ink); font: 700 43px/1.2 var(--read); padding: 13px 34px 17px; max-width: 1340px; text-align: center; text-wrap: balance; box-shadow: 0 1px 0 rgba(0,0,0,.35), 6px 10px 12px rgba(4,12,22,.45); } .ff-say b { color: #b8351f; }
+.ff-dots { position: absolute; left: 400px; right: 400px; bottom: 20px; height: 8px; display: flex; gap: 9px; } .ff-dots i { background: rgba(255,255,255,.24); } .ff-dots b { display: block; height: 100%; background: var(--lamp); transform-origin: 0 0; transform: scaleX(0); }
+
+.f-sh1 { filter: drop-shadow(3px 5px 3px rgba(4,12,22,.36)); } .f-sh2 { filter: drop-shadow(6px 11px 8px rgba(4,12,22,.48)); } .f-ptsh { filter: drop-shadow(0 5px 0 rgba(6,14,24,.5)); } .f-out2 text { stroke: #14202f; stroke-width: 13px; stroke-linejoin: round; paint-order: stroke; }
+.film [class^="f-"] { transform-box: view-box; }
+.f-pop { animation: f-pop var(--t,.42s) var(--d) both cubic-bezier(.2,1.7,.4,1); } @keyframes f-pop { from { opacity: 0; transform: scale(.3) rotate(-5deg); } 40% { opacity: 1; } }
+.f-slam { animation: f-slam var(--t,.34s) var(--d) both cubic-bezier(.3,1.5,.5,1); } @keyframes f-slam { from { opacity: 0; transform: scale(2.3); } 50% { opacity: 1; } }
+.f-drop { animation: f-drop var(--t,.6s) var(--d) both cubic-bezier(.3,1.35,.5,1); } @keyframes f-drop { from { transform: translateY(-620px) rotate(-3deg); } }
+.f-rise { animation: f-rise var(--t,.55s) var(--d) both cubic-bezier(.2,1.25,.4,1); } @keyframes f-rise { from { transform: translateY(640px); } }
+.f-inL { animation: f-inL var(--t,.55s) var(--d) both cubic-bezier(.2,1.18,.4,1); } @keyframes f-inL { from { transform: translateX(-1500px); } }
+.f-inR { animation: f-inR var(--t,.55s) var(--d) both cubic-bezier(.2,1.18,.4,1); } @keyframes f-inR { from { transform: translateX(1500px); } }
+.f-fade { animation: f-fade var(--t,.4s) var(--d) both; } @keyframes f-fade { from { opacity: 0; } }
+.f-out { animation: f-out var(--t,.3s) var(--d) both ease-in; } @keyframes f-out { to { opacity: 0; transform: scale(.6); } }
+.f-away { animation: f-away var(--t,.3s) var(--d) both; } @keyframes f-away { to { opacity: 0; } }
+.f-gone { animation: f-step0 .01s var(--d) both; } @keyframes f-step0 { from { opacity: 1; } to { opacity: 0; } } .f-come { animation: f-step1 .01s var(--d) both; } @keyframes f-step1 { from { opacity: 0; } to { opacity: 1; } }
+.f-tick { visibility: hidden; animation: f-tick var(--t) var(--d); } @keyframes f-tick { from, to { visibility: visible; } }
+.f-move { animation: f-move var(--t,1s) var(--d) both var(--e,cubic-bezier(.4,0,.2,1)); } @keyframes f-move { from { transform: translate(var(--x0,0),var(--y0,0)) rotate(var(--r0,0deg)) scale(var(--s0,1)); } to { transform: translate(var(--x1,0),var(--y1,0)) rotate(var(--r1,0deg)) scale(var(--s1,1)); } }
+.f-move2 { animation: f-move var(--t,1s) var(--d) forwards var(--e,cubic-bezier(.4,0,.2,1)); }
+.f-spinin { animation: f-spinin .8s var(--d) both cubic-bezier(.2,1.4,.4,1); } @keyframes f-spinin { from { transform: scale(0) rotate(-220deg); } }
+.f-letter { animation: f-letter .5s var(--d) both cubic-bezier(.2,1.7,.4,1); } @keyframes f-letter { from { opacity: 0; transform: translateY(-190px) rotate(-24deg); } 50% { opacity: 1; } }
+.f-leave { animation: f-leave .32s var(--d) both ease-in; } @keyframes f-leave { to { opacity: 0; transform: translateY(46px); } } .f-leave2 { animation: f-say .4s 0s both cubic-bezier(.2,1.4,.4,1), f-leave3 .28s var(--d) forwards ease-in; } @keyframes f-say { from { opacity: 0; transform: translateY(40px) rotate(-1.5deg); } } @keyframes f-leave3 { to { opacity: 0; transform: translateY(24px); } }
+
+.f-bob { animation: f-bob 1.2s var(--b,0s) infinite alternate ease-in-out; transform-origin: 0 210px; } @keyframes f-bob { from { transform: scaleY(1) rotate(-1.2deg); } to { transform: scaleY(1.025) rotate(1.4deg); } }
+.f-blink { animation: f-blink 3.6s var(--b,0s) infinite; } @keyframes f-blink { 0%, 93%, 100% { transform: none; } 96.500% { transform: scaleY(.08); } }
+.f-talk { transform-origin: 0 22px; animation: f-talk .32s infinite alternate ease-in-out; } @keyframes f-talk { from { transform: scaleY(.25); } to { transform: scaleY(1.15); } }
+.f-hop { animation: f-hop .56s var(--d,0s) infinite alternate cubic-bezier(.3,0,.4,1); } @keyframes f-hop { from { transform: translateY(0); } to { transform: translateY(-34px); } }
+.f-shake { animation: f-shake .16s var(--d,0s) infinite alternate; } @keyframes f-shake { from { transform: translate(-4px,1px) rotate(-1.4deg); } to { transform: translate(4px,-1px) rotate(1.4deg); } }
+.f-jolt { animation: f-jolt .5s var(--d) both; } @keyframes f-jolt { 0%, 100% { transform: none; } 20% { transform: translate(-14px,4px) rotate(-3deg); } 45% { transform: translate(12px,-3px) rotate(2.500deg); } 70% { transform: translate(-6px,2px) rotate(-1deg); } }
+.f-sway { animation: f-sway 1.7s var(--d,0s) infinite alternate ease-in-out; } @keyframes f-sway { from { transform: rotate(-4deg); } to { transform: rotate(4deg); } }
+.f-float { animation: f-float 2.2s var(--d,0s) infinite alternate ease-in-out; } @keyframes f-float { from { transform: translateY(-9px); } to { transform: translateY(9px); } }
+.f-pulse { animation: f-pulse .5s var(--d,0s) infinite alternate ease-in-out; } @keyframes f-pulse { from { transform: scale(1); } to { transform: scale(1.09); } }
+.f-spin { animation: f-spin var(--t,6s) linear infinite; } @keyframes f-spin { to { transform: rotate(360deg); } }
+.f-draw { stroke-dasharray: var(--l); animation: f-draw var(--t,.8s) var(--d) both ease-in-out; } @keyframes f-draw { from { stroke-dashoffset: var(--l); } to { stroke-dashoffset: 0; } }
+.f-cut { animation: f-cut var(--t) var(--d) both linear; } @keyframes f-cut { from { stroke-dashoffset: 0; } to { stroke-dashoffset: var(--l); } }
+.f-bulb { animation: f-bulb 1.8s var(--d) infinite; } @keyframes f-bulb { 0%, 100% { opacity: 1; } 50% { opacity: .42; } }
+.f-snow, .f-flake { fill: #f5f6f3; } .f-flake { animation: f-fall var(--t) var(--d) infinite linear; opacity: .9; } @keyframes f-fall { from { transform: translate(0,0); } to { transform: translate(var(--x),var(--y)); } }
+.f-press { animation: f-press .5s calc(var(--d) - .1s) both; } @keyframes f-press { 0%, 100% { transform: none; } 30%, 60% { transform: translate(5px,6px); } } .f-pressk { animation: f-pressk .14s calc(var(--d) - .06s) both; } @keyframes f-pressk { to { transform: translate(5px,6px); } }
+.f-lit { opacity: 0; animation: f-lit .5s calc(var(--d) - .06s); } @keyframes f-lit { 10%, 70% { opacity: 1; } } .f-litk { animation: f-litk .06s var(--d) both; } @keyframes f-litk { from { opacity: 0; } to { opacity: 1; } }
+.f-mtap { animation: f-mtap 1.3s var(--d) both; } @keyframes f-mtap { 0% { transform: translate(240px,420px) rotate(12deg); } 36% { transform: translate(6px,26px); } 43%, 50% { transform: translate(0,6px) scale(.95); } 60% { transform: translate(8px,34px); } 100% { transform: translate(260px,470px) rotate(14deg); } }
+.f-mhold { animation: f-mhin .55s var(--d) both cubic-bezier(.3,0,.3,1), f-mhout .55s calc(var(--d) + .55s + var(--h)) forwards ease-in; } @keyframes f-mhin { from { transform: translate(240px,420px) rotate(12deg); } to { transform: translate(0,6px) scale(.95); } } @keyframes f-mhout { from { transform: translate(0,6px) scale(.95); } to { transform: translate(260px,470px) rotate(14deg); } }
+.f-flipin { animation: f-flipin .5s var(--d) both ease-out; } @keyframes f-flipin { from { transform: scaleX(0); } } .f-flipout { animation: f-flipout .22s var(--d) both ease-in; } @keyframes f-flipout { to { transform: scaleX(0); } }
+.f-grow { animation: f-grow var(--t,1s) var(--d) both var(--e,linear); } @keyframes f-grow { from { transform: scaleY(0); } } .f-growx { animation: f-growx var(--t,1s) var(--d) both linear; } @keyframes f-growx { from { transform: scaleX(0); } } .f-shrink { animation: f-shrink var(--t,1s) var(--d) both var(--e,linear); } @keyframes f-shrink { to { transform: scaleY(0); } }
