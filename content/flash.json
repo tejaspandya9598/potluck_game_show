@@ -1,0 +1,8 @@
+{
+  "rounds": [
+    { "seconds": 2, "biggest": 6, "minuses": 2 },
+    { "seconds": 1.5, "biggest": 8, "minuses": 3 },
+    { "seconds": 1.1, "biggest": 9, "minuses": 3 }
+  ],
+  "demo": { "rounds": [ { "seconds": 1.8, "biggest": 5, "minuses": 2 } ] }
+}

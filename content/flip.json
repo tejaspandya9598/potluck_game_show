@@ -1,0 +1,11 @@
+{
+  "books": [
+    { "title": "The Joy of Fruitcake", "color": "#7a3a52", "pages": 320, "targets": [184, 193, 207] },
+    { "title": "Socks: A History", "color": "#2f7a78", "pages": 300, "targets": [167, 178, 189] },
+    { "title": "How to Wrap a Bicycle", "color": "#c5452f", "pages": 340, "targets": [196, 211, 222] },
+    { "title": "Elf Safety at Work", "color": "#4c7a3d", "pages": 310, "targets": [173, 186, 198] },
+    { "title": "Turkey: 90 Days of Leftovers", "color": "#b8742a", "pages": 330, "targets": [188, 203, 214] },
+    { "title": "Letters Santa Never Answered", "color": "#3f6f9a", "pages": 350, "targets": [201, 216, 228] }
+  ],
+  "demo": { "books": [ { "title": "My First Book of Snow", "color": "#3f6f9a", "pages": 200, "targets": [100] } ] }
+}

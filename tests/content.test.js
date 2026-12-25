@@ -8,7 +8,7 @@ const path = require('node:path');
 const NAMES = ['bank', 'price', 'wheel', 'higher', 'friends', 'brain', 'snow', 'jeopardy'];
 const all = Object.fromEntries(NAMES.map((n) => [n, JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'content', n + '.json'), 'utf8'))]));
 const { bank, price, wheel, higher, friends, brain, snow, jeopardy } = all;
-const cells = (x) => x.categories.flatMap((c) => c.questions);
+const cells = (x) => x.boards.flatMap((b) => b.categories.flatMap((c) => c.questions));
 const quizzes = { bank: [...bank.questions, ...bank.demo.questions], friends: [...friends.questions, ...friends.demo.questions], jeopardy: [...cells(jeopardy), ...cells(jeopardy.demo)] };
 const items = [...price.closest, ...price.under, ...price.demo.closest, ...price.demo.under];
 const facts = [...higher.facts, ...higher.demo.facts];
@@ -20,14 +20,14 @@ const keys = (x, want) => assert.deepEqual(Object.keys(x).sort(), [...want].sort
 const short = (s, max, what) => assert.ok(typeof s === 'string' && s.trim() && s.length < max, `${what} should be under ${max} characters: ${s}`);
 
 test('every file has the right number of everything', () => {
-  assert.equal(bank.questions.length, 170); assert.equal(bank.demo.questions.length, 14);
+  assert.equal(bank.questions.length, 250); assert.equal(bank.demo.questions.length, 14);
   assert.deepEqual([price.closest.length, price.under.length, price.demo.closest.length + price.demo.under.length], [10, 5, 2]);
   assert.deepEqual([wheel.puzzles.length, wheel.demo.puzzles.length], [10, 2]);
   assert.deepEqual([higher.facts.length, higher.demo.facts.length], [16, 2]);
   assert.deepEqual([friends.questions.length, friends.demo.questions.length], [20, 2]);
   assert.deepEqual([brain.prompts.length, brain.demo.prompts.length], [18, 2]);
   assert.deepEqual([snow.facts.length, snow.demo.facts.length], [10, 1]);
-  assert.equal(jeopardy.categories.length, 4); jeopardy.categories.forEach((c) => assert.equal(c.questions.length, 4, c.name));
+  assert.equal(jeopardy.boards.length, 2); jeopardy.boards.forEach((b) => assert.equal(b.categories.length, 4)); jeopardy.boards.flatMap((b) => b.categories).forEach((c) => assert.equal(c.questions.length, 4, c.name));
 });
 
 test('nothing is empty, untrimmed or left over from a starter file', () => {
@@ -51,7 +51,7 @@ test('every entry has the shape in the game guide', () => {
 });
 
 test('the bank has a fair mix of levels', () => {
-  const n = [1, 2, 3].map((l) => bank.questions.filter((x) => x.level === l).length); [70, 70, 30].forEach((want, i) => assert.ok(Math.abs(n[i] - want) <= 5, `level ${i + 1}: ${n[i]}`));
+  const n = [1, 2, 3].map((l) => bank.questions.filter((x) => x.level === l).length); [103, 103, 44].forEach((want, i) => assert.ok(Math.abs(n[i] - want) <= 5, `level ${i + 1}: ${n[i]}`));
   bank.demo.questions.forEach((x) => assert.equal(x.level, 1, x.q));
 });
 

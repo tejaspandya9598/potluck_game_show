@@ -7,7 +7,7 @@ A game is one folder. You may only create or change files in `games/<your ids>/`
 | File | Runs in | Job |
 |---|---|---|
 | `logic.js` | server | Rules, scoring, and what each screen may see |
-| `screen.js`, `explain.js` | big screen, 1600 by 900 | Drawing, and the animated rules |
+| `screen.js` | big screen, 1600 by 900 | Drawing. Optional `art.js` is loaded before it, for big drawings |
 | `phone.js` | phones, 360 by 640 and up | Controls |
 | `host.js` | iPad, 1024 by 768 | What to say, the answer, buttons |
 | `style.css` | all three | Prefix every rule with `.g-<id>` (`.body.g-<id>` for phones) |
@@ -21,6 +21,9 @@ The core already handles: door, explainer, seating, demo intro, demo, "this one 
 - Every host step needs a way forward with `NEXT`. End with `g.done = true` and `finished(g) => g.done`. The core then shows the points, so don't add your own totals screen.
 - `host(ctx, g, type, p)`, `player(ctx, g, id, type, p)` and `timeUp(ctx, g, key)` may change things. `screen`, `hostView`, `phone`, `scoring` and `secrets` may not: `rand`, `award`, `fx` and `timer.start` throw there. Decide random things in `init` or an action and store them in `g`.
 - Refuse with `ctx.fail('Plain words for the player.')`. Check every payload: phones can send anything. Clean text with `ctx.text(value, max)`; it returns `''` for junk. Never use a payload string as an object key without checking it is a real id.
+- **Rounds are required.** The host can add or remove rounds at any time, and ask for one more from the results. Keep `g.round` (from 1) and `g.rounds`; have `settings.rounds: { label, unit, value, min, max }` where `unit` is one lower-case word such as `'glass'`; write `nextRound(ctx, g)`, which adds 1 to `g.round` and sets up everything for it; start with `round: 0` and call `nextRound` from `init`. When a round ends: `if (g.round < g.rounds) this.nextRound(ctx, g); else g.done = true;`. `mostRounds(ctx, g)` returns the highest total the questions allow, usually `g.round + ctx.left('facts')`. Optional: `roundsChanged(ctx, g)` when a change affects something already set up; `scoresAtEnd: true` if points are awarded once at the end, so that asking for one more takes them back first. Never read `ctx.settings.rounds` after `init`, and never deal all rounds in advance.
+- **Questions come from `ctx.deal(listName, where?)`,** which returns a position in `ctx.content[listName]` and never repeats one in a night. `ctx.left(listName)` says how many are left. Don't shuffle content yourself.
+- **People can be away.** `ctx.playersOf(team)` and `ctx.active` leave them out; use those for turns, averages and "has everyone answered". `ctx.players` is everyone, for names only.
 - Each answer counts once. Decide whether a player may change it, and test that.
 - When everyone has answered, move on or shorten the wait. Never make people watch a clock for nothing.
 - `ctx.timer.start(key, seconds)`, `.clear()`, `.left()` in ms, `.key()`. Moving to a new step should start or clear a clock.
@@ -29,7 +32,6 @@ The core already handles: door, explainer, seating, demo intro, demo, "this one 
 - `ctx.fx(name)`: whoosh, start, end, reveal, right, wrong, lock, tick, time, drum, fanfare, buzz, bank, spin, night, pop, clink.
 - `ctx.hostName` is what everyone must call the host.
 - `settings`: `{ key: { label, value, min, max, step } }`; `value` may be `(ctx) => ...` so it follows the team sizes. Read `ctx.settings.key`.
-- `scoring(ctx)`: 3 to 6 short rows for the last explainer scene, with real numbers. `points` is a number or short text.
 - `secrets(ctx, g)`: what must not leak right now, as `['text', ...]` or `[{ text, except: ['screen', playerId] }]`. The robots check every view against it. Be thorough: roles, the vodka glass, answers, who voted for what.
 - `bot(ctx, g, id)` returns a sensible `{ type, payload }` or `null`. `hostBot(ctx, g)` returns the host's next action. Together they must be able to finish the game and reach every step.
 - Works for 2 to 6 teams, 4 to 18 players, any sizes from 2 up.
@@ -46,7 +48,7 @@ The core already handles: door, explainer, seating, demo intro, demo, "this one 
 
 ## Explainer
 
-`Explain.game(id, [{ say, seconds, art(app) }])`: 3 to 5 scenes, 20 to 28 seconds in all, plus the scoring scene, which is added for you. One idea per scene, `say` under 95 characters. Use `Explain.Puppet` (`person(color, i, { mood })`, `phone(color, inner)`, `btn(label, 'press')`, `card`, `row`, `col`, `points(n, delay)`, `late(html, delay)`) and your own paper art. Show the real phone buttons being used. Use CSS animations, which pause by themselves.
+Already made: `public/films/<id>.js`, approved by the host. Don't change it. Your rules and points must match its words and its scoring rows exactly; say so in your report if they can't. `Film.glass`, `Film.mask` and the other drawing helpers in `public/js/film.js` are loaded on the big screen, so you can reuse its art: `Film.person(color, i, { mood, pose, brow })` is a drawn person about 240 by 320 inside an `<svg>`, and `Puppet.person(color, i, { mood })` is a small ready-made `<svg>`.
 
 ## Phones
 
@@ -59,7 +61,7 @@ The core already handles: door, explainer, seating, demo intro, demo, "this one 
 
 ## iPad
 
-`Host.game(id, { html(view, app, game) })`. Order: what to say, the answer, controls, who has answered. `HK.say(lines)`, `HK.answer(q, a, note)`, `HK.panel(title, html)`, `HK.btn(label, act, payload, cls)` with cls `good red gold line lg`, `HK.people(ids, isIn)` (tapping a name lets the host play for them), `HK.chip(teamId)`, `HK.row(...)`, `HK.muted(text)`, `HK.act`. The big Next button uses `hostView().next` as its label: say what will happen, such as "Show the answer". Tap targets at least 44 px.
+`Host.game(id, { html(view, app, game) })`. Order: what to say, the answer, controls, who has answered. `HK.say(lines)`, `HK.answer(q, a, note)` (the answer is covered until the host holds it), `HK.secret(html)` for anything else guests mustn't see over the host's shoulder, such as roles or the vodka glass, `HK.panel(title, html)`, `HK.btn(label, act, payload, cls)` with cls `good red gold line lg`, `HK.people(ids, isIn)` (tapping a name lets the host play for them), `HK.chip(teamId)`, `HK.row(...)`, `HK.muted(text)`, `HK.act`. The big Next button uses `hostView().next` as its label: say what will happen, such as "Show the answer". Tap targets at least 44 px.
 
 ## Words
 

@@ -36,7 +36,7 @@ function makeCore({ games, order, finale, content }) {
 
   function create({ seed = 1 } = {}) {
     return { v: 1, seed, seq: 0, phase: 'setup', settings: { title: 'Christmas Showdown', hostName: 'Your Royal Fruitcake' }, overrides: {},
-      teams: [], players: [], ledger: [], doors: [], finale: { game: finale, state: 'shut', best: [] }, seating: [], game: null, podium: null, fx: null, stamp: null };
+      teams: [], players: [], ledger: [], used: {}, slipped: [], doors: [], finale: { game: finale, state: 'shut', best: [] }, seating: [], game: null, podium: null, fx: null, stamp: null };
   }
 
   // ---------- what a game can see and do ----------
@@ -44,12 +44,18 @@ function makeCore({ games, order, finale, content }) {
     const G = show.game; const mod = modOf(G.id); const demo = G.stage === 'demo'; const sc = scores(show); const all = content[G.id] || {};
     const only = (fn) => (live ? fn : () => { throw new Error('A view tried to change the show (' + G.id + ')'); });
     const players = G.roster.map((id) => show.players.find((p) => p.id === id)).filter(Boolean);
+    const here = players.filter((p) => !p.away); const present = (id) => { const all = players.filter((p) => p.team === Number(id)); const on = all.filter((p) => !p.away); return on.length ? on : all; };
+    if (live) { if (demo) G.demoUsed = G.demoUsed || {}; else { show.used = show.used || {}; show.used[G.id] = show.used[G.id] || {}; } }
+    const store = (demo ? G.demoUsed : (show.used || {})[G.id]) || {};
     const teams = show.teams.filter((t) => players.some((p) => p.team === t.id)).map((t) => ({ id: t.id, name: t.name, color: t.color, score: sc[t.id] }));
     const ctx = {
-      now, demo, fair, text, fail: refuse, players, teams, content: demo && all.demo ? { ...all, ...all.demo } : all, hostName: show.settings.hostName,
-      team: (id) => teams.find((t) => t.id === Number(id)), playersOf: (id) => players.filter((p) => p.team === Number(id)),
+      now, demo, fair, text, fail: refuse, players, active: here.length ? here : players, teams, content: demo && all.demo ? { ...all, ...all.demo } : all, hostName: show.settings.hostName,
+      team: (id) => teams.find((t) => t.id === Number(id)), playersOf: present, // whoever is away is left out of turns and averages
       player: (id) => players.find((p) => p.id === id), teamOf: (id) => (players.find((p) => p.id === id) || {}).team,
       rand: only(() => random(show)), pick: only((list) => list[Math.floor(random(show) * list.length)]), shuffle: only((list) => shuffled(show, list)),
+      // Takes a question from a content list, as its position there. Nothing comes up twice in a night until the list runs dry.
+      deal: only((name, where = () => true) => { const list = ctx.content[name] || []; if (!list.length) refuse('This game has no questions. Leave it and pick another door.'); let used = store[name] || []; if (used.length >= list.length) used = []; const free = list.map((_, i) => i).filter((i) => !used.includes(i)); const best = free.filter((i) => where(list[i], i)); const from = best.length ? best : free; const i = from[Math.floor(random(show) * from.length)]; store[name] = [...used, i]; return i; }),
+      left: (name) => (ctx.content[name] || []).length - ((store[name] || []).length),
       fx: only((name) => fx(show, name)),
       timer: {
         start: only((key, secs) => { G.timer = { key, secs, endsAt: now + secs * 1000, paused: false, left: null }; }),
@@ -86,7 +92,7 @@ function makeCore({ games, order, finale, content }) {
   function settle(show, now) { // after anything that happens inside a game
     const G = show.game; if (G && (G.stage === 'demo' || G.stage === 'play') && modOf(G.id).finished(G.g)) enter(show, following(G, G.stage), now);
   }
-  const gained = (show, id) => { const s = {}; show.teams.forEach((t) => { s[t.id] = 0; }); show.ledger.forEach((e) => { if (e.game === id && e.team in s) s[e.team] += e.delta; }); return s; };
+  const gained = (show, id) => { const s = {}; show.teams.forEach((t) => { s[t.id] = 0; }); const from = show.game ? show.game.since : -1; show.ledger.forEach((e) => { if (e.game === id && e.id > from && e.team in s) s[e.team] += e.delta; }); return s; };
 
   function openGame(show, id, now) {
     const mod = modOf(id); const n = show.players.length;
@@ -94,7 +100,7 @@ function makeCore({ games, order, finale, content }) {
     const small = show.teams.find((t) => members(show, t.id).length < 2); if (small) refuse(small.name + ' needs at least 2 players.');
     if (n < mod.minPlayers) refuse(mod.name + ' needs at least ' + mod.minPlayers + ' players.');
     reseat(show);
-    show.game = { id, stage: 'door', at: now, roster: show.players.map((p) => p.id), g: null, timer: null, demoScore: {}, explain: null }; show.phase = 'game';
+    show.game = { id, stage: 'door', at: now, roster: show.players.map((p) => p.id), g: null, timer: null, demoScore: {}, explain: null, since: show.seq }; show.phase = 'game'; show.slipped = [];
     enter(show, 'door', now);
   }
   function reseat(show) {
@@ -104,7 +110,15 @@ function makeCore({ games, order, finale, content }) {
   function closeGame(show) {
     const G = show.game; const got = gained(show, G.id); const top = Math.max(...Object.values(got)); const best = top > 0 ? Object.keys(got).filter((t) => got[t] === top).map(Number) : [];
     const d = G.id === finale ? show.finale : show.doors.find((x) => x.game === G.id); d.state = 'done'; d.best = best;
-    show.game = null; show.phase = 'street';
+    show.game = null; show.phase = 'street'; show.slipped = [];
+  }
+
+  // ---------- rounds: every game can be made longer or shorter, even while it runs ----------
+  // A game keeps g.round (from 1) and g.rounds, has settings.rounds, and nextRound(ctx, g) starts the next one. mostRounds(ctx, g) says how far its questions go.
+  function roundsOf(show, now, live) {
+    const G = show.game; if (!G) return null; const mod = modOf(G.id); const d = (mod.settings || {}).rounds; if (!d || G.stage === 'demo') return null; const ctx = context(show, now, !!live);
+    const g = (G.stage === 'play' || G.stage === 'results') && G.g; const most = Math.min(d.max, g && mod.mostRounds ? mod.mostRounds(ctx, g) : d.max);
+    return { now: g ? g.round : 0, total: g ? (G.stage === 'results' ? g.round : g.rounds) : ctx.settings.rounds, min: g ? Math.max(d.min, g.round) : d.min, max: Math.max(most, g ? g.round : d.min), unit: d.unit || 'round', over: G.stage === 'results' };
   }
 
   // ---------- the host ----------
@@ -114,9 +128,12 @@ function makeCore({ games, order, finale, content }) {
     if (show.players.some((p) => p.id !== self && p.name.toLowerCase() === s.toLowerCase())) refuse('There is already someone called ' + s + '.');
     return s;
   }
-  function addPlayer(show, name, team) {
+  // Two people who don't drink never share a team while there are enough teams to keep them apart.
+  const clash = (show, team, dry) => dry && members(show, team).some((p) => p.noVodka) && show.players.filter((p) => p.noVodka).length < show.teams.length;
+  const apart = (show, team, dry, name) => { if (clash(show, team, dry)) refuse(name + ' and ' + members(show, team).find((p) => p.noVodka).name + ' can’t share a team, because neither of them drinks.'); };
+  function addPlayer(show, name, team, dry = false) {
     if (show.players.length >= MAX_PLAYERS) refuse('The show holds up to ' + MAX_PLAYERS + ' players.');
-    show.seq += 1; show.players.push({ id: 'p' + show.seq, name: cleanName(show, name), team, noVodka: false });
+    show.seq += 1; show.players.push({ id: 'p' + show.seq, name: cleanName(show, name), team, noVodka: !!dry, away: false });
   }
   function addTeam(show, name) {
     if (show.teams.length >= MAX_TEAMS) refuse('The show holds up to ' + MAX_TEAMS + ' teams.');
@@ -125,19 +142,22 @@ function makeCore({ games, order, finale, content }) {
   }
   const HOST = {
     SPLIT(show, p) {
-      if (show.phase !== 'setup') refuse('Teams can be split again only before the show starts.');
-      const names = (Array.isArray(p.names) ? p.names : []).map((n) => text(n, 16)).filter(Boolean); const count = Number(p.teams);
+      if (show.phase !== 'setup') refuse('Teams can be split again only before the show starts.'); const count = Number(p.teams);
+      const people = (Array.isArray(p.names) ? p.names : []).map((x) => ({ name: text(x && typeof x === 'object' ? x.name : x, 16), dry: !!x && typeof x === 'object' && x.drinks === false })).filter((x) => x.name);
       if (!(count >= 2 && count <= MAX_TEAMS)) refuse('Choose 2 to ' + MAX_TEAMS + ' teams.');
-      if (names.length < count * 2) refuse('Every team needs at least 2 players.');
-      const keep = show.teams.map((t) => t.name); show.teams = []; show.players = [];
-      for (let i = 0; i < count; i++) addTeam(show, keep[i]);
-      fair.split(names, count).forEach((group, i) => group.forEach((n) => addPlayer(show, n, show.teams[i].id)));
+      if (people.length < count * 2) refuse('Every team needs at least 2 players.');
+      const keep = show.teams.map((t) => t.name); show.teams = []; show.players = []; for (let i = 0; i < count; i++) addTeam(show, keep[i]);
+      const drawn = p.shuffle === false ? people : shuffled(show, people); const groups = fair.spreadOut(drawn.filter((x) => x.dry), drawn.filter((x) => !x.dry), count);
+      groups.forEach((group, i) => group.forEach((x) => addPlayer(show, x.name, show.teams[i].id, x.dry)));
     },
-    PLAYER_ADD(show, p) { const team = p.team ? teamOf(show, p.team).id : show.teams.slice().sort((a, b) => members(show, a.id).length - members(show, b.id).length)[0]?.id; if (!team) refuse('Make the teams first.'); addPlayer(show, p.name, team); },
-    PLAYER_MOVE(show, p) { between(show); playerOf(show, p.player).team = teamOf(show, p.team).id; },
+    PLAYER_ADD(show, p) {
+      if (typeof p.drinks !== 'boolean') refuse('Say whether they drink alcohol first.'); const dry = !p.drinks; const free = show.teams.filter((t) => !clash(show, t.id, dry));
+      const team = p.team ? teamOf(show, p.team).id : (free.length ? free : show.teams).slice().sort((a, b) => members(show, a.id).length - members(show, b.id).length)[0]?.id; if (!team) refuse('Make the teams first.'); apart(show, team, dry, p.name); addPlayer(show, p.name, team, dry);
+    },
+    PLAYER_MOVE(show, p) { between(show); const who = playerOf(show, p.player); const to = teamOf(show, p.team).id; if (to !== who.team) apart(show, to, who.noVodka, who.name); who.team = to; },
     PLAYER_REMOVE(show, p) { between(show); playerOf(show, p.player); show.players = show.players.filter((x) => x.id !== p.player); },
     PLAYER_RENAME(show, p) { playerOf(show, p.player).name = cleanName(show, p.name, p.player); },
-    PLAYER_VODKA(show, p) { between(show); playerOf(show, p.player).noVodka = !!p.no; },
+    PLAYER_VODKA(show, p) { between(show); const who = playerOf(show, p.player); if (p.no && !who.noVodka) apart(show, who.team, true, who.name); who.noVodka = !!p.no; },
     TEAM_ADD(show, p) { between(show); addTeam(show, p.name); },
     TEAM_REMOVE(show, p) { between(show); const t = teamOf(show, p.team); if (members(show, t.id).length) refuse('Move its players first.'); show.teams = show.teams.filter((x) => x !== t); show.ledger = show.ledger.filter((e) => e.team !== t.id); },
     TEAM_RENAME(show, p) { const t = teamOf(show, p.team); const n = text(p.name, 18); if (!n) refuse('Type a team name.'); if (show.teams.some((x) => x !== t && x.name.toLowerCase() === n.toLowerCase())) refuse('Another team has that name.'); t.name = n; },
@@ -149,12 +169,23 @@ function makeCore({ games, order, finale, content }) {
       if (!Number.isFinite(v) || v < d.min || v > d.max) refuse(d.label + ' can be ' + d.min + ' to ' + d.max + '.');
       (show.overrides[p.game] = show.overrides[p.game] || {})[p.key] = v;
     },
+    ROUNDS(show, p, now) {
+      const r = roundsOf(show, now, true) || refuse('No game to change.'); const G = show.game; const mod = modOf(G.id); const to = Number(p.to);
+      if (r.over) refuse('That game has finished. Tap “One more round” instead.'); if (!Number.isInteger(to) || to < r.min || to > r.max) refuse(to > r.max ? 'That’s all this game has questions for.' : 'That round is already being played.');
+      if (G.stage === 'play') { G.g.rounds = to; if (mod.roundsChanged) mod.roundsChanged(context(show, now, true), G.g); } else (show.overrides[G.id] = show.overrides[G.id] || {}).rounds = to;
+    },
+    MORE(show, p, now) {
+      const r = roundsOf(show, now, true); if (!r || !r.over) refuse('You can add a round when the game has finished, or with + while it runs.'); if (r.total + 1 > r.max) refuse('That’s all this game has questions for.');
+      const G = show.game; const mod = modOf(G.id); if (mod.scoresAtEnd) show.ledger = show.ledger.filter((e) => !(e.game === G.id && e.id > G.since));
+      G.stage = 'play'; G.at = now; G.timer = null; G.roster = show.players.map((x) => x.id); G.g.rounds = G.g.round + 1; G.g.done = false; const ctx = context(show, now, true); if (mod.roundsChanged) mod.roundsChanged(ctx, G.g); mod.nextRound(ctx, G.g); fx(show, 'start');
+    },
+    PLAYER_AWAY(show, p) { const who = playerOf(show, p.player); who.away = !!p.away; if (who.away && members(show, who.team).every((x) => x.away)) refuse('Somebody from ' + teamOf(show, who.team).name + ' has to stay.'); },
     START(show) {
       if (show.phase !== 'setup') refuse('The show has already started.'); if (show.teams.length < 2) refuse('Make the teams first.');
       const small = show.teams.find((t) => members(show, t.id).length < 2); if (small) refuse(small.name + ' needs at least 2 players.');
       show.doors = shuffled(show, order).map((game, i) => ({ n: i + 1, game, state: 'shut', best: [] })); reseat(show); show.phase = 'street'; fx(show, 'fanfare');
     },
-    OPEN_DOOR(show, p, now) { if (show.phase !== 'street') refuse('Finish this first.'); const d = show.doors.find((x) => x.n === Number(p.n)) || refuse('Pick a door.'); if (d.state === 'done') refuse('That game has already been played.'); openGame(show, d.game, now); },
+    OPEN_DOOR(show, p, now) { if (show.phase !== 'street') refuse('Finish this first.'); const d = show.doors.find((x) => x.n === Number(p.n)) || refuse('Pick a door.'); if (d.state === 'done' && !p.again) refuse('That game has already been played.'); openGame(show, d.game, now); if (d.state === 'done') enter(show, modOf(d.game).silent ? 'seating' : 'ready', now); },
     OPEN_FINALE(show, p, now) { if (show.phase !== 'street') refuse('Finish this first.'); if (show.finale.state === 'done') refuse('The finale has already been played.'); openGame(show, finale, now); },
     NEXT(show, p, now) {
       if (show.phase === 'podium') { if (show.podium.shown >= show.teams.length) refuse('That’s the end of the show.'); show.podium.shown += 1; fx(show, show.podium.shown === show.teams.length ? 'fanfare' : 'drum'); return; }
@@ -184,13 +215,14 @@ function makeCore({ games, order, finale, content }) {
       if (p.announce !== false) { show.stamp = { n: show.seq, kind: 'points', who: null, team: t.id, delta, reason }; fx(show, delta > 0 ? 'right' : 'wrong'); }
     },
     SLIP(show, p, now) {
-      const who = playerOf(show, p.player); const t = teamOf(show, who.team); const talk = p.kind === 'talk'; const delta = fair.slip(members(show, t.id).length);
-      show.seq += 1; show.ledger.push({ id: show.seq, team: t.id, delta, reason: (talk ? 'Talking: ' : 'Wrong name: ') + who.name, game: null, at: now });
-      show.stamp = { n: show.seq, kind: talk ? 'talk' : 'name', who: who.name, team: t.id, delta }; fx(show, 'slip');
+      const who = playerOf(show, p.player); const t = teamOf(show, who.team); const kind = ['talk', 'left', 'role'].includes(p.kind) ? p.kind : 'name'; const delta = kind === 'role' ? -50 : fair.slip(members(show, t.id).length);
+      if (kind === 'name') { if ((show.slipped || []).includes(who.id)) refuse(who.name + ' has already been charged for your name this game.'); show.slipped = [...(show.slipped || []), who.id]; }
+      show.seq += 1; show.ledger.push({ id: show.seq, team: t.id, delta, reason: { talk: 'Talking: ', left: 'Left the game screen: ', role: 'Showed their role: ', name: 'Wrong name: ' }[kind] + who.name, game: null, at: now });
+      show.stamp = { n: show.seq, kind, who: who.name, team: t.id, delta }; fx(show, 'slip');
     },
     ANSWER_FOR(show, p, now) { return player(show, p.player, p.type, p.payload || {}, now, true); },
     LEAVE_GAME(show) {
-      const G = show.game || refuse('No game is open.'); show.ledger = show.ledger.filter((e) => e.game !== G.id); show.game = null; show.phase = 'street';
+      const G = show.game || refuse('No game is open.'); show.ledger = show.ledger.filter((e) => !(e.game === G.id && e.id > G.since)); show.game = null; show.phase = 'street';
     },
     PODIUM(show) { if (show.phase !== 'street') refuse('Finish this first.'); show.podium = { shown: 0 }; show.phase = 'podium'; fx(show, 'drum'); },
     BACK_TO_STREET(show) { if (show.phase !== 'podium') refuse('Nothing to go back from.'); show.podium = null; show.phase = 'street'; },
@@ -231,7 +263,7 @@ function makeCore({ games, order, finale, content }) {
     const out = { phase: show.phase, title: show.settings.title, hostName: show.settings.hostName, teams, fx: show.fx, stamp: show.stamp, game: null };
     if (G) {
       const mod = modOf(G.id); const ctx = context(show, now, false);
-      out.game = { id: G.id, name: mod.name, silent: mod.silent, size: mod.size, stage: G.stage, at: G.at, timer: clock(G), explain: G.explain, scoring: mod.scoring(ctx), demoScore: G.demoScore };
+      out.game = { id: G.id, name: mod.name, silent: mod.silent, size: mod.size, stage: G.stage, at: G.at, timer: clock(G), explain: G.explain, demoScore: G.demoScore, rounds: roundsOf(show, now) };
     }
     return out;
   }

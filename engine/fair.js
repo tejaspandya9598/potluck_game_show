@@ -12,6 +12,13 @@ function split(names, teamCount) {
   return out;
 }
 
+// Teams of the most even sizes, with people who don't drink one to a team (biggest teams first) for as long as that's possible.
+function spreadOut(dry, others, teamCount) {
+  const total = dry.length + others.length; const sizes = Array.from({ length: teamCount }, (_, t) => Math.floor(total / teamCount) + (t < total % teamCount ? 1 : 0)); const out = sizes.map(() => []);
+  let t = 0; dry.forEach((p) => { let tries = 0; while (out[t % teamCount].length >= sizes[t % teamCount] && tries++ < teamCount) t += 1; out[t % teamCount].push(p); t += 1; });
+  const rest = others.slice(); out.forEach((team, i) => { while (team.length < sizes[i]) team.push(rest.shift()); }); return out;
+}
+
 // People sitting between the two closest teammates in a row.
 function peopleBetween(order, players) {
   const team = Object.fromEntries(players.map((p) => [p.id, p.team])); const last = {}; let gap = Infinity;
@@ -71,4 +78,4 @@ function spread(ctx, errorsByTeam, top) {
 const lastFirst = (ctx) => ctx.teams.slice().sort((a, b) => a.score - b.score || a.id - b.id).map((t) => t.id);
 const slip = (teamSize) => -round5(50 / teamSize);
 
-module.exports = { round5, average, split, seating, peopleBetween, smallest, upNext, sameNumberUp, pairShare, spread, lastFirst, slip };
+module.exports = { round5, average, split, spreadOut, seating, peopleBetween, smallest, upNext, sameNumberUp, pairShare, spread, lastFirst, slip };

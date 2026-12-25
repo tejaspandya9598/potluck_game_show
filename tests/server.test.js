@@ -20,16 +20,18 @@ async function start(t, dir = fs.mkdtempSync(path.join(os.tmpdir(), 'xmas-'))) {
   return { app, base, dir, post, listen, host, stop };
 }
 const names = (n) => Array.from({ length: n }, (_, i) => 'P' + (i + 1));
-async function playing(s, n = 7, teams = 3) { await s.host('SPLIT', { names: names(n), teams }); await s.host('START'); await s.host('OPEN_DOOR', { n: 1 }); while (s.app.store.show.game.stage !== 'play') await s.host('NEXT'); return s.app.store.show.players; }
+async function playing(s, n = 7, teams = 3) { await s.host('SPLIT', { names: names(n), teams, shuffle: false }); await s.host('START'); await s.host('OPEN_DOOR', { n: 1 }); while (s.app.store.show.game.stage !== 'play') await s.host('NEXT'); return s.app.store.show.players; }
 
 test('joining, coming back, and a name that is already taken', async (t) => {
-  const s = await start(t); await s.host('SPLIT', { names: names(7), teams: 3 }); const id = s.app.store.show.players[0].id;
+  const s = await start(t); await s.host('SPLIT', { names: names(7), teams: 3, shuffle: false }); const id = s.app.store.show.players[0].id;
   const a = await s.post('/api/join', { player: id }); assert.equal(a.status, 200); assert.ok(a.token);
   const phone = await s.listen('role=play&token=' + a.token); assert.equal(phone.last.me.name, 'P1');
-  const b = await s.post('/api/join', { player: id }); assert.equal(b.status, 409); assert.match(b.error, /already/);
-  phone.close(); await wait(60); const c = await s.post('/api/join', { player: id }); assert.equal(c.status, 200, 'a disconnected name can be taken over');
+  const b = await s.post('/api/join', { player: id }); assert.equal(b.asking, 'P1'); const asker = await s.listen('role=play&token=' + b.token); assert.equal(asker.last.me, null); assert.equal(asker.last.asking, 'P1');
+  assert.equal((await s.host('LET_IN', { token: b.token, yes: false })).status, 200); await asker.until((v) => !v.asking, 'turned away'); assert.equal(phone.last.me.name, 'P1');
+  phone.close(); await wait(60); const c = await s.post('/api/join', { player: id }); assert.ok(!c.asking, 'before the show starts, a phone that left can be replaced'); const live = await s.listen('role=play&token=' + c.token); assert.equal(live.last.me.name, 'P1');
   const old = await s.listen('role=play&token=' + a.token); assert.equal(old.last.me, null, 'the first phone is signed out'); old.close();
-  const live = await s.listen('role=play&token=' + c.token); await s.host('RELEASE', { player: id }); await live.until((v) => v.me === null, 'released by the host');
+  await s.host('START'); live.close(); await wait(60); const d = await s.post('/api/join', { player: id }); assert.equal(d.asking, 'P1', 'once the show is on, even a sleeping phone keeps its name'); const next = await s.listen('role=play&token=' + d.token); const ipad = await s.listen('role=host&pin=2512'); assert.deepEqual(ipad.last.asks.map((x) => x.player), [id]);
+  await s.host('LET_IN', { token: d.token, yes: true }); await next.until((v) => v.me && v.me.name === 'P1', 'let in by the host'); await s.host('RELEASE', { player: id }); await next.until((v) => v.me === null, 'released by the host');
   assert.equal((await s.post('/api/join', { player: 'nobody' })).status, 400);
 });
 
@@ -81,4 +83,14 @@ test('nonsense requests get an answer and change nothing', async (t) => {
   const s = await start(t); assert.equal((await s.post('/api/host', null, '{bad')).status, 400); assert.equal((await s.post('/api/play', null, 'null')).status, 401); assert.equal((await s.post('/api/play', { token: 'x', type: 'ANSWER' })).status, 401);
   assert.equal((await s.post('/api/host', { pin: '2512', type: '__proto__' })).status, 400); assert.equal((await s.post('/api/nope', {})).status, 404);
   const big = await fetch(s.base + '/api/play', { method: 'POST', body: 'x'.repeat(300_000) }).then((r) => r.status, () => 'closed'); assert.ok([413, 'closed'].includes(big)); assert.equal(s.app.store.show.phase, 'setup');
+});
+
+test('the host sees who left the game screen while a clock was running', async (t) => {
+  const s = await start(t); const [p, q] = await playing(s); const { token } = await s.post('/api/join', { player: p.id }); const ipad = await s.listen('role=host&pin=2512');
+  await s.post('/api/seen', { token, hidden: true }); await ipad.until((v) => v.leaves.length === 1 && v.leaves[0].now, 'left'); assert.equal(ipad.last.leaves[0].player, p.id); await s.post('/api/seen', { token, hidden: false }); const v = await ipad.until((x) => !x.leaves[0].now, 'back'); assert.ok(v.leaves[0].ms >= 0);
+  await s.host('CLEAR_LEFT', { id: v.leaves[0].id }); await ipad.until((x) => !x.leaves.length, 'cleared'); while (s.app.store.show.game) await s.host('NEXT'); await s.post('/api/seen', { token, hidden: true }); await wait(60); assert.equal(ipad.last.leaves.length, 0, 'nothing to report between games'); assert.ok(q);
+});
+
+test('music is sent in pieces when the browser asks for them', async (t) => {
+  const s = await start(t); const r = await fetch(s.base + '/music/heist.m4a', { headers: { Range: 'bytes=100-199' } }); assert.equal(r.status, 206); assert.equal((await r.arrayBuffer()).byteLength, 100); assert.match(r.headers.get('content-range'), /^bytes 100-199\//); assert.equal(r.headers.get('content-type'), 'audio/mp4');
 });

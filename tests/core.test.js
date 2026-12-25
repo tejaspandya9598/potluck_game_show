@@ -19,7 +19,7 @@ function show(sizes = [2, 2, 3]) {
   s.scores = () => core.views.screen(s.show, T).teams.map((t) => t.score);
   s.answer = (id, value, at = T) => s.player(id, 'ANSWER', { value }, at);
   const names = Array.from({ length: sizes.reduce((a, b) => a + b) }, (_, i) => 'Player ' + (i + 1));
-  s.do('SPLIT', { names, teams: sizes.length });
+  s.do('SPLIT', { names, teams: sizes.length, shuffle: false });
   let k = 0; sizes.forEach((n, t) => { for (let i = 0; i < n; i++, k++) s.do('PLAYER_MOVE', { player: s.show.players[k].id, team: t + 1 }); });
   s.do('START'); return s;
 }
@@ -92,7 +92,7 @@ test('odd text is cleaned, limited or politely refused', () => {
 test('players can move, join and leave between games, and scores stay with the team', () => {
   const s = toPlay(show()); const p = s.teamPlayers(3)[0]; s.teamPlayers(1).forEach((x) => s.answer(x, 'yes'));
   assert.throws(() => s.do('PLAYER_MOVE', { player: p, team: 1 }), /between games/);
-  s.do('PLAYER_ADD', { name: 'Late', team: 2 }); const late = s.show.players.at(-1).id;
+  s.do('PLAYER_ADD', { name: 'Late', team: 2, drinks: true }); const late = s.show.players.at(-1).id;
   assert.throws(() => s.answer(late, 'yes'), /next game/); assert.equal(core.views.player(s.show, late, T).waiting, true);
   while (s.show.game) s.do('NEXT');
   s.do('PLAYER_MOVE', { player: p, team: 1 }); assert.deepEqual(s.scores(), [1050, 1000, 1000]);
@@ -100,8 +100,8 @@ test('players can move, join and leave between games, and scores stay with the t
 });
 
 test('names are unique, limited and never empty', () => {
-  const s = show(); assert.throws(() => s.do('PLAYER_ADD', { name: ' player 1 ' }), /already/); assert.throws(() => s.do('PLAYER_ADD', { name: ' ' }), /name/);
-  for (let i = 0; i < 11; i++) s.do('PLAYER_ADD', { name: 'N' + i }); assert.throws(() => s.do('PLAYER_ADD', { name: 'One too many' }), /18/);
+  const s = show(); assert.throws(() => s.do('PLAYER_ADD', { name: ' player 1 ', drinks: true }), /already/); assert.throws(() => s.do('PLAYER_ADD', { name: ' ', drinks: true }), /name/);
+  for (let i = 0; i < 11; i++) s.do('PLAYER_ADD', { name: 'N' + i, drinks: true }); assert.throws(() => s.do('PLAYER_ADD', { name: 'One too many', drinks: true }), /18/);
 });
 
 test('a team of one cannot start a game', () => { const s = show(); s.do('PLAYER_REMOVE', { player: s.teamPlayers(1)[0] }); assert.throws(() => s.do('OPEN_DOOR', { n: 1 }), /at least 2/); });

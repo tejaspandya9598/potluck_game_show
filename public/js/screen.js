@@ -26,10 +26,10 @@
     const all = s.teams.flatMap((t) => t.players.map((p) => ({ ...p, color: t.color }))); const inn = all.filter((p) => s.online[p.id]).length;
     return `<div class="lobby"><div class="join"><div class="qr">${s.join ? qr(s.join) : ''}</div><div><h2>Scan to join</h2><p>${esc(s.join.replace('http://', ''))}</p><small>Same Wi-Fi as the laptop</small></div></div>${all.length ? `<div class="names"><h3>${inn === all.length ? 'Everyone’s here' : inn + ' of ' + all.length + ' here'}</h3>${UI.people(all.map((p) => ({ ...p, on: s.online[p.id] })))}</div>` : ''}</div>`;
   }
-  function seats(s) { return `<div class="seats"><h2>Take your seats</h2><p>In a row or an arc, facing this screen. No talking until the game ends.</p><div class="row n${s.seating.length > 9 ? 'x' : s.seating.length}">${s.seating.map((p, i) => { const t = app.team(p.team); return `<div class="seat t-${t.color}" data-k="${p.id}" style="--i:${i}"><i>${i + 1}</i>${window.Explain.Puppet.person(t.color, i)}<span data-fit>${esc(p.name)}</span></div>`; }).join('')}</div></div>`; }
+  function seats(s) { return `<div class="seats"><h2>Take your seats</h2><p>In a row or an arc, facing this screen. No talking until the game ends.</p><div class="row n${s.seating.length > 9 ? 'x' : s.seating.length}">${s.seating.map((p, i) => { const t = app.team(p.team); return `<div class="seat t-${t.color}" data-k="${p.id}" style="--i:${i}"><i>${i + 1}</i>${window.Puppet.person(t.color, i)}<span data-fit>${esc(p.name)}</span></div>`; }).join('')}</div></div>`; }
   function sums(title, sub, got) { const rows = S.teams.map((t) => ({ t, n: got[t.id] || 0 })).sort((a, b) => b.n - a.n); const top = Math.max(1, ...rows.map((r) => Math.abs(r.n))); return `<div class="sums"><h2>${esc(title)}</h2>${sub ? `<p>${esc(sub)}</p>` : ''}${rows.map((r, i) => `<div class="sum t-${r.t.color}" data-k="s${r.t.id}" style="--i:${i};--w:${(Math.abs(r.n) / top) * 100}%"><span data-fit>${esc(r.t.name)}</span><div class="bar ${r.n < 0 ? 'neg' : ''}"><i></i></div>${UI.points(r.n)}</div>`).join('')}</div>`; }
   function winners(s) { const w = s.podium.shown.filter((p) => p.place === 1).map((p) => app.team(p.team).name); return w.length > 1 ? list(w) + ' tie for first!' : w[0] + ' win the Christmas Showdown!'; }
-  function step(p, n) { const t = app.team(p.team); return `<div class="stp t-${t.color} ${p.place === 1 ? 'first' : ''}" data-k="p${t.id}" style="--h:${26 + ((n - p.place + 1) / n) * 46}%;order:${n - p.order}"><div class="who">${t.players.map((x, i) => window.Explain.Puppet.person(t.color, i)).join('')}</div><div class="blk"><b>${p.place}</b><span data-fit>${esc(t.name)}</span><em>${p.score.toLocaleString('en-US')}</em></div></div>`; }
+  function step(p, n) { const t = app.team(p.team); return `<div class="stp t-${t.color} ${p.place === 1 ? 'first' : ''}" data-k="p${t.id}" style="--h:${26 + ((n - p.place + 1) / n) * 46}%;order:${n - p.order}"><div class="who">${t.players.map((x, i) => window.Puppet.person(t.color, i)).join('')}</div><div class="blk"><b>${p.place}</b><span data-fit>${esc(t.name)}</span><em>${p.score.toLocaleString('en-US')}</em></div></div>`; }
   const podiumView = (s) => { const { shown, total } = s.podium; const done = shown.length === total; return `<div class="podium"><h2>${esc(!shown.length ? 'The final scores' : done ? winners(s) : 'And then…')}</h2><div class="steps n${total}">${shown.map((p) => step(p, total)).join('')}</div>${done ? '<div class="confetti" data-keep data-k="cf"></div>' : ''}</div>`; };
 
   function middle(s) {
@@ -62,7 +62,7 @@
   }
   function stamp(s) {
     const p = s.stamp; if (!p) { stampSeen = stampSeen ?? 0; return; } if (stampSeen === null) { stampSeen = p.n; return; } if (p.n <= stampSeen) return; stampSeen = p.n; const t = app.team(p.team);
-    const head = p.kind === 'name' ? 'Wrong name!' : p.kind === 'talk' ? 'No talking!' : p.reason; const sub = p.kind === 'name' ? `${p.who} forgot to say “${s.hostName}”` : p.kind === 'talk' ? `${p.who} got caught` : t.name;
+    const head = { name: 'Wrong name!', talk: 'No talking!', left: 'Eyes on the game!', role: 'That was a secret!' }[p.kind] || p.reason; const sub = { name: `${p.who} forgot to say “${s.hostName}”`, talk: `${p.who} got caught`, left: `${p.who} left the game screen`, role: `${p.who} showed their role` }[p.kind] || t.name;
     $('stamp').innerHTML = `<div class="stp-in ${p.delta > 0 ? 'good' : 'bad'}"><h2>${esc(head)}</h2><p>${esc(sub)}</p><b>${UI.chip(t)} ${UI.points(p.delta)}</b></div>`; $('stamp').className = 'on'; clearTimeout(stampTimer); stampTimer = setTimeout(() => { $('stamp').className = ''; }, 3600);
   }
   function confetti(el) { if (el.firstChild) return; const C = ['#c5452f', '#d18a2a', '#2f7a78', '#f5f6f3', '#7a3a52', '#5b80a0']; for (let i = 0; i < 90; i++) { const d = document.createElement('i'); d.style.cssText = `left:${Math.random() * 100}%;background:${C[i % 6]};width:${10 + Math.random() * 16}px;height:${10 + Math.random() * 16}px;border-radius:${i % 3 ? 0 : 50}%;animation-delay:${-Math.random() * 6}s;animation-duration:${4 + Math.random() * 4}s;--s:${Math.random() * 160 - 80}px`; el.appendChild(d); } }
@@ -72,17 +72,30 @@
     document.body.dataset.stage = G ? G.stage : s.phase; window.Street.update(s); room(s);
     clearTimeout(doorTimer); const enter = G && G.stage === 'door'; $('room').className = inside ? 'on' : ''; window.Street.show(!inside || (last && !(last.phase === 'podium' || (last.game && last.game.stage !== 'door')) && !curtain)); if (inside && !curtain) { curtain = setTimeout(() => { curtain = null; if ($('room').className === 'on') window.Street.show(false); }, 700); }
     const play = $('play'); play.className = inside ? 'inside' : 'outside'; tags(s);
-    if (G && G.stage === 'explain') { if (play.dataset.m !== 'x') { play.dataset.m = 'x'; play.innerHTML = ''; play.__html = null; } } else {
-      if (play.dataset.m === 'x') { play.dataset.m = ''; play.innerHTML = ''; play.__html = null; window.Explain.clear(); }
+    movie(s); if (G && G.stage === 'explain') { if (window.morph(play, '')) play.__html = ''; } else {
       const before = last && last.game && last.game.view; if (window.morph(play, `<div class="mid" data-k="${enter ? 'door' : key + s.phase}">${middle(s)}</div>`)) fit(play); const g = G && games[G.id]; if (g && g.after && G.view) g.after(play, G.view, before || null, app); const cf = play.querySelector('.confetti'); if (cf) confetti(cf);
     }
     stamp(s); if (s.fx && fxSeen !== null && s.fx.n > fxSeen) window.Sfx.play(s.fx.name); fxSeen = Math.max(fxSeen ?? 0, s.fx ? s.fx.n : 0); last = s;
   }
+  // The animated rules, with their music. Everything follows the show's clock, so pausing and replaying stay in step.
+  let reel = null; let tune = null; let heardTo = 0;
+  function movie(s) {
+    const G = s.game; const key = G && G.stage === 'explain' && window.Film.films[G.id] ? G.id + '|' + G.explain.startedAt : null; const el = $('film');
+    if (key && (!reel || reel.id !== G.id)) { window.Film.wipe(el); reel = { id: G.id, app: { teams: s.teams }, cues: window.Film.cues(G.id, { teams: s.teams }), length: window.Film.lengthOf(G.id, { teams: s.teams }) }; heardTo = 0; hush(); if (!mini) { tune = new Audio('/music/' + G.id + '.m4a'); tune.preload = 'auto'; } }
+    if (!key && reel) { reel = null; hush(); el.className = ''; window.Film.wipe(el); } if (key) { el.className = 'on'; reel.at = G.explain; }
+  }
+  function hush() { const a = tune; tune = null; if (!a) return; const v = a.volume; let k = 0; const t = setInterval(() => { k += 1; a.volume = Math.max(0, v * (1 - k / 10)); if (k >= 10) { clearInterval(t); a.pause(); } }, 50); }
+  function roll() {
+    if (!reel) return; const { startedAt, pausedAt } = reel.at; const t = Math.max(0, ((pausedAt || window.Net.now()) - startedAt) / 1000); window.Film.draw($('film'), reel.id, reel.app, Math.min(t, reel.length - 0.45), { hold: !!pausedAt });
+    if (t < heardTo) heardTo = t; if (!pausedAt && t - heardTo < 1) reel.cues.forEach(([name, at]) => { if (at > heardTo && at <= t) window.Sfx.play(name); }); heardTo = t;
+    if (!tune) return; if (pausedAt || t > tune.duration) { if (!tune.paused) tune.pause(); return; } if (Math.abs(tune.currentTime - t) > 0.35 && tune.readyState > 0) tune.currentTime = t; if (tune.paused && window.Sfx.on) tune.play().catch(() => {});
+  }
+  const mini = location.search === '?mini';
   function size() { const k = Math.min(innerWidth / 1600, innerHeight / 900); $('stage').style.transform = `translate(${(innerWidth - 1600 * k) / 2}px,${(innerHeight - 900 * k) / 2}px) scale(${k})`; }
-  function frame() { requestAnimationFrame(frame); clock(); if (S && S.game && S.game.stage === 'explain') window.Explain.draw($('play'), S.game, window.Net.now(), app); }
+  function frame() { requestAnimationFrame(frame); clock(); roll(); }
   addEventListener('DOMContentLoaded', () => {
     window.Street.mount($('street')); addEventListener('resize', size); size();
-    const mini = location.search === '?mini'; if (mini) { document.documentElement.classList.add('mini'); $('wake').remove(); window.Sfx.play = () => {}; }
+    if (mini) { document.documentElement.classList.add('mini'); $('wake').remove(); window.Sfx.play = () => {}; }
     else $('wake').onclick = () => { window.Sfx.unlock(); window.Sfx.play('start'); $('wake').remove(); document.documentElement.requestFullscreen?.().catch(() => {}); }; addEventListener('keydown', (e) => { if (e.key === 'f' || e.key === 'F') document.documentElement.requestFullscreen?.().catch(() => {}); });
     document.fonts.ready.then(() => { window.Net.connect({ role: 'screen', onState: (s) => { S = s; draw(); } }); requestAnimationFrame(frame); });
   });

@@ -35,6 +35,8 @@
     const r = await window.Net.post('/api/play', { token: token(), key: S.key, type, payload }); busy = false; if (el) el.classList.remove('busy'); if (r.status === 401) { setToken(''); window.Net.reconnect(); } if (!r.ok) toast(r.error || 'Try that again.'); return r;
   }
   async function join(id) { if (busy) return; busy = true; const r = await window.Net.post('/api/join', { player: id, token: token() }); busy = false; if (!r.ok) return toast(r.error); setToken(r.token); awake(); window.Net.reconnect(); }
+  // Tells the laptop when this phone is put away or another app is opened while a clock runs.
+  function watch() { if (standIn) return; const tell = () => { if (!token()) return; const b = JSON.stringify({ token: token(), hidden: document.hidden }); if (document.hidden && navigator.sendBeacon) navigator.sendBeacon('/api/seen', b); else window.Net.post('/api/seen', { token: token(), hidden: document.hidden }); }; document.addEventListener('visibilitychange', tell); }
   let clip = null; function awake() { if (!clip) { clip = document.createElement('video'); clip.setAttribute('playsinline', ''); clip.loop = true; clip.muted = false; clip.src = window.AWAKE || ''; clip.style.cssText = 'position:fixed;width:1px;height:1px;opacity:.01;left:0;top:0;pointer-events:none'; document.body.appendChild(clip); } if (clip.paused) clip.play().catch(() => {}); }
 
   function handle(e, now) {
@@ -47,7 +49,8 @@
     if (now) el.classList.add('on'); send(el.dataset.act, payload, el).then((r) => { if (r && !r.ok) el.classList.remove('on'); });
   }
 
-  function joining(s) { const t = token(); return `<div class="ph"><div class="top"><b>${esc(s.title)}</b></div><div class="body join">${s.teams.length ? `<h1>Tap your name</h1>${s.teams.map((x) => `<div class="team t-${x.color}"><h3>${esc(x.name)}</h3><div class="names">${x.players.map((p) => `<button class="btn ${s.online[p.id] ? 'taken' : ''}" data-join="${p.id}">${esc(p.name)}${s.online[p.id] ? '<small>Already in</small>' : ''}</button>`).join('')}</div></div>`).join('')}` : `${Kit.pic('snow')}<h1>Almost ready</h1>${Kit.say('The host is setting up the teams. Your name will show up here.')}`}</div></div>${t ? '' : ''}`; }
+  function joining(s) { if (s.asking) return `<div class="ph"><div class="top"><b>${esc(s.title)}</b></div><div class="body" data-k="ask">${Kit.pic('snow')}<h1>One moment, ${esc(s.asking)}</h1>${Kit.say('That name was used on another phone, so the host has to let you in.')}<button class="btn quiet" data-leave>Not ${esc(s.asking)}? Go back</button></div></div>`;
+    const t = token(); return `<div class="ph"><div class="top"><b>${esc(s.title)}</b></div><div class="body join">${s.teams.length ? `<h1>Tap your name</h1>${s.teams.map((x) => `<div class="team t-${x.color}"><h3>${esc(x.name)}</h3><div class="names">${x.players.map((p) => `<button class="btn ${s.online[p.id] ? 'taken' : ''}" data-join="${p.id}">${esc(p.name)}${s.online[p.id] ? '<small>Already in</small>' : ''}</button>`).join('')}</div></div>`).join('')}` : `${Kit.pic('snow')}<h1>Almost ready</h1>${Kit.say('The host is setting up the teams. Your name will show up here.')}`}</div></div>${t ? '' : ''}`; }
   function middle(s) {
     const G = s.game; if (s.phase === 'setup') return { b: `${Kit.pic('snow')}${Kit.big('You’re in!')}${Kit.say('Watch the big screen. The show starts soon.')}<button class="btn quiet" data-leave>Not ${esc(s.me.name)}? Switch</button>`, f: `Call the host “${s.hostName}”` };
     if (s.phase === 'podium') return { b: `${Kit.big('Eyes on the big screen')}${Kit.say('Here come the final scores.')}`, f: 'Thanks for playing!' };
@@ -63,12 +66,12 @@
     const m = middle(s); const G = s.game; const kind = G ? G.id + G.stage : s.phase; const paused = G && G.timer && G.timer.paused;
     window.morph($('app'), `<div class="ph t-${s.me.color}" data-k="me"><div class="bar" data-k="bar" data-keep></div><div class="top"><b>${esc(s.me.name)}</b><span>${esc(s.me.teamName)}</span></div>${deco}<div class="body g-${G ? G.id : ''}" data-k="${kind}">${m.b}</div><div class="foot">${hill}<span>${esc(paused ? 'Paused. Hang on.' : m.f)}</span></div></div>`);
     readouts(); const g = G && games[G.id]; if (g && g.after && G.view) g.after($('app').querySelector('.body'), G.view, before, app); before = G ? G.view : null;
-    if (s.stamp && lastStamp !== null && s.stamp.n > lastStamp && s.stamp.who === s.me.name) toast(s.stamp.kind === 'name' ? `It’s “${s.hostName}”! ${s.stamp.delta} for your team.` : `No talking! ${s.stamp.delta} for your team.`); lastStamp = Math.max(lastStamp ?? 0, s.stamp ? s.stamp.n : 0);
+    if (s.stamp && lastStamp !== null && s.stamp.n > lastStamp && s.stamp.who === s.me.name) toast(({ name: `It’s “${s.hostName}”!`, talk: 'No talking!', left: 'Stay on the game screen!', role: 'Keep your role secret!' }[s.stamp.kind] || '') + ` ${s.stamp.delta} for your team.`); lastStamp = Math.max(lastStamp ?? 0, s.stamp ? s.stamp.n : 0);
   }
   function bar() { requestAnimationFrame(bar); const t = S && S.game && S.game.timer; const e = document.querySelector('.bar'); if (!e) return; if (!t || t.hidden) { e.style.transform = 'scaleX(0)'; return; } const left = t.paused ? t.left : t.endsAt - window.Net.now(); e.style.transform = `scaleX(${Math.max(0, Math.min(1, left / (t.secs * 1000)))})`; e.classList.toggle('low', left < 5000); }
   addEventListener('DOMContentLoaded', () => {
     document.addEventListener('pointerdown', (e) => handle(e, true)); document.addEventListener('click', (e) => handle(e, false)); document.addEventListener('contextmenu', (e) => e.preventDefault()); document.addEventListener('dblclick', (e) => e.preventDefault());
     document.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.dataset && e.target.dataset.send) { e.preventDefault(); $(e.target.dataset.send)?.click(); } });
-    window.Net.connect({ role: 'play', token, onState: (s) => { S = s; draw(); } }); requestAnimationFrame(bar);
+    watch(); window.Net.connect({ role: 'play', token, onState: (s) => { S = s; draw(); } }); requestAnimationFrame(bar);
   });
 })();

@@ -1,0 +1,21 @@
+{
+  "vessels": [
+    { "name": "Pint of ale", "color": "#cf8a2e", "art": "plain", "ml": 1000, "flow": 185, "targets": [600, 650, 700],
+      "shape": [[0, 42], [0.7, 52], [0.8, 60], [0.9, 60], [1, 57]] },
+    { "name": "Flask of elf juice", "color": "#5f9a48", "art": "plain", "ml": 900, "flow": 160, "targets": [650, 700, 750],
+      "shape": [[0, 66], [0.04, 71], [0.1, 70], [0.55, 33], [0.62, 29], [0.94, 28], [1, 35]] },
+    { "name": "Mulled wine", "color": "#9c2f3d", "art": "stem", "ml": 950, "flow": 130, "targets": [550, 600, 650],
+      "shape": [[0, 8], [0.03, 26], [0.08, 40], [0.16, 54], [0.27, 65], [0.4, 72], [0.55, 74], [0.7, 71], [0.85, 64], [1, 55]] },
+    { "name": "Mug of cocoa", "color": "#7a4a33", "art": "handle", "ml": 1100, "flow": 235, "targets": [700, 750, 800],
+      "shape": [[0, 58], [0.04, 66], [1, 66]] },
+    { "name": "Eggnog martini", "color": "#e3b552", "art": "stem", "ml": 700, "flow": 105, "targets": [400, 450, 500],
+      "shape": [[0, 3], [1, 98]] },
+    { "name": "Punch in a vase", "color": "#c4506e", "art": "plain", "ml": 850, "flow": 165, "targets": [500, 550, 600],
+      "shape": [[0, 42], [0.06, 60], [0.14, 74], [0.24, 82], [0.34, 82], [0.45, 72], [0.55, 54], [0.66, 38], [0.78, 31], [0.9, 32], [1, 42]] }
+  ],
+  "demo": {
+    "vessels": [
+      { "name": "Glass of milk for Santa", "color": "#f3ecd9", "art": "plain", "ml": 800, "flow": 170, "targets": [500], "shape": [[0, 46], [1, 58]] }
+    ]
+  }
+}

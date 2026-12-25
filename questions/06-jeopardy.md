@@ -1,6 +1,8 @@
 # Jeopardy: the board
 
-All 16 are played. One of them, picked at random, is worth double.
+All 16 on a board are played. One of them, picked at random, is worth double. The second board is for an extra round.
+
+# Board 1
 
 ## Christmas movies
 
@@ -38,11 +40,49 @@ All 16 are played. One of them, picked at random, is worth double.
 | 15 | 75 | A group of flamingos isn’t just a flock. Which much showier F-word is it? | A flamboyance | [link](https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts) |
 | 16 | 100 | Which animal does cube-shaped poops? | The wombat | [link](https://www.smithsonianmag.com/smart-news/why-wombats-make-cube-shaped-poos-180970847/) |
 
+# Board 2
+
+## Christmas songs
+
+| # | Value | Question | Answer | Source |
+|---|---|---|---|---|
+| 17 | 25 | Which reindeer had a very shiny nose? | Rudolph | [link](https://en.wikipedia.org/wiki/Rudolph_the_Red-Nosed_Reindeer) |
+| 18 | 50 | In “Jingle Bells”, how many horses pull the open sleigh? | One | [link](https://en.wikipedia.org/wiki/Jingle_Bells) |
+| 19 | 75 | Which Irving Berlin song is the best-selling single of all time? | White Christmas | [link](https://en.wikipedia.org/wiki/White_Christmas_(song)) |
+| 20 | 100 | In “The Twelve Days of Christmas”, how many lords are leaping? | Ten | [link](https://en.wikipedia.org/wiki/The_Twelve_Days_of_Christmas_(song)) |
+
+## Around the world
+
+| # | Value | Question | Answer | Source |
+|---|---|---|---|---|
+| 21 | 25 | Which country has the most people? | India | [link](https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population) |
+| 22 | 50 | Which city used to be called Constantinople? | Istanbul | [link](https://en.wikipedia.org/wiki/Names_of_Istanbul) |
+| 23 | 75 | Which country has the most time zones, counting its overseas territories? | France | [link](https://en.wikipedia.org/wiki/List_of_time_zones_by_country) |
+| 24 | 100 | Which is the only country with a flag that isn’t a rectangle or a square? | Nepal | [link](https://en.wikipedia.org/wiki/Flag_of_Nepal) |
+
+## Screen time
+
+| # | Value | Question | Answer | Source |
+|---|---|---|---|---|
+| 25 | 25 | What is the name of the school Harry Potter goes to? | Hogwarts | [link](https://en.wikipedia.org/wiki/Hogwarts) |
+| 26 | 50 | Which cartoon family lives at 742 Evergreen Terrace? | The Simpsons | [link](https://en.wikipedia.org/wiki/The_Simpsons_house) |
+| 27 | 75 | Which 1994 movie says life is like a box of chocolates? | Forrest Gump | [link](https://en.wikipedia.org/wiki/Forrest_Gump) |
+| 28 | 100 | In The Office, which kitchen gadget does Michael Scott burn his foot on? | A George Foreman grill | [link](https://en.wikipedia.org/wiki/The_Injury) |
+
+## Weird science
+
+| # | Value | Question | Answer | Source |
+|---|---|---|---|---|
+| 29 | 25 | How many arms does a typical snowflake have? | Six | [link](https://en.wikipedia.org/wiki/Snowflake) |
+| 30 | 50 | Which planet is famous for its huge rings? | Saturn | [link](https://en.wikipedia.org/wiki/Saturn) |
+| 31 | 75 | What is the hardest substance in the human body? | Tooth enamel | [link](https://en.wikipedia.org/wiki/Tooth_enamel) |
+| 32 | 100 | Which cuddly animal has fingerprints a lot like ours? | The koala | [link](https://en.wikipedia.org/wiki/Koala) |
+
 # Demo round
 
 ## Easy ones
 
 | # | Value | Question | Answer | Source |
 |---|---|---|---|---|
-| 17 | 25 | What color is Santa’s suit? | Red | [link](https://en.wikipedia.org/wiki/Santa_Claus) |
-| 18 | 50 | What do you hang by the fireplace for Santa to fill? | Stockings | [link](https://en.wikipedia.org/wiki/Christmas_stocking) |
+| 33 | 25 | What color is Santa’s suit? | Red | [link](https://en.wikipedia.org/wiki/Santa_Claus) |
+| 34 | 50 | What do you hang by the fireplace for Santa to fill? | Stockings | [link](https://en.wikipedia.org/wiki/Christmas_stocking) |
