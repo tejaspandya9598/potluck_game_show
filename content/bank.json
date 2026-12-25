@@ -849,6 +849,406 @@
       "q": "What does the “a.m.” in 8 a.m. stand for?",
       "a": "Ante meridiem",
       "level": 3
+    },
+    {
+      "q": "How many sides does a hexagon have?",
+      "a": "Six",
+      "level": 1
+    },
+    {
+      "q": "What is the capital of Spain?",
+      "a": "Madrid",
+      "level": 2
+    },
+    {
+      "q": "What is the capital of Turkey? It isn’t Istanbul.",
+      "a": "Ankara",
+      "level": 3
+    },
+    {
+      "q": "How many letters are in the English alphabet?",
+      "a": "26",
+      "level": 1
+    },
+    {
+      "q": "What is the capital of Egypt?",
+      "a": "Cairo",
+      "level": 2
+    },
+    {
+      "q": "Which planet is called the Red Planet?",
+      "a": "Mars",
+      "level": 1
+    },
+    {
+      "q": "What is the capital of Brazil? It isn’t Rio.",
+      "a": "Brasília",
+      "level": 2
+    },
+    {
+      "q": "In which country is the ancient city of Petra?",
+      "a": "Jordan",
+      "level": 3
+    },
+    {
+      "q": "Which star is closest to Earth?",
+      "a": "The sun",
+      "level": 1
+    },
+    {
+      "q": "What is the currency of India?",
+      "a": "The rupee",
+      "level": 2
+    },
+    {
+      "q": "What does a caterpillar turn into?",
+      "a": "A butterfly or a moth",
+      "level": 1
+    },
+    {
+      "q": "Which planet is closest to the sun?",
+      "a": "Mercury",
+      "level": 2
+    },
+    {
+      "q": "Which blood type can be given to almost anyone?",
+      "a": "O negative",
+      "level": 3
+    },
+    {
+      "q": "How many cents are in a quarter?",
+      "a": "25",
+      "level": 1
+    },
+    {
+      "q": "Which gas do plants take in from the air to make food?",
+      "a": "Carbon dioxide",
+      "level": 2
+    },
+    {
+      "q": "What is the capital of the United States?",
+      "a": "Washington, D.C.",
+      "level": 1
+    },
+    {
+      "q": "How many teeth are in a full adult mouth, counting wisdom teeth?",
+      "a": "32",
+      "level": 2
+    },
+    {
+      "q": "Which European country is shaped like a boot?",
+      "a": "Italy",
+      "level": 1
+    },
+    {
+      "q": "What is the largest bird in the world?",
+      "a": "The ostrich",
+      "level": 2
+    },
+    {
+      "q": "Which letter is the Roman numeral for 50?",
+      "a": "L",
+      "level": 3
+    },
+    {
+      "q": "Which pirate is always chasing Peter Pan?",
+      "a": "Captain Hook",
+      "level": 1
+    },
+    {
+      "q": "What do you call a group of lions?",
+      "a": "A pride",
+      "level": 2
+    },
+    {
+      "q": "What does Popeye eat to get strong?",
+      "a": "Spinach",
+      "level": 1
+    },
+    {
+      "q": "Which detective lives at 221B Baker Street?",
+      "a": "Sherlock Holmes",
+      "level": 2
+    },
+    {
+      "q": "What is the largest organ inside your body?",
+      "a": "The liver",
+      "level": 3
+    },
+    {
+      "q": "What is the name of Mickey Mouse’s dog?",
+      "a": "Pluto",
+      "level": 1
+    },
+    {
+      "q": "Who wrote Pride and Prejudice?",
+      "a": "Jane Austen",
+      "level": 2
+    },
+    {
+      "q": "Who is Batman’s sidekick?",
+      "a": "Robin",
+      "level": 1
+    },
+    {
+      "q": "Who painted the ceiling of the Sistine Chapel?",
+      "a": "Michelangelo",
+      "level": 2
+    },
+    {
+      "q": "What is the chemical symbol for potassium?",
+      "a": "K",
+      "level": 3
+    },
+    {
+      "q": "Which striped animal is the national animal of India?",
+      "a": "The tiger",
+      "level": 1
+    },
+    {
+      "q": "In which city is the Colosseum?",
+      "a": "Rome",
+      "level": 2
+    },
+    {
+      "q": "Which Hindu holiday is known as the festival of lights?",
+      "a": "Diwali",
+      "level": 1
+    },
+    {
+      "q": "Who played Jack in the movie Titanic?",
+      "a": "Leonardo DiCaprio",
+      "level": 2
+    },
+    {
+      "q": "At which Indian festival does everyone throw colored powder?",
+      "a": "Holi",
+      "level": 1
+    },
+    {
+      "q": "Who played Iron Man in the 2008 movie?",
+      "a": "Robert Downey Jr.",
+      "level": 2
+    },
+    {
+      "q": "Which pasta has a name that means “little ears”?",
+      "a": "Orecchiette",
+      "level": 3
+    },
+    {
+      "q": "Which three-cornered Indian snack is often filled with spiced potatoes?",
+      "a": "Samosa",
+      "level": 1
+    },
+    {
+      "q": "In which Bollywood movie does Aamir Khan play an engineering student called Rancho?",
+      "a": "3 Idiots",
+      "level": 2
+    },
+    {
+      "q": "Which creamy Indian curry is half dairy and half poultry, going by its name?",
+      "a": "Butter chicken",
+      "level": 1
+    },
+    {
+      "q": "Bollywood fans say DDLJ. What does it stand for?",
+      "a": "Dilwale Dulhania Le Jayenge",
+      "level": 2
+    },
+    {
+      "q": "Who wrote India’s national anthem?",
+      "a": "Rabindranath Tagore",
+      "level": 3
+    },
+    {
+      "q": "Which sport made Sachin Tendulkar famous?",
+      "a": "Cricket",
+      "level": 1
+    },
+    {
+      "q": "Which Indian city is nicknamed India’s Silicon Valley?",
+      "a": "Bengaluru or Bangalore",
+      "level": 2
+    },
+    {
+      "q": "What do Americans celebrate on July 4?",
+      "a": "Independence Day",
+      "level": 1
+    },
+    {
+      "q": "The Taj Mahal is in which Indian city?",
+      "a": "Agra",
+      "level": 2
+    },
+    {
+      "q": "What is the word for a fear of heights?",
+      "a": "Acrophobia",
+      "level": 3
+    },
+    {
+      "q": "What do people call Santa’s wife?",
+      "a": "Mrs. Claus",
+      "level": 1
+    },
+    {
+      "q": "Which river is the holiest in Hinduism?",
+      "a": "The Ganges or Ganga",
+      "level": 2
+    },
+    {
+      "q": "What do kids leave out for Santa to eat?",
+      "a": "Cookies",
+      "level": 1
+    },
+    {
+      "q": "Paneer is what kind of food?",
+      "a": "Cheese",
+      "level": 2
+    },
+    {
+      "q": "Where is Santa’s workshop?",
+      "a": "The North Pole",
+      "level": 1
+    },
+    {
+      "q": "Which Indian yogurt drink comes sweet, salty or with mango?",
+      "a": "Lassi",
+      "level": 2
+    },
+    {
+      "q": "What is the most common element in the universe?",
+      "a": "Hydrogen",
+      "level": 3
+    },
+    {
+      "q": "What does Santa leave for naughty kids?",
+      "a": "Coal",
+      "level": 1
+    },
+    {
+      "q": "Who led India’s Salt March in 1930?",
+      "a": "Mahatma Gandhi",
+      "level": 2
+    },
+    {
+      "q": "What usually goes on the very top of a Christmas tree?",
+      "a": "A star or an angel",
+      "level": 1
+    },
+    {
+      "q": "In which year did India become independent?",
+      "a": "1947",
+      "level": 2
+    },
+    {
+      "q": "What is India’s smallest state by area?",
+      "a": "Goa",
+      "level": 3
+    },
+    {
+      "q": "What is the date of Christmas Eve?",
+      "a": "December 24",
+      "level": 1
+    },
+    {
+      "q": "How many nights does Hanukkah last?",
+      "a": "Eight",
+      "level": 2
+    },
+    {
+      "q": "Which cookie shouts “You can’t catch me” and runs away?",
+      "a": "The Gingerbread Man",
+      "level": 1
+    },
+    {
+      "q": "The three wise men brought gold and two other gifts. Name one.",
+      "a": "Frankincense or myrrh",
+      "level": 2
+    },
+    {
+      "q": "Who wrote and sang “Feliz Navidad”?",
+      "a": "José Feliciano",
+      "level": 3
+    },
+    {
+      "q": "What is 7 times 8?",
+      "a": "56",
+      "level": 1
+    },
+    {
+      "q": "Stollen is a Christmas bread from which country?",
+      "a": "Germany",
+      "level": 2
+    },
+    {
+      "q": "Which vegetable makes you cry when you chop it?",
+      "a": "Onion",
+      "level": 1
+    },
+    {
+      "q": "In A Christmas Carol, who is Scrooge’s dead business partner?",
+      "a": "Jacob Marley",
+      "level": 2
+    },
+    {
+      "q": "Which US city is nicknamed the Big Apple?",
+      "a": "New York",
+      "level": 1
+    },
+    {
+      "q": "In golf, what do you call one stroke under par?",
+      "a": "A birdie",
+      "level": 2
+    },
+    {
+      "q": "Which of Santa’s reindeer comes last in alphabetical order?",
+      "a": "Vixen",
+      "level": 3
+    },
+    {
+      "q": "What is the name of the snowman in Frozen?",
+      "a": "Olaf",
+      "level": 1
+    },
+    {
+      "q": "What shape is a stop sign?",
+      "a": "An octagon",
+      "level": 2
+    },
+    {
+      "q": "Which green ogre has a talking donkey for a friend?",
+      "a": "Shrek",
+      "level": 1
+    },
+    {
+      "q": "Calamari is which sea creature?",
+      "a": "Squid",
+      "level": 2
+    },
+    {
+      "q": "In cricket, what does it mean to be out for a duck?",
+      "a": "You scored zero",
+      "level": 3
+    },
+    {
+      "q": "Which instrument has 88 keys?",
+      "a": "The piano",
+      "level": 1
+    },
+    {
+      "q": "Which TV show turns a chemistry teacher into a drug lord?",
+      "a": "Breaking Bad",
+      "level": 2
+    },
+    {
+      "q": "What do you call a pointy stick of ice hanging from a roof?",
+      "a": "An icicle",
+      "level": 1
+    },
+    {
+      "q": "Which vitamin does your skin make in sunlight?",
+      "a": "Vitamin D",
+      "level": 2
     }
   ],
   "demo": {

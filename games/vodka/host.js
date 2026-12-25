@@ -1,0 +1,13 @@
+Host.game('vodka', {
+  html(v, app) {
+    const name = (id) => app.esc(app.player(id).name); const pts = (n) => app.signed(Math.round(n)); let h = HK.say(v.say); const early = v.step === 'pour' || (v.step === 'drink' && !v.demo);
+    // Which glass it is stays covered until the host holds the panel, on every step.
+    if (v.secret) h += HK.panel(v.step === 'pour' ? (v.demo ? 'Nothing to pour: any water will do' : 'Pour in secret, all to the same level') : 'Where the vodka is', HK.secret(`<div class="hvs"><b>${app.esc(v.secret.text)}</b><span>${v.step === 'pour' ? `For ${app.esc(v.secret.who)}. ${v.demo ? 'Their phone tells them to act like it.' : 'Water in all the others.'}` : `That’s ${app.esc(v.secret.who)}.`}</span></div>`));
+    if (early) h += HK.panel('', `<div class="row hvt"><h2 class="grow">${v.step === 'pour' ? 'Who drinks which glass' : 'Drinking order'}</h2>${v.step === 'pour' ? HK.btn('Deal the glasses again', 'DEAL', {}, 'line') : ''}</div>` + (v.missing.length ? `<p class="neg">${app.esc(v.missing.map((id) => app.player(id).name).join(', '))}: marked away. Swap in a teammate${v.step === 'pour' ? ', or deal the glasses again' : ''}.</p>` : '') + `<div class="hvg ${v.glasses.length > 4 ? 'two' : ''}">${v.glasses.map((x) => `<div class="hvr t-${app.player(x.id).t.color} ${x.empty ? 'done' : ''}" data-k="g${x.n}"><b class="hvn">${x.n}</b><div class="grow">${name(x.id)}${x.empty ? ' ✓' : ''}</div>${v.swaps[x.id].slice(0, 2).map((to) => HK.btn('⇄ ' + app.player(to).name, 'SWAP', { from: x.id, to }, 'line')).join('')}</div>`).join('')}</div>` + (v.step === 'pour' ? '' : HK.muted('No clock here. Tap the big button when each person has finished.')));
+    if (v.step === 'ask') h += HK.panel('If it goes quiet', `<ul class="hvi">${v.ideas.map((q) => `<li>${app.esc(q)}</li>`).join('')}</ul>`);
+    if (v.step === 'vote') h += HK.panel(`${v.voted.length} of ${v.voters.length} have voted`, HK.people(v.voters, (id) => v.voted.includes(id)) + HK.muted('Phone trouble? Tap a name to vote for them here.'));
+    if (v.step === 'votes' || v.step === 'vodka') h += HK.panel('Who accused whom', v.glasses.map((x) => `<div class="hvb"><b>${x.n}. ${name(x.id)}</b><span>${v.ballots[x.id].map(name).join(', ') || 'Nobody'}</span></div>`).join(''));
+    if (v.step === 'points') h += HK.panel(v.demo ? 'What the practice would have scored' : 'Points this round', app.teams.map((t) => { const s = v.scores[t.id] || { drink: 0, vote: 0, total: 0 }; return `<div class="row hvp">${HK.chip(t.id)}<span class="grow mut">Drinking ${pts(s.drink)}, voting ${pts(s.vote)}</span><b class="${s.total < 0 ? 'neg' : 'pos'}">${app.signed(s.total)}</b></div>`; }).join(''));
+    return h;
+  },
+});
