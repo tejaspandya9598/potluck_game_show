@@ -25,7 +25,8 @@ function makeStore(core, { seed, saved } = {}) {
       const next = core.host(show, type, payload, now); history.push({ show, at: now }); if (history.length > HISTORY) history.shift();
       show = next; rev += 1; hostRev += 1;
     },
-    player(id, type, payload, now) { tick(now); show = core.player(show, id, type, payload, now); rev += 1; },
+    // A phone that moves the show on makes the host's buttons out of date, so a tap at the same moment can't skip a step.
+    player(id, type, payload, now) { tick(now); const was = core.slide(show); show = core.player(show, id, type, payload, now); rev += 1; if (core.slide(show) !== was) hostRev += 1; },
     undo(r, now) { check(r); if (!history.length) throw Object.assign(new Error('Nothing to undo.'), { code: 'empty' }); restore(history.length - 1, now); },
     back(r, now) {
       check(r); const here = core.slide(show); let i = history.length - 1; while (i >= 0 && core.slide(history[i].show) === here) i -= 1;

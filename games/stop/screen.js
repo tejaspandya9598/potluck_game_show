@@ -29,13 +29,13 @@
 
   // ---------- the stopwatch while it runs ----------
   function loop() {
-    const L = live; if (!L || !L.el.isConnected) { live = null; return; } requestAnimationFrame(loop); const hand = L.el.querySelector('.whand'); const num = L.el.querySelector('.wnum'); if (!hand || !num) return; const put = (text, deg) => { if (num.textContent !== text) num.textContent = text; hand.style.transform = `rotate(${deg}deg)`; };
+    const L = live; if (!L || !L.el || !L.el.isConnected) { live = null; return; } requestAnimationFrame(loop); const hand = L.el.querySelector('.whand'); const num = L.el.querySelector('.wnum'); if (!hand || !num) return; const put = (text, deg) => { if (num.textContent !== text) num.textContent = text; hand.style.transform = `rotate(${deg}deg)`; };
     if (L.kind === 'open') {
       const t = (window.Net.now() - L.v.start) / 1000; const over = t >= L.v.shown; const n = Math.floor(t); put(t < 0 ? String(Math.min(3, Math.ceil(-t))) : String(Math.min(n, L.v.shown)), Math.max(0, Math.min(t, L.v.shown)) * 6); L.el.classList.toggle('ready', t < 0); L.el.classList.toggle('over', over);
       if (n !== L.beat) { const near = t - n < 0.3; L.beat = n; if (near && n >= -3 && n <= L.v.shown) say(n === L.v.shown ? 'whoosh' : n === 0 ? 'start' : n % 2 ? 'tick' : 'tock'); }
     } else { const t = Math.min(1, (performance.now() - L.t0) / 2200); const e = 1 - Math.pow(1 - t, 2.2); const s = L.v.target * e; put(t < 1 ? s.toFixed(1) : String(L.v.target), s * 6); L.el.classList.toggle('told', performance.now() - L.t0 > 2700); }
   }
-  function go(kind, el, v) { if (live && live.kind === kind && live.v.run === v.run && live.el === el) { live.v = v; return; } const idle = !live; live = { kind, el, v, beat: null, t0: performance.now() }; if (idle) loop(); }
+  function go(kind, el, v) { if (!el) return; if (live && live.kind === kind && live.v.run === v.run && live.el === el) { live.v = v; return; } const idle = !live; live = { kind, el, v, beat: null, t0: performance.now() }; if (idle) loop(); }
   let sounds = []; let ran = null; const quiet = () => { sounds.forEach(clearTimeout); sounds = []; };
 
   Screen.game('stop', {
