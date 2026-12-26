@@ -24,9 +24,9 @@
               "checked": "2026-12-25"
             },
             {
-              "q": "What is the name of Munna Bhai’s loyal sidekick?",
-              "a": "Circuit",
-              "source": "https://en.wikipedia.org/wiki/Munna_Bhai_M.B.B.S.",
+              "q": "Which movie was the first from India to be nominated for an Oscar?",
+              "a": "Mother India",
+              "source": "https://en.wikipedia.org/wiki/Mother_India",
               "checked": "2026-12-25"
             }
           ]
@@ -76,9 +76,9 @@
               "checked": "2026-12-25"
             },
             {
-              "q": "Which chess piece can never move backward?",
-              "a": "The pawn",
-              "source": "https://en.wikipedia.org/wiki/Pawn_(chess)",
+              "q": "Who was the first Indian to win an individual Olympic gold medal?",
+              "a": "Abhinav Bindra",
+              "source": "https://en.wikipedia.org/wiki/Abhinav_Bindra",
               "checked": "2026-12-25"
             },
             {
@@ -169,9 +169,9 @@
               "checked": "2026-12-25"
             },
             {
-              "q": "Which cuddly animal has fingerprints a lot like ours?",
-              "a": "The koala",
-              "source": "https://www.livescience.com/14007-koalas-human-fingerprints.html",
+              "q": "Which metal melts in the palm of your hand?",
+              "a": "Gallium",
+              "source": "https://en.wikipedia.org/wiki/Gallium",
               "checked": "2026-12-25"
             }
           ]

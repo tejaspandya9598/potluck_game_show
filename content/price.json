@@ -1,20 +1,6 @@
 {
   "closest": [
     {
-      "name": "A packet of Parle-G biscuits",
-      "detail": "One 130-gram packet, sent from India to the US. From Distacart.",
-      "price": 6.91,
-      "source": "https://www.distacart.com/products/parle-g-original-gluco-biscuits",
-      "checked": "2026-12-25"
-    },
-    {
-      "name": "Four packs of Maggi noodles",
-      "detail": "Masala flavor, 70 grams each. Two minutes, they said. Sent from India by Distacart.",
-      "price": 13.36,
-      "source": "https://www.distacart.com/products/nestle-maggi-2-minute-noodles-masala-70g-pack-of-12",
-      "checked": "2026-12-25"
-    },
-    {
       "name": "A 6.6-pound tub of Nutella",
       "detail": "The 3 kg food service tub. Spoon not included. Sold on Amazon.",
       "price": 41.99,
@@ -22,10 +8,38 @@
       "checked": "2026-12-24"
     },
     {
+      "name": "AirPods Pro 3",
+      "detail": "One pair, with the case. From Apple.",
+      "price": 249,
+      "source": "https://www.apple.com/shop/buy-airpods/airpods-pro-3",
+      "checked": "2026-12-25"
+    },
+    {
       "name": "A Hawkins pressure cooker",
-      "detail": "The 5-liter Contura. Whistles included. Sent from India by Distacart.",
-      "price": 171.11,
-      "source": "https://www.distacart.com/products/hawkins-contura-pressure-cooker-5-litre-silver-hc50",
+      "detail": "The black 5-liter one. Whistles included. Sold at Walmart.",
+      "price": 54.99,
+      "source": "https://www.walmart.com/ip/Hawkins-CB50-Hard-Anodised-Pressure-Cooker-5-Liter/692707773",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "A Nintendo Switch 2",
+      "detail": "Just the console, no game. From Nintendo.",
+      "price": 499.99,
+      "source": "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "The big IKEA shark",
+      "detail": "BLÅHAJ, the 39-inch soft toy. He is a good listener. From IKEA.",
+      "price": 29.99,
+      "source": "https://www.ikea.com/us/en/p/blahaj-soft-toy-shark-90373590/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "An Apple Vision Pro",
+      "detail": "The goggles you wear on your face, cheapest version. From Apple.",
+      "price": 3699,
+      "source": "https://www.apple.com/shop/buy-vision/apple-vision-pro",
       "checked": "2026-12-25"
     },
     {
@@ -36,34 +50,20 @@
       "checked": "2026-12-24"
     },
     {
-      "name": "One gram of edible gold",
-      "detail": "24-karat gold flakes for food. One gram weighs about as much as a paper clip. From WebstaurantStore.",
-      "price": 312.49,
-      "source": "https://www.webstaurantstore.com/24k-edible-gold-flakes-1-g/725GLDFLK1G.html",
-      "checked": "2026-12-24"
-    },
-    {
-      "name": "The big IKEA shark",
-      "detail": "BLÅHAJ, the 39-inch soft toy. He is a good listener. From IKEA.",
-      "price": 29.99,
-      "source": "https://www.ikea.com/us/en/p/blahaj-soft-toy-shark-90373590/",
-      "checked": "2026-12-24"
-    },
-    {
-      "name": "An SG cricket bat",
-      "detail": "The SG Catch. No ball, no wickets, no excuses. Sent from India by Distacart.",
-      "price": 47.06,
-      "source": "https://www.distacart.com/products/sg-catch-cricket-bat",
+      "name": "An Apple Watch Ultra 4",
+      "detail": "The big titanium one, cheapest version. From Apple.",
+      "price": 799,
+      "source": "https://www.apple.com/shop/buy-watch/apple-watch-ultra",
       "checked": "2026-12-25"
     }
   ],
   "under": [
     {
-      "name": "Five gallons of real maple syrup",
-      "detail": "Butternut Mountain Farm, pure Vermont, grade A amber. Enough for Buddy the Elf. From WebstaurantStore.",
-      "price": 318.49,
-      "source": "https://www.webstaurantstore.com/butternut-mountain-farm-5-gallon-amber-rich-pure-grade-a-vermont-maple-syrup/104AMBER5G.html",
-      "checked": "2026-12-24"
+      "name": "A Dyson Airwrap",
+      "detail": "The i.d. hair styler in Prussian blue. From Dyson.",
+      "price": 649.99,
+      "source": "https://www.dyson.com/hair-care/hair-stylers/airwrap-id/straight-wavy-prussian-blue-bright-copper",
+      "checked": "2026-12-25"
     },
     {
       "name": "The official Apple polishing cloth",
@@ -73,17 +73,17 @@
       "checked": "2026-12-24"
     },
     {
-      "name": "A tin of Amul ghee",
-      "detail": "500 ml of pure ghee. Your grandmother would use it in a week. Sent from India by Distacart.",
-      "price": 15.61,
-      "source": "https://www.distacart.com/products/amul-pure-ghee-tin",
+      "name": "White Nike Air Force 1s",
+      "detail": "One pair, men’s sizes. From Nike.",
+      "price": 115,
+      "source": "https://www.nike.com/t/air-force-1-07-mens-shoes-DZejrQoC/CW2288-111",
       "checked": "2026-12-25"
     },
     {
-      "name": "A packet of Haldiram’s aloo bhujia",
-      "detail": "400 grams, or one evening. Sent from India by Distacart.",
-      "price": 15.08,
-      "source": "https://www.distacart.com/products/haldirams-namkeen-aloo-bhujia",
+      "name": "GTA 6",
+      "detail": "Grand Theft Auto VI for PlayStation 5, Standard Edition. We waited 13 years for it.",
+      "price": 79.99,
+      "source": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
       "checked": "2026-12-25"
     }
   ],

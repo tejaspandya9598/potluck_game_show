@@ -11,7 +11,7 @@ All 24 are played, unless you end the game early. One of them, picked at random,
 | 1 | 25 | Which 1975 movie has the villain Gabbar Singh? | Sholay | [link](https://en.wikipedia.org/wiki/Sholay) |
 | 2 | 50 | In which movie does Shah Rukh Khan coach a women’s hockey team? | Chak De! India | [link](https://en.wikipedia.org/wiki/Chak_De!_India) |
 | 3 | 75 | In which 2007 movie is Shah Rukh Khan’s character reborn as a film star? | Om Shanti Om | [link](https://en.wikipedia.org/wiki/Om_Shanti_Om) |
-| 4 | 100 | What is the name of Munna Bhai’s loyal sidekick? | Circuit | [link](https://en.wikipedia.org/wiki/Munna_Bhai_M.B.B.S.) |
+| 4 | 100 | Which movie was the first from India to be nominated for an Oscar? | Mother India | [link](https://en.wikipedia.org/wiki/Mother_India) |
 
 ## Food and booze
 
@@ -28,7 +28,7 @@ All 24 are played, unless you end the game early. One of them, picked at random,
 |---|---|---|---|---|
 | 9 | 25 | In which event did Neeraj Chopra win Olympic gold? | Javelin throw | [link](https://en.wikipedia.org/wiki/Neeraj_Chopra) |
 | 10 | 50 | Who hit the winning six in the 2011 Cricket World Cup final? | MS Dhoni | [link](https://en.wikipedia.org/wiki/2011_Cricket_World_Cup_final) |
-| 11 | 75 | Which chess piece can never move backward? | The pawn | [link](https://en.wikipedia.org/wiki/Pawn_(chess)) |
+| 11 | 75 | Who was the first Indian to win an individual Olympic gold medal? | Abhinav Bindra | [link](https://en.wikipedia.org/wiki/Abhinav_Bindra) |
 | 12 | 100 | How many players does a kabaddi team have on the mat? | Seven | [link](https://en.wikipedia.org/wiki/Kabaddi) |
 
 ## Bodies and beasts
@@ -56,7 +56,7 @@ All 24 are played, unless you end the game early. One of them, picked at random,
 | 21 | 25 | Which gas makes balloons float and your voice squeaky? | Helium | [link](https://en.wikipedia.org/wiki/Helium) |
 | 22 | 50 | What is the fastest thing in the universe? | Light | [link](https://en.wikipedia.org/wiki/Speed_of_light) |
 | 23 | 75 | What is the hardest substance in the human body? | Tooth enamel | [link](https://en.wikipedia.org/wiki/Tooth_enamel) |
-| 24 | 100 | Which cuddly animal has fingerprints a lot like ours? | The koala | [link](https://www.livescience.com/14007-koalas-human-fingerprints.html) |
+| 24 | 100 | Which metal melts in the palm of your hand? | Gallium | [link](https://en.wikipedia.org/wiki/Gallium) |
 
 # Demo round
 
