@@ -28,7 +28,7 @@ All 24 are played, unless you end the game early. One of them, picked at random,
 |---|---|---|---|---|
 | 9 | 25 | In which event did Neeraj Chopra win Olympic gold? | Javelin throw | [link](https://en.wikipedia.org/wiki/Neeraj_Chopra) |
 | 10 | 50 | Who hit the winning six in the 2011 Cricket World Cup final? | MS Dhoni | [link](https://en.wikipedia.org/wiki/2011_Cricket_World_Cup_final) |
-| 11 | 75 | Who was the first Indian to win an individual Olympic gold medal? | Abhinav Bindra | [link](https://en.wikipedia.org/wiki/Abhinav_Bindra) |
+| 11 | 75 | Which board game began in ancient India as Moksha Patam? | Snakes and ladders | [link](https://en.wikipedia.org/wiki/Snakes_and_ladders) |
 | 12 | 100 | How many players does a kabaddi team have on the mat? | Seven | [link](https://en.wikipedia.org/wiki/Kabaddi) |
 
 ## Bodies and beasts

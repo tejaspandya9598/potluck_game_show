@@ -8,10 +8,10 @@
       "checked": "2026-12-24"
     },
     {
-      "name": "AirPods Pro 3",
-      "detail": "One pair, with the case. From Apple.",
-      "price": 249,
-      "source": "https://www.apple.com/shop/buy-airpods/airpods-pro-3",
+      "name": "The folding iPhone Duo",
+      "detail": "The iPhone that opens like a book, cheapest version. From Apple.",
+      "price": 1999,
+      "source": "https://www.apple.com/shop/buy-iphone/iphone-duo",
       "checked": "2026-12-25"
     },
     {
@@ -22,10 +22,10 @@
       "checked": "2026-12-25"
     },
     {
-      "name": "A Nintendo Switch 2",
-      "detail": "Just the console, no game. From Nintendo.",
-      "price": 499.99,
-      "source": "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/",
+      "name": "A Royal Enfield Classic 350",
+      "detail": "The 2027 bike, brand new, at the US price. From Royal Enfield.",
+      "price": 4999,
+      "source": "https://www.royalenfield.com/us/en/motorcycles/classic-350/",
       "checked": "2026-12-25"
     },
     {
@@ -36,10 +36,10 @@
       "checked": "2026-12-24"
     },
     {
-      "name": "An Apple Vision Pro",
-      "detail": "The goggles you wear on your face, cheapest version. From Apple.",
-      "price": 3699,
-      "source": "https://www.apple.com/shop/buy-vision/apple-vision-pro",
+      "name": "A box of 48 Ferrero Rocher",
+      "detail": "The big gift box. Enough for one honest person. Sold at Walmart.",
+      "price": 28.99,
+      "source": "https://www.walmart.com/ip/Ferrero-Rocher-Fine-Hazelnut-Chocolates-48-Count-Chocolate-Gift-Box-21-2-Oz/2185184113",
       "checked": "2026-12-25"
     },
     {
@@ -59,10 +59,10 @@
   ],
   "under": [
     {
-      "name": "A Dyson Airwrap",
-      "detail": "The i.d. hair styler in Prussian blue. From Dyson.",
-      "price": 649.99,
-      "source": "https://www.dyson.com/hair-care/hair-stylers/airwrap-id/straight-wavy-prussian-blue-bright-copper",
+      "name": "A Casio F-91W watch",
+      "detail": "The black digital one everybody had in school. Sold at Walmart.",
+      "price": 21.92,
+      "source": "https://www.walmart.com/ip/Casio-Men-s-Classic-Resin-Strap-Sport-Wristwatch-F91W-1/192953947",
       "checked": "2026-12-25"
     },
     {
