@@ -44,7 +44,7 @@ A Christmas game night for 4 to 18 people in 2 to 6 teams of any size. The lapto
 
 ## Change the questions
 
-They are in `content/`, one file per game. Edit in any text editor, run `npm test` to check them, and restart the server. The expected guests are in `content/guests.json`. `questions/` has the same questions in an easier form to read; run `node tools-questions.js` after a change to update it.
+They are in `content/`, one file per game. Edit in any text editor, run `npm test` to check them, and restart the server. The expected guests are in `content/guests.json`, which isn't in the repo. To fill names in ahead of time, create it like this: `[{ "name": "Sam", "drinks": true }]`. `questions/` has the same questions in an easier form to read; run `node tools-questions.js` after a change to update it.
 
 Music credits are in `public/music/CREDITS.md`.
 

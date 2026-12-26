@@ -2,3 +2,4 @@ data/
 shots/
 *.log
 explainers/
+content/guests.json
